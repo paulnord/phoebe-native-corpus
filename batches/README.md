@@ -1,0 +1,9 @@
+# Native sampling batches
+
+Each batch has its own parameter manifest, native curves, protected groups, sealed split and checksums. The v1.1.0 corpus and the sampling batch can be loaded independently. [v1.1.0 corpus](https://github.com/paulnord/phoebe-native-corpus/releases/tag/v1.1.0)
+
+| Batch | Usable curves | Training | Development | Sealed | Coverage |
+|---|---:|---:|---:|---:|---|
+| [v1.2.0-batch](v1.2.0-batch/) | 2,562 | 2,042 | 460 | 60 | Broad ordinary and hot binaries, M 3-1 atmosphere pairs, eccentric grazing triplets |
+
+For coverage plots, download the compressed parameter CSV and select `membership == "quota"`. The file also includes 48 supplementary blackbody curves whose TMAP partners were refused. [Parameter CSV](https://github.com/paulnord/phoebe-native-corpus/releases/download/v1.2.0-batch/parameters.csv.gz) · [Field definitions](v1.2.0-batch/PARAMETERS.md) · [Inventory](v1.2.0-batch/INVENTORY.md) · [Release and downloads](https://github.com/paulnord/phoebe-native-corpus/releases/tag/v1.2.0-batch)

@@ -1,0 +1,34 @@
+stratum,group_outcome,groups
+development/broad-contact,complete native group,80
+development/broad-contact,native or infrastructure failure,34
+development/broad-detached,complete native group,80
+development/broad-detached,native or infrastructure failure,58
+development/broad-hot,complete native group,40
+development/broad-hot,native or infrastructure failure,60
+development/broad-semi-primary,complete native group,80
+development/broad-semi-primary,native or infrastructure failure,33
+development/broad-semi-secondary,complete native group,80
+development/broad-semi-secondary,native or infrastructure failure,37
+development/eccentric-grazing,native or infrastructure failure,6
+development/eccentric-grazing,verified eclipse disappearance,10
+development/m31-overlap,complete native group,15
+development/m31-overlap,native or infrastructure failure,4
+diagnostic/low-q-contact,native or infrastructure failure,30
+sealed_test/eccentric-grazing,native or infrastructure failure,1
+sealed_test/eccentric-grazing,verified eclipse disappearance,10
+sealed_test/m31-overlap,complete native group,15
+sealed_test/m31-overlap,native or infrastructure failure,1
+train/broad-contact,complete native group,320
+train/broad-contact,native or infrastructure failure,126
+train/broad-detached,complete native group,320
+train/broad-detached,native or infrastructure failure,207
+train/broad-hot,complete native group,141
+train/broad-hot,native or infrastructure failure,339
+train/broad-semi-primary,complete native group,320
+train/broad-semi-primary,native or infrastructure failure,132
+train/broad-semi-secondary,complete native group,320
+train/broad-semi-secondary,native or infrastructure failure,135
+train/eccentric-grazing,native or infrastructure failure,67
+train/eccentric-grazing,verified eclipse disappearance,80
+train/m31-overlap,complete native group,120
+train/m31-overlap,native or infrastructure failure,18

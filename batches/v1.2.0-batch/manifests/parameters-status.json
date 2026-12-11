@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "updated_unix": 1797016670.0896838,
+  "rows": 2610,
+  "membership_counts": {
+    "partial_group": 48,
+    "quota": 2562
+  },
+  "sha256": "3aab8d1592a750d7caab33d76ffc8141981214d3fad15a11bde3c3dc496aeace",
+  "native_and_fft_shard_addresses_complete": true
+}

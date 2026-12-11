@@ -1,0 +1,32 @@
+{
+  "coordinator": "cabbage",
+  "batch_location": "/home/pnord/phoebe-native-corpus/v1.2.0-batch",
+  "host_work_directory": "~/phoebe-corpus-compute/v1.2.0-batch",
+  "coordinator_checkpoints": "/home/pnord/phoebe-native-corpus/.sampling-v1.2.0",
+  "seed": 2026121102,
+  "entry_points": {
+    "sample": "expansion/software/design.py",
+    "qualify": "expansion/software/control/qualify.sh",
+    "dispatch": "expansion/software/control/launch.py",
+    "coordinator": "expansion/software/coordinate.py",
+    "node": "expansion/software/node.py",
+    "native_worker": "expansion/software/worker.py",
+    "physical_inputs": "expansion/software/native_inputs.py",
+    "package": "expansion/software/package_batch.py",
+    "independent_replay": "replay/run.py",
+    "validation": "verify.py"
+  },
+  "note": "Control scripts record the Cabbage deployment paths used for this batch. Original native drivers are in expansion/software/pinned. Shards contain one physical group per lease; diagnostic counters are separate.",
+  "sha256": {
+    "sample": "37b3bd82434db21d00d9d2f73b6f0959ae92143575acb8d8e2c5e4216040e400",
+    "qualify": "0992c2bcc0bc8903365c499fa27a7c2cd2eb117e2812b2f5b88e52097b00b3ec",
+    "dispatch": "e73a4af5a6408b94ba5a5b767cd581864eb89cb8f5f0d355e4b3ae24ac79eafd",
+    "coordinator": "ac9815c6117006fa3efbc5d07504a90a3c5d106b80b6c33dcb46dc2fb7083e17",
+    "node": "7af9c2d31f4bb8243c36818d8c50f8ce4cb973cd1f37a8bfe824759110a9507c",
+    "native_worker": "69644827fb0c0bdcb42f697fad3f96fa68b223aae3c8446c0b2f6e3e37a6c823",
+    "physical_inputs": "8621003d31b8d094232f3b662ba476005c4db80541f6ac5d110e12919d524e86",
+    "package": "ae97783c0addaae0e341ed911ef866ca53de94cf1df2d842d5eba221b2b9385a",
+    "independent_replay": "4c62626eab665b0ece0155a75fa8f8dfba781c4fb408d04031478a1ad1639b27",
+    "validation": "f0bac1712cd0ccc3a7df1e8fb30919d8c24802fccdc9ab667b4db9e80ac3eaca"
+  }
+}

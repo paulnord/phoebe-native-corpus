@@ -1,0 +1,218 @@
+{
+  "partition": "train",
+  "all_original_hosts_different": true,
+  "tolerance": {
+    "max": 1e-08,
+    "rms": 1e-09
+  },
+  "cases": [
+    {
+      "curve_id": "a5f311fc25fa58b49930bd18b4c6e5d219ca80a6008ff606fdc7c5e664d3b317",
+      "source_id": "b12-train-m31-overlap-00001-blackbody",
+      "replay_host": "ada",
+      "original_host": "somerville",
+      "geometry": "detached",
+      "donor": null,
+      "region": "m31-overlap",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "table_sha256": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "phase_sha256": "a7fbbe9c7c45dc0a11533999cd871d7777da6d23fc23347009e8d8596b04d3e0",
+      "original_native_sha256": "1184cdd11bec269c970a5a682e1059874d870a98662e7eca4a4f7364a4680827",
+      "replay_native_sha256": "1184cdd11bec269c970a5a682e1059874d870a98662e7eca4a4f7364a4680827",
+      "original_relative_sha256": "0bf5bd53c5a90e70e6a7b348f0524e9e1ce97396bdb4fe9e5727f23649f4f131",
+      "replay_relative_sha256": "0bf5bd53c5a90e70e6a7b348f0524e9e1ce97396bdb4fe9e5727f23649f4f131",
+      "raw_max_W_m2": 0.0,
+      "raw_max_over_median": 0.0,
+      "normalized_max": 0.0,
+      "normalized_rms": 0.0
+    },
+    {
+      "curve_id": "db4a2a248f5b28390bcc8cb7af254ef69b6fed1aebcb7065e8869985b7fe1d62",
+      "source_id": "b12-train-m31-overlap-00001-tmap_sdO",
+      "replay_host": "ada",
+      "original_host": "somerville",
+      "geometry": "detached",
+      "donor": null,
+      "region": "m31-overlap",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "table_sha256": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "phase_sha256": "a7fbbe9c7c45dc0a11533999cd871d7777da6d23fc23347009e8d8596b04d3e0",
+      "original_native_sha256": "91249f0138259c26fb22a16696817c4478a0b7e1a17ff7c5c2b0e1d74cb413b5",
+      "replay_native_sha256": "91249f0138259c26fb22a16696817c4478a0b7e1a17ff7c5c2b0e1d74cb413b5",
+      "original_relative_sha256": "95fb603b8729454cd8fe8a11738484cc0682fbdd2adffdbe2c3795bc28fd82be",
+      "replay_relative_sha256": "95fb603b8729454cd8fe8a11738484cc0682fbdd2adffdbe2c3795bc28fd82be",
+      "raw_max_W_m2": 0.0,
+      "raw_max_over_median": 0.0,
+      "normalized_max": 0.0,
+      "normalized_rms": 0.0
+    },
+    {
+      "curve_id": "e936c7ac1581afcbe40ce327a604000dcc7946fff0bfe2e0edc235a106e05bb1",
+      "source_id": "b12-train-eccentric-grazing-00000-inside",
+      "replay_host": "ada",
+      "original_host": "cabbage",
+      "geometry": "detached",
+      "donor": null,
+      "region": "eccentric-grazing",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "table_sha256": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "phase_sha256": "a7fbbe9c7c45dc0a11533999cd871d7777da6d23fc23347009e8d8596b04d3e0",
+      "original_native_sha256": "2d7f4c10b7422aeb6693268b1179994d0afd5d6040ca82802ceb00c8e8c98e0f",
+      "replay_native_sha256": "2d7f4c10b7422aeb6693268b1179994d0afd5d6040ca82802ceb00c8e8c98e0f",
+      "original_relative_sha256": "39e563856b3602b27e6a0dd15ac2bdb1c41b2201126054d5277c44ac4645145b",
+      "replay_relative_sha256": "39e563856b3602b27e6a0dd15ac2bdb1c41b2201126054d5277c44ac4645145b",
+      "raw_max_W_m2": 0.0,
+      "raw_max_over_median": 0.0,
+      "normalized_max": 0.0,
+      "normalized_rms": 0.0
+    },
+    {
+      "curve_id": "0c270302c1a8b83e9c07d8b350dcaf5710a8daa42040205ca3be053c514ce8f0",
+      "source_id": "b12-train-broad-detached-00002-single",
+      "replay_host": "ada",
+      "original_host": "boole",
+      "geometry": "detached",
+      "donor": null,
+      "region": "broad-detached",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "table_sha256": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "phase_sha256": "a7fbbe9c7c45dc0a11533999cd871d7777da6d23fc23347009e8d8596b04d3e0",
+      "original_native_sha256": "6787e2c1702e5648b99a3be029ac455782094a1a41c1988a3dcb2e4f80401497",
+      "replay_native_sha256": "6787e2c1702e5648b99a3be029ac455782094a1a41c1988a3dcb2e4f80401497",
+      "original_relative_sha256": "9d41ce46131b2c3595cc6f47c9643fe0592e0254d2415c01bec6807735dcddad",
+      "replay_relative_sha256": "9d41ce46131b2c3595cc6f47c9643fe0592e0254d2415c01bec6807735dcddad",
+      "raw_max_W_m2": 0.0,
+      "raw_max_over_median": 0.0,
+      "normalized_max": 0.0,
+      "normalized_rms": 0.0
+    },
+    {
+      "curve_id": "a027306c73c1355745ab4f64377728914a48431e953db4569901bdd902e8fbeb",
+      "source_id": "b12-train-broad-contact-00000-single",
+      "replay_host": "ada",
+      "original_host": "somerville",
+      "geometry": "contact",
+      "donor": null,
+      "region": "broad-contact",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "table_sha256": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "phase_sha256": "a7fbbe9c7c45dc0a11533999cd871d7777da6d23fc23347009e8d8596b04d3e0",
+      "original_native_sha256": "0ba836c0af7a837316796da84b4328d1cca665fe58572fc468386b4eae6f38fb",
+      "replay_native_sha256": "0ba836c0af7a837316796da84b4328d1cca665fe58572fc468386b4eae6f38fb",
+      "original_relative_sha256": "85da9f6e400dc204b7b787b381b45d7ec59cd542fbdbaf5c5c18032298c54cc2",
+      "replay_relative_sha256": "85da9f6e400dc204b7b787b381b45d7ec59cd542fbdbaf5c5c18032298c54cc2",
+      "raw_max_W_m2": 0.0,
+      "raw_max_over_median": 0.0,
+      "normalized_max": 0.0,
+      "normalized_rms": 0.0
+    },
+    {
+      "curve_id": "fdec71d15f8ea8a58bbe1834eacb6990bc2151af306f970c117e98eeb679a0d5",
+      "source_id": "b12-train-broad-semi-primary-00000-single",
+      "replay_host": "ada",
+      "original_host": "boole",
+      "geometry": "semi-detached",
+      "donor": "primary",
+      "region": "broad-semi-primary",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "table_sha256": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "phase_sha256": "a7fbbe9c7c45dc0a11533999cd871d7777da6d23fc23347009e8d8596b04d3e0",
+      "original_native_sha256": "514cc2f44660f73c041b2890bf8a4b4974d93ffdf8269d204b86348b4f0523cd",
+      "replay_native_sha256": "514cc2f44660f73c041b2890bf8a4b4974d93ffdf8269d204b86348b4f0523cd",
+      "original_relative_sha256": "356c2cccb40c2d5e690050f68be6f424921dd69e138cdc6dc12ab18a92af8b53",
+      "replay_relative_sha256": "356c2cccb40c2d5e690050f68be6f424921dd69e138cdc6dc12ab18a92af8b53",
+      "raw_max_W_m2": 0.0,
+      "raw_max_over_median": 0.0,
+      "normalized_max": 0.0,
+      "normalized_rms": 0.0
+    },
+    {
+      "curve_id": "d72c05a8ee5b99cb2c3c7dc85c7567ed68fd1866f7e5f69aca681c82ab4af034",
+      "source_id": "b12-train-broad-semi-secondary-00000-single",
+      "replay_host": "ada",
+      "original_host": "somerville",
+      "geometry": "semi-detached",
+      "donor": "secondary",
+      "region": "broad-semi-secondary",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "table_sha256": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "phase_sha256": "a7fbbe9c7c45dc0a11533999cd871d7777da6d23fc23347009e8d8596b04d3e0",
+      "original_native_sha256": "5ddd1cf8361b0bd9b1f9cb8276c96d4e268f64e17c8ab8e3aef753a7d38ec4ba",
+      "replay_native_sha256": "5ddd1cf8361b0bd9b1f9cb8276c96d4e268f64e17c8ab8e3aef753a7d38ec4ba",
+      "original_relative_sha256": "100ccf0ecb3f85ed041f2c9236295d31beb18c70f65124513b5d1e5673d91406",
+      "replay_relative_sha256": "100ccf0ecb3f85ed041f2c9236295d31beb18c70f65124513b5d1e5673d91406",
+      "raw_max_W_m2": 0.0,
+      "raw_max_over_median": 0.0,
+      "normalized_max": 0.0,
+      "normalized_rms": 0.0
+    },
+    {
+      "curve_id": "e0ecfd086a57a47e00498135d7dc7f2695207422777dd0fdf289f2c8fc99e927",
+      "source_id": "b12-train-broad-hot-00004-tmap_sdO",
+      "replay_host": "ada",
+      "original_host": "cabbage",
+      "geometry": "detached",
+      "donor": null,
+      "region": "broad-hot",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "table_sha256": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "phase_sha256": "a7fbbe9c7c45dc0a11533999cd871d7777da6d23fc23347009e8d8596b04d3e0",
+      "original_native_sha256": "e11dbe55b67bc004b7b62298a7fc7a795f53b126eb261ef0aeaa5ac13ce4a1db",
+      "replay_native_sha256": "e11dbe55b67bc004b7b62298a7fc7a795f53b126eb261ef0aeaa5ac13ce4a1db",
+      "original_relative_sha256": "528f8bd3be38da69f30fff465679ea12ef6e2810823215fe6823d78b00f79f4a",
+      "replay_relative_sha256": "528f8bd3be38da69f30fff465679ea12ef6e2810823215fe6823d78b00f79f4a",
+      "raw_max_W_m2": 0.0,
+      "raw_max_over_median": 0.0,
+      "normalized_max": 0.0,
+      "normalized_rms": 0.0
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "passed": [
+    "cabbage",
+    "ada",
+    "boole",
+    "somerville"
+  ],
+  "excluded": [],
+  "hosts": {
+    "cabbage": {
+      "host": "cabbage",
+      "passed": true,
+      "runtime_matches_v110": true,
+      "tolerances": {
+        "max_absolute": 1e-08,
+        "rms": 1e-09
+      }
+    },
+    "ada": {
+      "host": "ada",
+      "passed": true,
+      "runtime_matches_v110": true,
+      "tolerances": {
+        "max_absolute": 1e-08,
+        "rms": 1e-09
+      }
+    },
+    "boole": {
+      "host": "boole",
+      "passed": true,
+      "runtime_matches_v110": true,
+      "tolerances": {
+        "max_absolute": 1e-08,
+        "rms": 1e-09
+      }
+    },
+    "somerville": {
+      "host": "somerville",
+      "passed": true,
+      "runtime_matches_v110": true,
+      "tolerances": {
+        "max_absolute": 1e-08,
+        "rms": 1e-09
+      }
+    }
+  },
+  "shared_cases": [
+    "contact",
+    "historical-contact",
+    "historical-tmap",
+    "hot-blackbody",
+    "hot-tmap",
+    "semi-primary",
+    "semi-secondary",
+    "shared-detached"
+  ],
+  "reference_files": "expansion/parity/<host>/qualification.json",
+  "dispatch_qualified_unix": 1797015589.3037553
+}

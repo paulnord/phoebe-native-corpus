@@ -1,0 +1,12 @@
+{
+  "upstream": "https://github.com/paulnord/phoebe-native-corpus",
+  "tag": "v1.1.0",
+  "commit": "3165c1cd083bd50be4d1b68e70fbb62d4e73fb3b",
+  "verified_git_blobs_before_completion": 193,
+  "base_sha256sums_sha256": "2e970238729e038aaaa5d6e63a6cbcf2e9aeef08dc2ea17a35a3fe9502744110",
+  "archive_parameter_index_sha256": "7f111abd4ec6463d785099253a102b2b424e94af4afeabfdbb682b94cc2d79da",
+  "source_registry": "expansion/metadata/sources.json",
+  "model_parameters_and_fixes": "PARAMETERS.md",
+  "exact_plan": "expansion/plan/freeze.json",
+  "qualification": "expansion/parity/summary.json"
+}

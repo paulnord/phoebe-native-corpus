@@ -1,0 +1,22 @@
+stratum,category,attempts
+development/broad-contact,atmosphere limits,27
+development/broad-contact,mesh failure,7
+development/broad-detached,atmosphere limits,58
+development/broad-hot,atmosphere limits,114
+development/broad-semi-primary,atmosphere limits,33
+development/broad-semi-secondary,atmosphere limits,37
+development/eccentric-grazing,atmosphere limits,18
+development/m31-overlap,atmosphere limits,8
+diagnostic/low-q-contact,mesh failure,30
+sealed_test/eccentric-grazing,atmosphere limits,3
+sealed_test/m31-overlap,atmosphere limits,1
+train/broad-contact,atmosphere limits,93
+train/broad-contact,mesh failure,33
+train/broad-detached,atmosphere limits,207
+train/broad-hot,atmosphere limits,641
+train/broad-semi-primary,atmosphere limits,131
+train/broad-semi-primary,mesh failure,1
+train/broad-semi-secondary,atmosphere limits,133
+train/broad-semi-secondary,mesh failure,2
+train/eccentric-grazing,atmosphere limits,201
+train/m31-overlap,atmosphere limits,32

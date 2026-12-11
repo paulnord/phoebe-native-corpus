@@ -1,0 +1,70 @@
+{
+  "hot": {
+    "base_commit": "3165c1cd083bd50be4d1b68e70fbb62d4e73fb3b",
+    "driver_file": "expansion/software/pinned/hot.py",
+    "driver_sha256": "16d950f296d18977baef132ef0742ae686e20a3a650124f13e49c81f2a708324",
+    "entry_point": "_hot_primary_flux(...)",
+    "native_guard": "Pinned PHOEBE 2.5.4 checks, atmosphere extrapolation_max_frac 0.25, single attempt per member at the fixed mesh. Hot-pair candidates additionally require mean primary log g on the archived TMAP axis before dispatch.",
+    "normalization": "divide by median of all 512 unrounded native fluxes",
+    "original_source": "hot-wide",
+    "phase": "-0.5 + arange(512)/512 cycles; t0_supconj",
+    "phoebe_version": "2.5.4",
+    "physics_commit": "1e4d638ecbed95cdb27f137b3de43befae40dac0",
+    "planck_patch": null,
+    "planck_patch_sha256": null,
+    "repository": "https://github.com/paulnord/phoebe-lab-preview",
+    "table_sha256": {
+      "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+      "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+    },
+    "version": "1.2.0-batch",
+    "native_physical_adapter": "expansion/software/native_inputs.py",
+    "native_physical_settings": "Sampled spin, metallicity, gravity darkening, heating efficiencies and active manual blackbody limb coefficient are applied to the prepared native bundle before its compute call.",
+    "v110_corpus_commit": "3165c1cd083bd50be4d1b68e70fbb62d4e73fb3b",
+    "runner_sha256": {
+      "worker.py": "69644827fb0c0bdcb42f697fad3f96fa68b223aae3c8446c0b2f6e3e37a6c823",
+      "native_inputs.py": "8621003d31b8d094232f3b662ba476005c4db80541f6ac5d110e12919d524e86",
+      "node.py": "7af9c2d31f4bb8243c36818d8c50f8ce4cb973cd1f37a8bfe824759110a9507c",
+      "common.py": "72eb7195a7c56a19a2f6d473c7ad77fe62b2d5231f0206434db575c5472e0332",
+      "science.py": "7603ae0b1834d4a372a901c0ecc047c96557721ec14913648573e725125f118a",
+      "design.py": "37b3bd82434db21d00d9d2f73b6f0959ae92143575acb8d8e2c5e4216040e400"
+    },
+    "sampling_manifest": "expansion/plan/freeze.json",
+    "sampling_manifest_sha256": "2645b59d8c23fde5c5b7f0b07baac5e0adda41e79c9d16d66ae2c995de86b19e",
+    "runtime_qualification": "expansion/parity/<host>/qualification.json"
+  },
+  "ordinary": {
+    "base_commit": "3165c1cd083bd50be4d1b68e70fbb62d4e73fb3b",
+    "driver_file": "expansion/software/pinned/ordinary.py",
+    "driver_sha256": "a6f9e30292245dcdebdebccd586a7e0582654094cf3c8dfce963094e742200b2",
+    "entry_point": "_physical_flux(..., _retry_invalid=False)",
+    "native_guard": "Pinned PHOEBE 2.5.4 checks, atmosphere extrapolation_max_frac 0.25, single attempt per member at the fixed mesh. Hot-pair candidates additionally require mean primary log g on the archived TMAP axis before dispatch.",
+    "normalization": "divide by median of all 512 unrounded native fluxes",
+    "original_source": "ordinary",
+    "phase": "-0.5 + arange(512)/512 cycles; t0_supconj",
+    "phoebe_version": "2.5.4",
+    "physics_commit": "59b7b102bf5b7f91f4a49fe520788d528a4b0f7e",
+    "planck_patch": "expansion/software/pinned/native_planck.py",
+    "planck_patch_sha256": "0012f9b7a186c74533e0b83af039a71a566b8b2de864692601a79ee276def26d",
+    "repository": "https://github.com/paulnord/phoebe-lab-preview",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "version": "1.2.0-batch",
+    "native_physical_adapter": "expansion/software/native_inputs.py",
+    "native_physical_settings": "Sampled spin, metallicity, gravity darkening, heating efficiencies and active manual blackbody limb coefficient are applied to the prepared native bundle before its compute call.",
+    "v110_corpus_commit": "3165c1cd083bd50be4d1b68e70fbb62d4e73fb3b",
+    "runner_sha256": {
+      "worker.py": "69644827fb0c0bdcb42f697fad3f96fa68b223aae3c8446c0b2f6e3e37a6c823",
+      "native_inputs.py": "8621003d31b8d094232f3b662ba476005c4db80541f6ac5d110e12919d524e86",
+      "node.py": "7af9c2d31f4bb8243c36818d8c50f8ce4cb973cd1f37a8bfe824759110a9507c",
+      "common.py": "72eb7195a7c56a19a2f6d473c7ad77fe62b2d5231f0206434db575c5472e0332",
+      "science.py": "7603ae0b1834d4a372a901c0ecc047c96557721ec14913648573e725125f118a",
+      "design.py": "37b3bd82434db21d00d9d2f73b6f0959ae92143575acb8d8e2c5e4216040e400"
+    },
+    "sampling_manifest": "expansion/plan/freeze.json",
+    "sampling_manifest_sha256": "2645b59d8c23fde5c5b7f0b07baac5e0adda41e79c9d16d66ae2c995de86b19e",
+    "runtime_qualification": "expansion/parity/<host>/qualification.json"
+  }
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "host": "ada",
+    "scope": "independent audit replay only",
+    "stage": "PHOEBE import",
+    "cause": "The launcher exported an empty PHOEBE_PBDIR. The passband loader interpreted it as a directory name.",
+    "recovery": "Unset PHOEBE_PBDIR for ordinary tables and rerun the independent audit.",
+    "native_attempts_charged": 0
+  }
+]

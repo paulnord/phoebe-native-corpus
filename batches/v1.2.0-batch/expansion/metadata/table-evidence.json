@@ -1,0 +1,48 @@
+{
+  "cabbage_offline_installs": {
+    "check-env": {
+      "Johnson:V": {
+        "sha256": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "wheel_record_verified": true,
+        "file": "~/scratch/phoebe-python314-20261117/check-env/lib/python3.14/site-packages/phoebe/atmospheres/tables/passbands/johnson_v.fits",
+        "record": "~/scratch/phoebe-python314-20261117/check-env/lib/python3.14/site-packages/phoebe-2.5.4.dist-info/RECORD"
+      },
+      "Bolometric:900-40000": {
+        "sha256": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "wheel_record_verified": true,
+        "file": "~/scratch/phoebe-python314-20261117/check-env/lib/python3.14/site-packages/phoebe/atmospheres/tables/passbands/bolometric.fits",
+        "record": "~/scratch/phoebe-python314-20261117/check-env/lib/python3.14/site-packages/phoebe-2.5.4.dist-info/RECORD"
+      }
+    },
+    ".venv": {
+      "Johnson:V": {
+        "sha256": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "wheel_record_verified": true,
+        "file": "~/scratch/sz-her-native-pQYptUBk/.venv/lib/python3.13/site-packages/phoebe/atmospheres/tables/passbands/johnson_v.fits",
+        "record": "~/scratch/sz-her-native-pQYptUBk/.venv/lib/python3.13/site-packages/phoebe-2.5.4.dist-info/RECORD"
+      },
+      "Bolometric:900-40000": {
+        "sha256": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "wheel_record_verified": true,
+        "file": "~/scratch/sz-her-native-pQYptUBk/.venv/lib/python3.13/site-packages/phoebe/atmospheres/tables/passbands/bolometric.fits",
+        "record": "~/scratch/sz-her-native-pQYptUBk/.venv/lib/python3.13/site-packages/phoebe-2.5.4.dist-info/RECORD"
+      }
+    }
+  },
+  "hot_run_tables": {
+    "Bolometric:900-40000": {
+      "sha256": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+      "version": "1.7",
+      "timestamp": "Wed Nov  4 13:19:17 2026",
+      "bytes": 14837760,
+      "url": "https://tables.phoebe-project.org/pbs/Bolometric:900-40000/all?phoebe_version=2.5.4&gzipped=False"
+    },
+    "Johnson:V": {
+      "sha256": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+      "version": "1.7",
+      "timestamp": "Tue Nov 24 09:47:55 2026",
+      "bytes": 157815360,
+      "url": "https://tables.phoebe-project.org/pbs/Johnson:V/all?phoebe_version=2.5.4&gzipped=False"
+    }
+  }
+}

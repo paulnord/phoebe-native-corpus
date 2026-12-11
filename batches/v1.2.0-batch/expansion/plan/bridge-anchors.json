@@ -1,0 +1,102 @@
+{
+  "m31": {
+    "period": 0.1270971,
+    "epoch": 2455986.668,
+    "inclination": 75.5,
+    "primary_mass": 0.65,
+    "mass_ratio": 0.26153846153846155,
+    "primary_teff": 48000,
+    "temperature_ratio": 0.15625,
+    "radius_primary": 0.4117665095691021,
+    "radius_secondary": 0.23099096878266706,
+    "eccentricity": 0,
+    "omega": 90,
+    "distortion": true,
+    "irradiation": true,
+    "hot_atmosphere": "tmap_sdO",
+    "hot_efficiency": 1.0,
+    "hot_loghefrac": -0.97
+  },
+  "coverage": {
+    "wide-broad-000300": {
+      "period": 0.16333214933685483,
+      "epoch": 2448135.50464,
+      "inclination": 78.98714342697616,
+      "mass_ratio": 0.266327268587633,
+      "radius_primary": 0.2960620413461539,
+      "radius_secondary": 0.23562856518069547,
+      "eccentricity": 0,
+      "distortion": true,
+      "irradiation": true,
+      "primary_mass": 0.6457817352677857,
+      "primary_teff": 64191.88605365983,
+      "temperature_ratio": 0.055296524689799176,
+      "hot_atmosphere": "blackbody",
+      "hot_efficiency": 0.6823935024059657,
+      "hot_loghefrac": -0.97
+    },
+    "wide-broad-001055": {
+      "period": 0.17392251999583444,
+      "epoch": 2448135.50464,
+      "inclination": 67.29803280395062,
+      "mass_ratio": 0.2929194917050149,
+      "radius_primary": 0.3128148057245881,
+      "radius_secondary": 0.23377644350127086,
+      "eccentricity": 0,
+      "distortion": true,
+      "irradiation": true,
+      "primary_mass": 0.6567667870248474,
+      "primary_teff": 66460.65492995763,
+      "temperature_ratio": 0.06701287124346672,
+      "hot_atmosphere": "tmap_sdO",
+      "hot_efficiency": 0.7380017866493787,
+      "hot_loghefrac": -0.97
+    },
+    "wide-target-000098": {
+      "period": 0.27019433620557043,
+      "epoch": 2448135.50464,
+      "inclination": 61.36915718839123,
+      "mass_ratio": 0.41133012535510666,
+      "radius_primary": 0.22283340139821106,
+      "radius_secondary": 0.2635928000665637,
+      "eccentricity": 0,
+      "distortion": true,
+      "irradiation": true,
+      "primary_mass": 0.587563057691901,
+      "primary_teff": 61434.11638387128,
+      "temperature_ratio": 0.07406373504554717,
+      "hot_atmosphere": "blackbody",
+      "hot_efficiency": 0.8512384167179363,
+      "hot_loghefrac": -0.97
+    },
+    "wide-target-000833": {
+      "period": 0.1988506694488627,
+      "epoch": 2457449.883246,
+      "inclination": 59.65180879610278,
+      "mass_ratio": 0.5532114147265106,
+      "radius_primary": 0.22494924956799273,
+      "radius_secondary": 0.2620126286859169,
+      "eccentricity": 0,
+      "distortion": true,
+      "irradiation": true,
+      "primary_mass": 0.40068249154570806,
+      "primary_teff": 83375.49044840634,
+      "temperature_ratio": 0.04774556246866702,
+      "hot_atmosphere": "tmap_sdO",
+      "hot_efficiency": 0.9773838689692207,
+      "hot_loghefrac": -0.97
+    }
+  },
+  "order": [
+    "wide-broad-000300",
+    "wide-broad-001055",
+    "wide-target-000098",
+    "wide-target-000833"
+  ],
+  "source": "M 3-1 physical starting parameters and four hot-wide overlap designs; input coordinates only",
+  "source_sha256": {
+    "/home/pnord/phoebe-m31-bridge/site/examples/observed-m31.json": "2d9bdd315fddc23286ba0beaf48e2dbc5991e19d3bf6eaa08ab0e48e8846c3b2",
+    "/home/pnord/phoebe-hot-wide/runs/manifest.jsonl": "389c66cacc72170cb878fea8a1062bfb564c27d0af1e412e98367569587fbd19",
+    "/home/pnord/phoebe-m31-bridge/experiments/m31-bridge/design_bridge.py": "f210b185a180e44f683eac6e57fb475996cfe0286bbfd5c07fb77b10fd4653d8"
+  }
+}

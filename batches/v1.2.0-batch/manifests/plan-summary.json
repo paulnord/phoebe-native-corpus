@@ -1,0 +1,24 @@
+{
+  "planned_file_sha256": "d2cd2916df4e2a1cc879436dadac901ab3da983f233b1e19cb66e1a5507d05b0",
+  "nominal_counts": {
+    "sealed_test/m31-overlap": 30,
+    "sealed_test/eccentric-grazing": 30,
+    "development/m31-overlap": 30,
+    "development/eccentric-grazing": 30,
+    "development/broad-detached": 80,
+    "development/broad-contact": 80,
+    "development/broad-semi-primary": 80,
+    "development/broad-semi-secondary": 80,
+    "development/broad-hot": 80,
+    "train/m31-overlap": 240,
+    "train/eccentric-grazing": 240,
+    "train/broad-detached": 320,
+    "train/broad-contact": 320,
+    "train/broad-semi-primary": 320,
+    "train/broad-semi-secondary": 320,
+    "train/broad-hot": 320,
+    "diagnostic/low-q-contact": 30
+  },
+  "frozen_file_sha256": "6cac2fc6aed00a75ace0e3c93fbe74275feb57266c9345fed5ff1c8ede035dba",
+  "freeze_sha256": "2645b59d8c23fde5c5b7f0b07baac5e0adda41e79c9d16d66ae2c995de86b19e"
+}

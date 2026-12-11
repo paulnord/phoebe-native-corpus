@@ -1,0 +1,31 @@
+{
+  "base_files_verified": 192,
+  "baseline_curve_ids": 52660,
+  "frozen_groups": 6180,
+  "planned_or_reserve_curve_ids": 7830,
+  "rejected_sobol_draws": 12018,
+  "native_phase_flux_fft_verified": 2610,
+  "native_attempts_verified": 4420,
+  "failure_records_verified": 1810,
+  "frozen_minimum_archive_distance": 1.0005954823810672,
+  "frozen_minimum_cross_partition_distance": 1.0051563340268217,
+  "realized_minimum_archive_distance": 1.0026447492518287,
+  "realized_minimum_cross_partition_distance": 1.0051563340268217,
+  "maximum_fft_roundtrip_error": 1.4432899320127035e-15,
+  "schema_validated": true,
+  "qualified_hosts": [
+    "cabbage",
+    "ada",
+    "boole",
+    "somerville"
+  ],
+  "pilot_usable": 120,
+  "grazing_verified_groups": {
+    "train/primary": 45,
+    "train/secondary": 35,
+    "development/secondary": 4,
+    "development/primary": 6,
+    "sealed_test/secondary": 6,
+    "sealed_test/primary": 4
+  }
+}
