@@ -1,0 +1,3 @@
+Default model: 636441 parameters, 512 direct flux outputs
+{"parameters": 6977, "output_phases": 32, "best_epoch": 16, "selection_loss": 8.402514466373152e-05}
+PASS: circular decoder, numerical gradients, mixed native grids, split isolation

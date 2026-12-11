@@ -1,0 +1,6 @@
+160 train records, 64 phases, 8 harmonics
+48 validation records, 64 phases, 8 harmonics
+32 sealed records, 64 phases, 8 harmonics
+{"architecture": "dense", "parameters": 35601, "best_epoch": 18, "selection_loss": 2.8009802387411284e-05}
+{"architecture": "residual", "parameters": 268305, "best_epoch": 18, "selection_loss": 6.784377020115548e-05}
+PASS: FFT/parity, numerical gradients, balancing, both architectures, frozen scoring and leakage rejection
