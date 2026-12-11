@@ -1,0 +1,1228 @@
+{
+  "corpus": "paulnord/phoebe-native-corpus",
+  "release": "v1.0.0",
+  "commit": "34f043e00500eaf7151ae4c8aa8e0ad504c5e6a4",
+  "phase_zero": "t0_supconj",
+  "feature_names": [
+    "inputs.geometry__contact",
+    "inputs.geometry__detached",
+    "inputs.geometry__semi-detached",
+    "inputs.donor__primary",
+    "inputs.donor__secondary",
+    "inputs.radius_constraint.kind__common_envelope_fillout",
+    "inputs.radius_constraint.kind__two_fractional_radii",
+    "inputs.radius_constraint.kind__lobe_filling_donor_plus_free_radius",
+    "inputs.radius_constraint.kind__lobe_filling_donor_plus_free_lobe_fraction",
+    "inputs.period_d__ln",
+    "inputs.inclination_deg__cos",
+    "inputs.eccentricity",
+    "inputs.omega_deg__e_cos",
+    "inputs.omega_deg__e_sin",
+    "inputs.ascending_node_deg",
+    "inputs.t0_supconj_d",
+    "inputs.mass_primary_Msun__ln",
+    "inputs.q_M2_over_M1__ln",
+    "inputs.temperature_ratio_T2_T1",
+    "inputs.radius_constraint.fillout_factor__applicable",
+    "inputs.radius_constraint.fillout_factor",
+    "inputs.radius_constraint.free_lobe_fraction__applicable",
+    "inputs.radius_constraint.free_lobe_fraction",
+    "inputs.radius_constraint.primary_requiv_over_a__applicable",
+    "inputs.radius_constraint.primary_requiv_over_a",
+    "inputs.radius_constraint.secondary_requiv_over_a__applicable",
+    "inputs.radius_constraint.secondary_requiv_over_a",
+    "derived.mass_secondary_Msun",
+    "derived.semi_major_axis_Rsun",
+    "derived.primary_requiv_over_a",
+    "derived.secondary_requiv_over_a",
+    "derived.primary_requiv_Rsun",
+    "derived.secondary_requiv_Rsun",
+    "derived.common_envelope_potential__applicable",
+    "derived.common_envelope_potential",
+    "inputs.envelope_abundance_dex__applicable",
+    "inputs.envelope_abundance_dex",
+    "inputs.irradiation_method__horvat",
+    "inputs.irradiation_method__none",
+    "inputs.irradiation_enabled",
+    "inputs.third_light_mode__flux",
+    "inputs.third_light_W_m2",
+    "inputs.spots__count",
+    "inputs.primary.atmosphere__blackbody",
+    "inputs.primary.atmosphere__ck2004",
+    "inputs.primary.atmosphere__tmap_sdO",
+    "inputs.primary.teff_K__ln",
+    "inputs.primary.abundance_dex__applicable",
+    "inputs.primary.abundance_dex",
+    "inputs.primary.log10_He_H_by_number__applicable",
+    "inputs.primary.log10_He_H_by_number",
+    "inputs.primary.surface__roche",
+    "inputs.primary.surface__sphere",
+    "inputs.primary.spin_orbit_frequency_ratio",
+    "inputs.primary.spin_pitch_deg",
+    "inputs.primary.spin_yaw_deg",
+    "inputs.primary.gravity_darkening_bol",
+    "inputs.primary.irradiation_reflection_fraction_bol",
+    "inputs.primary.limb_darkening.mode__interp",
+    "inputs.primary.limb_darkening.mode__manual",
+    "inputs.primary.limb_darkening.law__linear",
+    "inputs.primary.limb_darkening.coefficients__applicable",
+    "inputs.primary.limb_darkening.coefficients__coefficient_1",
+    "inputs.primary.limb_darkening.bolometric_mode__lookup",
+    "inputs.primary.limb_darkening.bolometric_law__logarithmic",
+    "inputs.primary.limb_darkening.bolometric_coefficient_source__auto",
+    "inputs.secondary.atmosphere__ck2004",
+    "inputs.secondary.teff_K__ln",
+    "inputs.secondary.abundance_dex__applicable",
+    "inputs.secondary.abundance_dex",
+    "inputs.secondary.surface__roche",
+    "inputs.secondary.surface__sphere",
+    "inputs.secondary.spin_orbit_frequency_ratio",
+    "inputs.secondary.spin_pitch_deg",
+    "inputs.secondary.spin_yaw_deg",
+    "inputs.secondary.gravity_darkening_bol",
+    "inputs.secondary.irradiation_reflection_fraction_bol",
+    "inputs.secondary.limb_darkening.mode__interp",
+    "inputs.secondary.limb_darkening.bolometric_mode__lookup",
+    "inputs.secondary.limb_darkening.bolometric_law__logarithmic",
+    "inputs.secondary.limb_darkening.bolometric_coefficient_source__auto",
+    "observation.passband__Johnson:V",
+    "observation.exposure_integration__none",
+    "observation.phase_zero__t0_supconj",
+    "observation.phase_period__period",
+    "observation.intensity_weighting__energy",
+    "observation.pblum_mode__component-coupled",
+    "observation.mesh_method__marching",
+    "observation.horizon_method__boolean",
+    "observation.eclipse_method__native",
+    "observation.dynamics__keplerian",
+    "observation.exposure_s",
+    "observation.exposure_oversample_configured",
+    "observation.primary_pblum_W",
+    "observation.distance_m",
+    "observation.Av_mag",
+    "observation.Rv",
+    "observation.atmosphere_extrapolation_max_fraction",
+    "observation.triangles_per_star__applicable",
+    "observation.triangles_per_star",
+    "observation.triangles_common_envelope__applicable",
+    "observation.triangles_common_envelope",
+    "observation.ltte"
+  ],
+  "columns": [
+    {
+      "name": "inputs.geometry__contact",
+      "source": "inputs.geometry",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "contact",
+      "levels": [
+        "contact",
+        "detached",
+        "semi-detached"
+      ],
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.geometry__detached",
+      "source": "inputs.geometry",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "detached",
+      "levels": [
+        "contact",
+        "detached",
+        "semi-detached"
+      ],
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.geometry__semi-detached",
+      "source": "inputs.geometry",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "semi-detached",
+      "levels": [
+        "contact",
+        "detached",
+        "semi-detached"
+      ],
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.donor__primary",
+      "source": "inputs.donor",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "primary",
+      "levels": [
+        "primary",
+        "secondary"
+      ],
+      "when": "semi",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.donor__secondary",
+      "source": "inputs.donor",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "secondary",
+      "levels": [
+        "primary",
+        "secondary"
+      ],
+      "when": "semi",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.radius_constraint.kind__common_envelope_fillout",
+      "source": "inputs.radius_constraint.kind",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "common_envelope_fillout",
+      "levels": [
+        "common_envelope_fillout",
+        "two_fractional_radii",
+        "lobe_filling_donor_plus_free_radius",
+        "lobe_filling_donor_plus_free_lobe_fraction"
+      ],
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.radius_constraint.kind__two_fractional_radii",
+      "source": "inputs.radius_constraint.kind",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "two_fractional_radii",
+      "levels": [
+        "common_envelope_fillout",
+        "two_fractional_radii",
+        "lobe_filling_donor_plus_free_radius",
+        "lobe_filling_donor_plus_free_lobe_fraction"
+      ],
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.radius_constraint.kind__lobe_filling_donor_plus_free_radius",
+      "source": "inputs.radius_constraint.kind",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "lobe_filling_donor_plus_free_radius",
+      "levels": [
+        "common_envelope_fillout",
+        "two_fractional_radii",
+        "lobe_filling_donor_plus_free_radius",
+        "lobe_filling_donor_plus_free_lobe_fraction"
+      ],
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.radius_constraint.kind__lobe_filling_donor_plus_free_lobe_fraction",
+      "source": "inputs.radius_constraint.kind",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "lobe_filling_donor_plus_free_lobe_fraction",
+      "levels": [
+        "common_envelope_fillout",
+        "two_fractional_radii",
+        "lobe_filling_donor_plus_free_radius",
+        "lobe_filling_donor_plus_free_lobe_fraction"
+      ],
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.0,
+      "fixed_encoded_value": 0.0
+    },
+    {
+      "name": "inputs.period_d__ln",
+      "source": "inputs.period_d",
+      "transform": "log",
+      "input_unit": "d",
+      "training_min_encoded": -2.1021302631355523,
+      "training_max_encoded": 5.68805872132207
+    },
+    {
+      "name": "inputs.inclination_deg__cos",
+      "source": "inputs.inclination_deg",
+      "transform": "cos_deg",
+      "input_unit": "deg",
+      "training_min_encoded": 6.123233995736766e-17,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.eccentricity",
+      "source": "inputs.eccentricity",
+      "transform": "value",
+      "input_unit": "1",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.6481960542034358
+    },
+    {
+      "name": "inputs.omega_deg__e_cos",
+      "source": "inputs.omega_deg",
+      "transform": "ecos",
+      "input_unit": "deg",
+      "training_min_encoded": -0.6289242875993687,
+      "training_max_encoded": 0.6227540615089882
+    },
+    {
+      "name": "inputs.omega_deg__e_sin",
+      "source": "inputs.omega_deg",
+      "transform": "esin",
+      "input_unit": "deg",
+      "training_min_encoded": -0.620497700800872,
+      "training_max_encoded": 0.6248442634174203
+    },
+    {
+      "name": "inputs.ascending_node_deg",
+      "source": "inputs.ascending_node_deg",
+      "transform": "value",
+      "input_unit": "deg",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.0,
+      "fixed_encoded_value": 0.0
+    },
+    {
+      "name": "inputs.t0_supconj_d",
+      "source": "inputs.t0_supconj_d",
+      "transform": "value",
+      "input_unit": "d",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.0,
+      "fixed_encoded_value": 0.0
+    },
+    {
+      "name": "inputs.mass_primary_Msun__ln",
+      "source": "inputs.mass_primary_Msun",
+      "transform": "log",
+      "input_unit": "Msun",
+      "training_min_encoded": -1.2018199834609196,
+      "training_max_encoded": 2.4423470353692043
+    },
+    {
+      "name": "inputs.q_M2_over_M1__ln",
+      "source": "inputs.q_M2_over_M1",
+      "transform": "log",
+      "input_unit": "1",
+      "training_min_encoded": -1.9268394481636004,
+      "training_max_encoded": 0.6925998315145757
+    },
+    {
+      "name": "inputs.temperature_ratio_T2_T1",
+      "source": "inputs.temperature_ratio_T2_T1",
+      "transform": "value",
+      "input_unit": "1",
+      "training_min_encoded": 0.02808107983101625,
+      "training_max_encoded": 1.4982740453071892
+    },
+    {
+      "name": "inputs.radius_constraint.fillout_factor__applicable",
+      "source": "inputs.radius_constraint.fillout_factor",
+      "transform": "active",
+      "input_unit": "1",
+      "when": "contact",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.radius_constraint.fillout_factor",
+      "source": "inputs.radius_constraint.fillout_factor",
+      "transform": "value",
+      "input_unit": "1",
+      "when": "contact",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.6609587976496343
+    },
+    {
+      "name": "inputs.radius_constraint.free_lobe_fraction__applicable",
+      "source": "inputs.radius_constraint.free_lobe_fraction",
+      "transform": "active",
+      "input_unit": "1",
+      "when": "free_lobe",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.0,
+      "fixed_encoded_value": 0.0
+    },
+    {
+      "name": "inputs.radius_constraint.free_lobe_fraction",
+      "source": "inputs.radius_constraint.free_lobe_fraction",
+      "transform": "value",
+      "input_unit": "1",
+      "when": "free_lobe",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.0,
+      "fixed_encoded_value": 0.0
+    },
+    {
+      "name": "inputs.radius_constraint.primary_requiv_over_a__applicable",
+      "source": "inputs.radius_constraint.primary_requiv_over_a",
+      "transform": "active",
+      "input_unit": "1",
+      "when": "free_radius_primary",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.radius_constraint.primary_requiv_over_a",
+      "source": "inputs.radius_constraint.primary_requiv_over_a",
+      "transform": "value",
+      "input_unit": "1",
+      "when": "free_radius_primary",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.43851228383918783
+    },
+    {
+      "name": "inputs.radius_constraint.secondary_requiv_over_a__applicable",
+      "source": "inputs.radius_constraint.secondary_requiv_over_a",
+      "transform": "active",
+      "input_unit": "1",
+      "when": "free_radius_secondary",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.radius_constraint.secondary_requiv_over_a",
+      "source": "inputs.radius_constraint.secondary_requiv_over_a",
+      "transform": "value",
+      "input_unit": "1",
+      "when": "free_radius_secondary",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.3299360062740743
+    },
+    {
+      "name": "derived.mass_secondary_Msun",
+      "source": "derived.mass_secondary_Msun",
+      "transform": "value",
+      "input_unit": "Msun",
+      "training_min_encoded": 0.07352801118860851,
+      "training_max_encoded": 11.833918004480429
+    },
+    {
+      "name": "derived.semi_major_axis_Rsun",
+      "source": "derived.semi_major_axis_Rsun",
+      "transform": "value",
+      "input_unit": "Rsun",
+      "training_min_encoded": 0.9615600002143422,
+      "training_max_encoded": 273.8682295705964
+    },
+    {
+      "name": "derived.primary_requiv_over_a",
+      "source": "derived.primary_requiv_over_a",
+      "transform": "value",
+      "input_unit": "1",
+      "training_min_encoded": 0.015658293193255,
+      "training_max_encoded": 0.5700262286953421
+    },
+    {
+      "name": "derived.secondary_requiv_over_a",
+      "source": "derived.secondary_requiv_over_a",
+      "transform": "value",
+      "input_unit": "1",
+      "training_min_encoded": 0.015039473932279406,
+      "training_max_encoded": 0.4696679889579541
+    },
+    {
+      "name": "derived.primary_requiv_Rsun",
+      "source": "derived.primary_requiv_Rsun",
+      "transform": "value",
+      "input_unit": "Rsun",
+      "training_min_encoded": 0.042024841134015105,
+      "training_max_encoded": 64.1763564873518
+    },
+    {
+      "name": "derived.secondary_requiv_Rsun",
+      "source": "derived.secondary_requiv_Rsun",
+      "transform": "value",
+      "input_unit": "Rsun",
+      "training_min_encoded": 0.1824644201096117,
+      "training_max_encoded": 67.96895391975933
+    },
+    {
+      "name": "derived.common_envelope_potential__applicable",
+      "source": "derived.common_envelope_potential",
+      "transform": "active",
+      "input_unit": "1",
+      "when": "contact",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "derived.common_envelope_potential",
+      "source": "derived.common_envelope_potential",
+      "transform": "value",
+      "input_unit": "1",
+      "when": "contact",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 4.4047793419233985
+    },
+    {
+      "name": "inputs.envelope_abundance_dex__applicable",
+      "source": "inputs.envelope_abundance_dex",
+      "transform": "active",
+      "input_unit": "1",
+      "when": "contact",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.envelope_abundance_dex",
+      "source": "inputs.envelope_abundance_dex",
+      "transform": "value",
+      "input_unit": "dex",
+      "when": "contact",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.0,
+      "fixed_encoded_value": 0.0
+    },
+    {
+      "name": "inputs.irradiation_method__horvat",
+      "source": "inputs.irradiation_method",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "horvat",
+      "levels": [
+        "horvat",
+        "none"
+      ],
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.irradiation_method__none",
+      "source": "inputs.irradiation_method",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "none",
+      "levels": [
+        "horvat",
+        "none"
+      ],
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.irradiation_enabled",
+      "source": "inputs.irradiation_enabled",
+      "transform": "bool",
+      "input_unit": "1",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.third_light_mode__flux",
+      "source": "inputs.third_light_mode",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "flux",
+      "levels": [
+        "flux"
+      ],
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "inputs.third_light_W_m2",
+      "source": "inputs.third_light_W_m2",
+      "transform": "value",
+      "input_unit": "W m^-2",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.0,
+      "fixed_encoded_value": 0.0
+    },
+    {
+      "name": "inputs.spots__count",
+      "source": "inputs.spots",
+      "transform": "length",
+      "input_unit": "spots",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.0,
+      "fixed_encoded_value": 0.0
+    },
+    {
+      "name": "inputs.primary.atmosphere__blackbody",
+      "source": "inputs.primary.atmosphere",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "blackbody",
+      "levels": [
+        "blackbody",
+        "ck2004",
+        "tmap_sdO"
+      ],
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.primary.atmosphere__ck2004",
+      "source": "inputs.primary.atmosphere",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "ck2004",
+      "levels": [
+        "blackbody",
+        "ck2004",
+        "tmap_sdO"
+      ],
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.primary.atmosphere__tmap_sdO",
+      "source": "inputs.primary.atmosphere",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "tmap_sdO",
+      "levels": [
+        "blackbody",
+        "ck2004",
+        "tmap_sdO"
+      ],
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.primary.teff_K__ln",
+      "source": "inputs.primary.teff_K",
+      "transform": "log",
+      "input_unit": "K",
+      "training_min_encoded": 8.16265054663593,
+      "training_max_encoded": 11.84939770159144
+    },
+    {
+      "name": "inputs.primary.abundance_dex__applicable",
+      "source": "inputs.primary.abundance_dex",
+      "transform": "active",
+      "input_unit": "1",
+      "when": "primary_ck",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.primary.abundance_dex",
+      "source": "inputs.primary.abundance_dex",
+      "transform": "value",
+      "input_unit": "dex",
+      "when": "primary_ck",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.0,
+      "fixed_encoded_value": 0.0
+    },
+    {
+      "name": "inputs.primary.log10_He_H_by_number__applicable",
+      "source": "inputs.primary.log10_He_H_by_number",
+      "transform": "active",
+      "input_unit": "1",
+      "when": "primary_tmap",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.primary.log10_He_H_by_number",
+      "source": "inputs.primary.log10_He_H_by_number",
+      "transform": "value",
+      "input_unit": "dex",
+      "when": "primary_tmap",
+      "training_min_encoded": -0.97,
+      "training_max_encoded": 0.0
+    },
+    {
+      "name": "inputs.primary.surface__roche",
+      "source": "inputs.primary.surface",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "roche",
+      "levels": [
+        "roche",
+        "sphere"
+      ],
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.primary.surface__sphere",
+      "source": "inputs.primary.surface",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "sphere",
+      "levels": [
+        "roche",
+        "sphere"
+      ],
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.primary.spin_orbit_frequency_ratio",
+      "source": "inputs.primary.spin_orbit_frequency_ratio",
+      "transform": "value",
+      "input_unit": "1",
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "inputs.primary.spin_pitch_deg",
+      "source": "inputs.primary.spin_pitch_deg",
+      "transform": "value",
+      "input_unit": "deg",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.0,
+      "fixed_encoded_value": 0.0
+    },
+    {
+      "name": "inputs.primary.spin_yaw_deg",
+      "source": "inputs.primary.spin_yaw_deg",
+      "transform": "value",
+      "input_unit": "deg",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.0,
+      "fixed_encoded_value": 0.0
+    },
+    {
+      "name": "inputs.primary.gravity_darkening_bol",
+      "source": "inputs.primary.gravity_darkening_bol",
+      "transform": "value",
+      "input_unit": "1",
+      "training_min_encoded": 0.32,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.primary.irradiation_reflection_fraction_bol",
+      "source": "inputs.primary.irradiation_reflection_fraction_bol",
+      "transform": "value",
+      "input_unit": "1",
+      "training_min_encoded": 0.6,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.primary.limb_darkening.mode__interp",
+      "source": "inputs.primary.limb_darkening.mode",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "interp",
+      "levels": [
+        "interp",
+        "manual"
+      ],
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.primary.limb_darkening.mode__manual",
+      "source": "inputs.primary.limb_darkening.mode",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "manual",
+      "levels": [
+        "interp",
+        "manual"
+      ],
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.primary.limb_darkening.law__linear",
+      "source": "inputs.primary.limb_darkening.law",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "linear",
+      "levels": [
+        "linear"
+      ],
+      "when": "primary_manual",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.primary.limb_darkening.coefficients__applicable",
+      "source": "inputs.primary.limb_darkening.coefficients",
+      "transform": "active",
+      "input_unit": "1",
+      "when": "primary_manual",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.primary.limb_darkening.coefficients__coefficient_1",
+      "source": "inputs.primary.limb_darkening.coefficients",
+      "transform": "first",
+      "input_unit": "1",
+      "when": "primary_manual",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.03
+    },
+    {
+      "name": "inputs.primary.limb_darkening.bolometric_mode__lookup",
+      "source": "inputs.primary.limb_darkening.bolometric_mode",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "lookup",
+      "levels": [
+        "lookup"
+      ],
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "inputs.primary.limb_darkening.bolometric_law__logarithmic",
+      "source": "inputs.primary.limb_darkening.bolometric_law",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "logarithmic",
+      "levels": [
+        "logarithmic"
+      ],
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "inputs.primary.limb_darkening.bolometric_coefficient_source__auto",
+      "source": "inputs.primary.limb_darkening.bolometric_coefficient_source",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "auto",
+      "levels": [
+        "auto"
+      ],
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "inputs.secondary.atmosphere__ck2004",
+      "source": "inputs.secondary.atmosphere",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "ck2004",
+      "levels": [
+        "ck2004"
+      ],
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "inputs.secondary.teff_K__ln",
+      "source": "inputs.secondary.teff_K",
+      "transform": "log",
+      "input_unit": "K",
+      "training_min_encoded": 8.16082861818091,
+      "training_max_encoded": 10.299986253370397
+    },
+    {
+      "name": "inputs.secondary.abundance_dex__applicable",
+      "source": "inputs.secondary.abundance_dex",
+      "transform": "active",
+      "input_unit": "1",
+      "when": "secondary_ck",
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "inputs.secondary.abundance_dex",
+      "source": "inputs.secondary.abundance_dex",
+      "transform": "value",
+      "input_unit": "dex",
+      "when": "secondary_ck",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.0,
+      "fixed_encoded_value": 0.0
+    },
+    {
+      "name": "inputs.secondary.surface__roche",
+      "source": "inputs.secondary.surface",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "roche",
+      "levels": [
+        "roche",
+        "sphere"
+      ],
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.secondary.surface__sphere",
+      "source": "inputs.secondary.surface",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "sphere",
+      "levels": [
+        "roche",
+        "sphere"
+      ],
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.secondary.spin_orbit_frequency_ratio",
+      "source": "inputs.secondary.spin_orbit_frequency_ratio",
+      "transform": "value",
+      "input_unit": "1",
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "inputs.secondary.spin_pitch_deg",
+      "source": "inputs.secondary.spin_pitch_deg",
+      "transform": "value",
+      "input_unit": "deg",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.0,
+      "fixed_encoded_value": 0.0
+    },
+    {
+      "name": "inputs.secondary.spin_yaw_deg",
+      "source": "inputs.secondary.spin_yaw_deg",
+      "transform": "value",
+      "input_unit": "deg",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.0,
+      "fixed_encoded_value": 0.0
+    },
+    {
+      "name": "inputs.secondary.gravity_darkening_bol",
+      "source": "inputs.secondary.gravity_darkening_bol",
+      "transform": "value",
+      "input_unit": "1",
+      "training_min_encoded": 0.32,
+      "training_max_encoded": 0.32,
+      "fixed_encoded_value": 0.32
+    },
+    {
+      "name": "inputs.secondary.irradiation_reflection_fraction_bol",
+      "source": "inputs.secondary.irradiation_reflection_fraction_bol",
+      "transform": "value",
+      "input_unit": "1",
+      "training_min_encoded": 0.3502671864423132,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "inputs.secondary.limb_darkening.mode__interp",
+      "source": "inputs.secondary.limb_darkening.mode",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "interp",
+      "levels": [
+        "interp"
+      ],
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "inputs.secondary.limb_darkening.bolometric_mode__lookup",
+      "source": "inputs.secondary.limb_darkening.bolometric_mode",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "lookup",
+      "levels": [
+        "lookup"
+      ],
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "inputs.secondary.limb_darkening.bolometric_law__logarithmic",
+      "source": "inputs.secondary.limb_darkening.bolometric_law",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "logarithmic",
+      "levels": [
+        "logarithmic"
+      ],
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "inputs.secondary.limb_darkening.bolometric_coefficient_source__auto",
+      "source": "inputs.secondary.limb_darkening.bolometric_coefficient_source",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "auto",
+      "levels": [
+        "auto"
+      ],
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "observation.passband__Johnson:V",
+      "source": "observation.passband",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "Johnson:V",
+      "levels": [
+        "Johnson:V"
+      ],
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "observation.exposure_integration__none",
+      "source": "observation.exposure_integration",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "none",
+      "levels": [
+        "none"
+      ],
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "observation.phase_zero__t0_supconj",
+      "source": "observation.phase_zero",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "t0_supconj",
+      "levels": [
+        "t0_supconj"
+      ],
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "observation.phase_period__period",
+      "source": "observation.phase_period",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "period",
+      "levels": [
+        "period"
+      ],
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "observation.intensity_weighting__energy",
+      "source": "observation.intensity_weighting",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "energy",
+      "levels": [
+        "energy"
+      ],
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "observation.pblum_mode__component-coupled",
+      "source": "observation.pblum_mode",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "component-coupled",
+      "levels": [
+        "component-coupled"
+      ],
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "observation.mesh_method__marching",
+      "source": "observation.mesh_method",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "marching",
+      "levels": [
+        "marching"
+      ],
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "observation.horizon_method__boolean",
+      "source": "observation.horizon_method",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "boolean",
+      "levels": [
+        "boolean"
+      ],
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "observation.eclipse_method__native",
+      "source": "observation.eclipse_method",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "native",
+      "levels": [
+        "native"
+      ],
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "observation.dynamics__keplerian",
+      "source": "observation.dynamics",
+      "transform": "indicator",
+      "input_unit": "1",
+      "level": "keplerian",
+      "levels": [
+        "keplerian"
+      ],
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "observation.exposure_s",
+      "source": "observation.exposure_s",
+      "transform": "value",
+      "input_unit": "s",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.0,
+      "fixed_encoded_value": 0.0
+    },
+    {
+      "name": "observation.exposure_oversample_configured",
+      "source": "observation.exposure_oversample_configured",
+      "transform": "value",
+      "input_unit": "samples",
+      "training_min_encoded": 5.0,
+      "training_max_encoded": 5.0,
+      "fixed_encoded_value": 5.0
+    },
+    {
+      "name": "observation.primary_pblum_W",
+      "source": "observation.primary_pblum_W",
+      "transform": "value",
+      "input_unit": "W",
+      "training_min_encoded": 12.566370614359172,
+      "training_max_encoded": 12.566370614359172,
+      "fixed_encoded_value": 12.566370614359172
+    },
+    {
+      "name": "observation.distance_m",
+      "source": "observation.distance_m",
+      "transform": "value",
+      "input_unit": "m",
+      "training_min_encoded": 1.0,
+      "training_max_encoded": 1.0,
+      "fixed_encoded_value": 1.0
+    },
+    {
+      "name": "observation.Av_mag",
+      "source": "observation.Av_mag",
+      "transform": "value",
+      "input_unit": "mag",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.0,
+      "fixed_encoded_value": 0.0
+    },
+    {
+      "name": "observation.Rv",
+      "source": "observation.Rv",
+      "transform": "value",
+      "input_unit": "1",
+      "training_min_encoded": 3.1,
+      "training_max_encoded": 3.1,
+      "fixed_encoded_value": 3.1
+    },
+    {
+      "name": "observation.atmosphere_extrapolation_max_fraction",
+      "source": "observation.atmosphere_extrapolation_max_fraction",
+      "transform": "value",
+      "input_unit": "1",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.25
+    },
+    {
+      "name": "observation.triangles_per_star__applicable",
+      "source": "observation.triangles_per_star",
+      "transform": "active",
+      "input_unit": "1",
+      "when": "separate_surfaces",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "observation.triangles_per_star",
+      "source": "observation.triangles_per_star",
+      "transform": "value",
+      "input_unit": "triangles",
+      "when": "separate_surfaces",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1500.0
+    },
+    {
+      "name": "observation.triangles_common_envelope__applicable",
+      "source": "observation.triangles_common_envelope",
+      "transform": "active",
+      "input_unit": "1",
+      "when": "contact",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 1.0
+    },
+    {
+      "name": "observation.triangles_common_envelope",
+      "source": "observation.triangles_common_envelope",
+      "transform": "value",
+      "input_unit": "triangles",
+      "when": "contact",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 3000.0
+    },
+    {
+      "name": "observation.ltte",
+      "source": "observation.ltte",
+      "transform": "bool",
+      "input_unit": "1",
+      "training_min_encoded": 0.0,
+      "training_max_encoded": 0.0,
+      "fixed_encoded_value": 0.0
+    }
+  ],
+  "transforms": {
+    "value": "identity in input_unit",
+    "log": "natural log of numerical value in input_unit",
+    "cos_deg": "cos(inclination in radians)",
+    "ecos": "eccentricity * cos(omega in radians)",
+    "esin": "eccentricity * sin(omega in radians)",
+    "indicator": "exact category equality (0 or 1)",
+    "bool": "false=0, true=1",
+    "length": "count of the explicitly empty list",
+    "first": "one manual linear coefficient",
+    "active": "1 for an applicable named setting, 0 for structural null"
+  },
+  "applicability": {
+    "contact": "contact geometry",
+    "semi": "semi-detached geometry",
+    "separate_surfaces": "detached or semi-detached",
+    "free_lobe": "constraint kind lobe_filling_donor_plus_free_lobe_fraction",
+    "free_radius_COMPONENT": "detached, or semi-detached with free-radius constraint and COMPONENT is the non-donor",
+    "COMPONENT_ck": "atmosphere ck2004",
+    "COMPONENT_tmap": "atmosphere tmap_sdO",
+    "COMPONENT_manual": "passband limb-darkening mode manual"
+  },
+  "provenance": "Named per-record inputs and observation settings, plus orbital/stellar geometry from derived. Field definitions in schema/curve.schema.json of the pinned archive.",
+  "null_rule": "Only the declared inapplicability conditions permit a structural null. Inactive numerical values and category indicators are 0. Required null, unexpected category and non-finite values fail the export.",
+  "excluded": "Identifiers, source/registry labels, groups, split, phase grid and sample density, raw phase/flux, archive target normalization, auxiliary arrays and derived eclipse/flux measurements are outside x. Always-inapplicable secondary He/H, secondary analytic limb darkening and both passband lookup sources have no value column.",
+  "scale": "No fitted scaler. Extrema and fixed values describe retained training rows only. All roles use identical ordered columns."
+}
