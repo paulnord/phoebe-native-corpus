@@ -1,0 +1,549 @@
+{
+  "status": "INCOMPLETE",
+  "snapshot": "provisional-1",
+  "date_utc": "2026-12-11",
+  "scope": "Native PHOEBE preview simulation audit on Cabbage. Counts below reflect sources inspected at this checkpoint. Source rows overlap.",
+  "counts": {
+    "distinct_targets_in_staging": 50638,
+    "distinct_refusal_records_in_staging": 6303,
+    "joint_hot_rows_matched_to_hot_wide": 2400,
+    "joint_hot_rows_matched_to_m31": 1200,
+    "added_targets_from_joint_training_copy": 0
+  },
+  "field_names_in_staging": [
+    "curve_id",
+    "derived.common_envelope_potential",
+    "derived.mass_secondary_Msun",
+    "derived.primary_requiv_Rsun",
+    "derived.primary_requiv_over_a",
+    "derived.radius_provenance",
+    "derived.secondary_requiv_Rsun",
+    "derived.secondary_requiv_over_a",
+    "derived.semi_major_axis_Rsun",
+    "flux",
+    "flux_sha256",
+    "inputs.ascending_node_deg",
+    "inputs.donor",
+    "inputs.eccentricity",
+    "inputs.envelope_abundance_dex",
+    "inputs.geometry",
+    "inputs.inclination_deg",
+    "inputs.irradiation_method",
+    "inputs.mass_primary_Msun",
+    "inputs.omega_deg",
+    "inputs.period_d",
+    "inputs.primary.abundance_dex",
+    "inputs.primary.atmosphere",
+    "inputs.primary.gravity_darkening_bol",
+    "inputs.primary.irradiation_reflection_fraction_bol",
+    "inputs.primary.limb_darkening.bolometric_coefficient_source",
+    "inputs.primary.limb_darkening.bolometric_law",
+    "inputs.primary.limb_darkening.bolometric_mode",
+    "inputs.primary.limb_darkening.coefficients",
+    "inputs.primary.limb_darkening.law",
+    "inputs.primary.limb_darkening.mode",
+    "inputs.primary.log10_He_H_by_number",
+    "inputs.primary.spin_orbit_frequency_ratio",
+    "inputs.primary.spin_pitch_deg",
+    "inputs.primary.spin_yaw_deg",
+    "inputs.primary.surface",
+    "inputs.primary.teff_K",
+    "inputs.q_M2_over_M1",
+    "inputs.radius_constraint.fillout_factor",
+    "inputs.radius_constraint.free_lobe_fraction",
+    "inputs.radius_constraint.kind",
+    "inputs.radius_constraint.primary_requiv_over_a",
+    "inputs.radius_constraint.secondary_requiv_over_a",
+    "inputs.secondary.abundance_dex",
+    "inputs.secondary.atmosphere",
+    "inputs.secondary.gravity_darkening_bol",
+    "inputs.secondary.irradiation_reflection_fraction_bol",
+    "inputs.secondary.limb_darkening.bolometric_coefficient_source",
+    "inputs.secondary.limb_darkening.bolometric_law",
+    "inputs.secondary.limb_darkening.bolometric_mode",
+    "inputs.secondary.limb_darkening.coefficients",
+    "inputs.secondary.limb_darkening.law",
+    "inputs.secondary.limb_darkening.mode",
+    "inputs.secondary.log10_He_H_by_number",
+    "inputs.secondary.spin_orbit_frequency_ratio",
+    "inputs.secondary.spin_pitch_deg",
+    "inputs.secondary.spin_yaw_deg",
+    "inputs.secondary.surface",
+    "inputs.secondary.teff_K",
+    "inputs.spots",
+    "inputs.t0_supconj_d",
+    "inputs.temperature_ratio_T2_T1",
+    "inputs.third_light_W_m2",
+    "inputs.third_light_mode",
+    "metadata_ref",
+    "native_auxiliary.normalization",
+    "observation.Av_mag",
+    "observation.Rv",
+    "observation.atmosphere_extrapolation_max_fraction",
+    "observation.distance_m",
+    "observation.dynamics",
+    "observation.eclipse_method",
+    "observation.exposure_integration",
+    "observation.exposure_oversample_configured",
+    "observation.exposure_s",
+    "observation.flux_normalization",
+    "observation.intensity_weighting",
+    "observation.ltte",
+    "observation.mesh_method",
+    "observation.passband",
+    "observation.pblum_mode",
+    "observation.phase_period",
+    "observation.phase_zero",
+    "observation.primary_pblum_W",
+    "observation.triangles_common_envelope",
+    "observation.triangles_per_star",
+    "phase",
+    "phase_grid.distinct_orbital_phases",
+    "phase_grid.full_uniform_cycle",
+    "phase_grid.n_distinct_coordinate_values",
+    "phase_grid.n_samples",
+    "phase_grid.origin",
+    "phase_grid.phase_max",
+    "phase_grid.phase_min",
+    "phase_grid.repeated_orbital_endpoint",
+    "phase_grid.step_cycles",
+    "phase_grid.uniform",
+    "phase_sha256",
+    "replay_ready",
+    "source",
+    "source_id",
+    "unknown"
+  ],
+  "planned_split_fields": [
+    "original_split",
+    "original_group",
+    "group_id",
+    "partition",
+    "training_allowed",
+    "related_cross_split",
+    "fft_ready"
+  ],
+  "sources": [
+    {
+      "source": "advanced",
+      "paths": [
+        "~/scratch/phoebe-advanced-training-20261119/curves/**"
+      ],
+      "success_memberships": 2400,
+      "distinct_successes_in_source": 2400,
+      "distinct_refusals_in_source": 0,
+      "unresolved": []
+    },
+    {
+      "source": "boundary",
+      "paths": [
+        "~/phoebe-joint-hot/experiments/boundary_pilot/artifacts/boundary-pilot.npz"
+      ],
+      "success_memberships": 60,
+      "distinct_successes_in_source": 60,
+      "distinct_refusals_in_source": 0,
+      "unresolved": [
+        "table.Bolometric:900-40000",
+        "table.Johnson:V",
+        "actual mesh after retries"
+      ]
+    },
+    {
+      "source": "conditional",
+      "paths": [
+        "~/scratch/phoebe-slider-sweep-results-20261118/conditional/curves/**"
+      ],
+      "success_memberships": 246,
+      "distinct_successes_in_source": 246,
+      "distinct_refusals_in_source": 18,
+      "unresolved": []
+    },
+    {
+      "source": "contact-v1",
+      "paths": [
+        "~/phoebe-joint-hot/experiments/contact/artifacts/contact-curves.npz"
+      ],
+      "success_memberships": 192,
+      "distinct_successes_in_source": 192,
+      "distinct_refusals_in_source": 0,
+      "unresolved": [
+        "table.Bolometric:900-40000",
+        "table.Johnson:V"
+      ]
+    },
+    {
+      "source": "contact-v2",
+      "paths": [
+        "~/phoebe-joint-hot/experiments/contact/artifacts/contact-curves-v2.npz"
+      ],
+      "success_memberships": 628,
+      "distinct_successes_in_source": 628,
+      "distinct_refusals_in_source": 0,
+      "unresolved": [
+        "table.Bolometric:900-40000",
+        "table.Johnson:V"
+      ]
+    },
+    {
+      "source": "eccentric-lobe",
+      "paths": [
+        "~/scratch/phoebe-eccentric-lobe-20261119/strict/**"
+      ],
+      "success_memberships": 164,
+      "distinct_successes_in_source": 164,
+      "distinct_refusals_in_source": 0,
+      "unresolved": []
+    },
+    {
+      "source": "eight-slider",
+      "paths": [
+        "~/scratch/phoebe-eight-results-20261118/curves/**"
+      ],
+      "success_memberships": 3557,
+      "distinct_successes_in_source": 3557,
+      "distinct_refusals_in_source": 910,
+      "unresolved": []
+    },
+    {
+      "source": "github-joint-training",
+      "paths": [
+        "~/phoebe-joint-hot/experiments/joint-hot/data/training-curves.jsonl.gz"
+      ],
+      "success_memberships": 3600,
+      "distinct_successes_in_source": 3600,
+      "distinct_refusals_in_source": 0,
+      "unresolved": []
+    },
+    {
+      "source": "grazing-confirmation",
+      "paths": [
+        "~/phoebe-joint-hot/experiments/grazing/artifacts/confirmation.jsonl.gz"
+      ],
+      "success_memberships": 110,
+      "distinct_successes_in_source": 110,
+      "distinct_refusals_in_source": 0,
+      "unresolved": [
+        "table.Bolometric:900-40000",
+        "table.Johnson:V"
+      ]
+    },
+    {
+      "source": "grazing-pilot",
+      "paths": [
+        "~/phoebe-joint-hot/experiments/grazing/artifacts/pilot.jsonl.gz"
+      ],
+      "success_memberships": 100,
+      "distinct_successes_in_source": 100,
+      "distinct_refusals_in_source": 10,
+      "unresolved": [
+        "table.Bolometric:900-40000",
+        "table.Johnson:V"
+      ]
+    },
+    {
+      "source": "hot-geometry-screens",
+      "paths": [
+        "~/phoebe-cabbage-training/training/cabbage-hot-star-preview/geometry_screen.jsonl",
+        "~/phoebe-cabbage-training/training/cabbage-hot-star-preview/hen211_blackbody_screen.json",
+        "~/phoebe-cabbage-training/training/cabbage-hot-star-preview/paired_geometry_results.jsonl"
+      ],
+      "success_memberships": 43,
+      "distinct_successes_in_source": 43,
+      "distinct_refusals_in_source": 6,
+      "unresolved": [
+        "normalization.sample_selection",
+        "table.Bolometric:900-40000",
+        "table.Johnson:V",
+        "independently verified original screen generator commit",
+        "mesh for standalone Hen 2-11 screen"
+      ]
+    },
+    {
+      "source": "hot-independent",
+      "paths": [
+        "~/phoebe-hot-wide/dev-validation/records/**"
+      ],
+      "success_memberships": 163,
+      "distinct_successes_in_source": 163,
+      "distinct_refusals_in_source": 5,
+      "unresolved": []
+    },
+    {
+      "source": "hot-pilot",
+      "paths": [
+        "~/phoebe-cabbage-training/training/cabbage-hot-star-preview/runs/curves.jsonl"
+      ],
+      "success_memberships": 238,
+      "distinct_successes_in_source": 238,
+      "distinct_refusals_in_source": 12,
+      "unresolved": []
+    },
+    {
+      "source": "hot-wide",
+      "paths": [
+        "~/phoebe-hot-wide/runs/curves.jsonl",
+        "~/phoebe-hot-wide/runs/manifest.jsonl"
+      ],
+      "success_memberships": 3000,
+      "distinct_successes_in_source": 3000,
+      "distinct_refusals_in_source": 811,
+      "unresolved": []
+    },
+    {
+      "source": "joint-blind",
+      "paths": [
+        "~/phoebe-joint-hot/.qa/joint-hot-final/blind-native.jsonl.gz"
+      ],
+      "success_memberships": 291,
+      "distinct_successes_in_source": 291,
+      "distinct_refusals_in_source": 29,
+      "unresolved": []
+    },
+    {
+      "source": "literature",
+      "paths": [
+        "~/scratch/phoebe-literature-results-20261118/curves/**"
+      ],
+      "success_memberships": 3103,
+      "distinct_successes_in_source": 3103,
+      "distinct_refusals_in_source": 1354,
+      "unresolved": []
+    },
+    {
+      "source": "literature-local",
+      "paths": [
+        "~/phoebe-joint-hot/experiments/literature_local/artifacts/literature-local-curves.npz"
+      ],
+      "success_memberships": 306,
+      "distinct_successes_in_source": 306,
+      "distinct_refusals_in_source": 0,
+      "unresolved": [
+        "table.Bolometric:900-40000",
+        "table.Johnson:V"
+      ]
+    },
+    {
+      "source": "m31",
+      "paths": [
+        "~/phoebe-m31-bridge/experiments/m31-bridge/results/native-curves.jsonl.gz",
+        "~/phoebe-m31-bridge/experiments/m31-bridge/results/native-refusals.jsonl"
+      ],
+      "success_memberships": 1968,
+      "distinct_successes_in_source": 1968,
+      "distinct_refusals_in_source": 72,
+      "unresolved": []
+    },
+    {
+      "source": "mesh-check",
+      "paths": [
+        "~/scratch/phoebe-mesh-check-20261119/curves/**"
+      ],
+      "success_memberships": 18,
+      "distinct_successes_in_source": 18,
+      "distinct_refusals_in_source": 0,
+      "unresolved": []
+    },
+    {
+      "source": "narrow-app-grid",
+      "paths": [
+        "~/scratch/phoebe-surrogate-results-20261118/ten-thousand/handoff.json"
+      ],
+      "success_memberships": 12,
+      "distinct_successes_in_source": 12,
+      "distinct_refusals_in_source": 0,
+      "unresolved": []
+    },
+    {
+      "source": "near-lobe",
+      "paths": [
+        "~/scratch/phoebe-near-lobe-20261119/strict/**"
+      ],
+      "success_memberships": 716,
+      "distinct_successes_in_source": 716,
+      "distinct_refusals_in_source": 52,
+      "unresolved": []
+    },
+    {
+      "source": "no-heating",
+      "paths": [
+        "~/scratch/phoebe-no-heating-20261119/curves/**"
+      ],
+      "success_memberships": 852,
+      "distinct_successes_in_source": 852,
+      "distinct_refusals_in_source": 0,
+      "unresolved": []
+    },
+    {
+      "source": "ordinary",
+      "paths": [
+        "~/phoebe-ordinary-training/runs/ordinary/final-native.jsonl",
+        "~/phoebe-ordinary-training/runs/ordinary/pilot-refusal-diagnosis/contact-native-retries.jsonl",
+        "~/phoebe-ordinary-training/runs/ordinary/real-native.jsonl",
+        "~/phoebe-ordinary-training/runs/ordinary/sealed-comparison/development-step-native.jsonl",
+        "~/phoebe-ordinary-training/runs/ordinary/smoke.jsonl",
+        "~/phoebe-ordinary-training/runs/ordinary/work-mesh-audit.jsonl",
+        "~/phoebe-ordinary-training/runs/ordinary/work-native.jsonl"
+      ],
+      "success_memberships": 6166,
+      "distinct_successes_in_source": 6166,
+      "distinct_refusals_in_source": 2197,
+      "unresolved": []
+    },
+    {
+      "source": "regional",
+      "paths": [
+        "~/scratch/phoebe-surface-expansion-20261119/curves/**"
+      ],
+      "success_memberships": 1344,
+      "distinct_successes_in_source": 1344,
+      "distinct_refusals_in_source": 0,
+      "unresolved": []
+    },
+    {
+      "source": "regional-historical",
+      "paths": [
+        "~/scratch/phoebe-surface-expansion-20261119/historical/curves/**"
+      ],
+      "success_memberships": 141,
+      "distinct_successes_in_source": 141,
+      "distinct_refusals_in_source": 0,
+      "unresolved": []
+    },
+    {
+      "source": "regional-probes",
+      "paths": [
+        "~/scratch/phoebe-surface-expansion-20261119/probes/curves/**"
+      ],
+      "success_memberships": 27,
+      "distinct_successes_in_source": 27,
+      "distinct_refusals_in_source": 0,
+      "unresolved": []
+    },
+    {
+      "source": "regression-fixture",
+      "paths": [
+        "~/phoebe-joint-hot/tests/native-reference.json"
+      ],
+      "success_memberships": 1,
+      "distinct_successes_in_source": 1,
+      "distinct_refusals_in_source": 0,
+      "unresolved": [
+        "table.Johnson:V",
+        "table.Bolometric:900-40000"
+      ]
+    },
+    {
+      "source": "semi",
+      "paths": [
+        "~/phoebe-joint-hot/experiments/semi_detached/artifacts/semi-curves.npz"
+      ],
+      "success_memberships": 648,
+      "distinct_successes_in_source": 648,
+      "distinct_refusals_in_source": 0,
+      "unresolved": [
+        "table.Bolometric:900-40000",
+        "table.Johnson:V"
+      ]
+    },
+    {
+      "source": "slider-sweeps",
+      "paths": [
+        "~/scratch/phoebe-slider-sweep-results-20261118/curves/**"
+      ],
+      "success_memberships": 462,
+      "distinct_successes_in_source": 462,
+      "distinct_refusals_in_source": 31,
+      "unresolved": []
+    },
+    {
+      "source": "slider-training",
+      "paths": [
+        "~/scratch/phoebe-slider-training-20261119/strict/**"
+      ],
+      "success_memberships": 2264,
+      "distinct_successes_in_source": 2264,
+      "distinct_refusals_in_source": 808,
+      "unresolved": []
+    },
+    {
+      "source": "strict-verification",
+      "paths": [
+        "~/scratch/phoebe-literature-results-20261118/strict/**"
+      ],
+      "success_memberships": 83,
+      "distinct_successes_in_source": 83,
+      "distinct_refusals_in_source": 0,
+      "unresolved": []
+    },
+    {
+      "source": "surrogate",
+      "paths": [
+        "~/scratch/phoebe-surrogate-results-20261118/curves/**"
+      ],
+      "success_memberships": 1114,
+      "distinct_successes_in_source": 1114,
+      "distinct_refusals_in_source": 0,
+      "unresolved": []
+    },
+    {
+      "source": "surrogate-10k",
+      "paths": [
+        "~/scratch/phoebe-surrogate-results-20261118/ten-thousand/curves/**"
+      ],
+      "success_memberships": 10130,
+      "distinct_successes_in_source": 10130,
+      "distinct_refusals_in_source": 0,
+      "unresolved": []
+    },
+    {
+      "source": "temperature-sweep",
+      "paths": [
+        "~/scratch/phoebe-temperature-sweep-20261119/curves/**"
+      ],
+      "success_memberships": 84,
+      "distinct_successes_in_source": 84,
+      "distinct_refusals_in_source": 0,
+      "unresolved": []
+    },
+    {
+      "source": "three-slider",
+      "paths": [
+        "~/scratch/phoebe-joint-results-20261118/curves/**"
+      ],
+      "success_memberships": 2693,
+      "distinct_successes_in_source": 2693,
+      "distinct_refusals_in_source": 0,
+      "unresolved": []
+    },
+    {
+      "source": "wide-10k",
+      "paths": [
+        "~/scratch/phoebe-wide-results-20261118/curves/**"
+      ],
+      "success_memberships": 10151,
+      "distinct_successes_in_source": 10146,
+      "distinct_refusals_in_source": 0,
+      "unresolved": []
+    },
+    {
+      "source": "wide-app-grid",
+      "paths": [
+        "~/scratch/phoebe-wide-results-20261118/app-grids/**"
+      ],
+      "success_memberships": 12,
+      "distinct_successes_in_source": 12,
+      "distinct_refusals_in_source": 0,
+      "unresolved": []
+    }
+  ],
+  "unresolved_defaults_and_provenance": {
+    "legacy_npz_and_grazing": "The originating Johnson V and bolometric table fingerprints are still unverified. Physical defaults come from the archived generators and PHOEBE 2.5.4.",
+    "boundary_pilot": "The archive records a retry ladder of 800, 1500 and 3000 mesh triangles. It omits the setting that succeeded per row.",
+    "early_hot_geometry_screens": "Normalization sample selection and original table files are unverified. Mesh evidence is incomplete for the separate Hen 2-11 screen."
+  },
+  "open_work": [
+    "Complete related-design and split audit",
+    "Validate full schema, FFT subsets and final counts",
+    "Publish verified records, manifests, checksums and representative Ada replay report"
+  ]
+}
