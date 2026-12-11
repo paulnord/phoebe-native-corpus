@@ -1,0 +1,26 @@
+{
+  "release": "1.1.0",
+  "base": {
+    "release": "1.0.0",
+    "repository": "https://github.com/paulnord/phoebe-native-corpus",
+    "commit": "cacfc76d96b43d1d12910ffd3c6f9c264e86c4dc",
+    "generator_registry": "base/v1.0.0/metadata/sources.json",
+    "source_counts": "base/v1.0.0/inventory/sources.csv",
+    "source_memberships": "base/v1.0.0/manifests/source-memberships.jsonl.gz",
+    "file_checksums": "base/v1.0.0/SHA256SUMS"
+  },
+  "expansion": {
+    "native_simulator": "PHOEBE 2.5.4",
+    "generator_registry": "expansion/metadata/sources.json",
+    "deployed_worker_hashes": "expansion/metadata/deployed-file-hashes.json",
+    "host_table_verification": "expansion/parity/summary.json",
+    "frozen_sampling_plan": "expansion/plan/freeze.json",
+    "stable_group_attempts_directory": "expansion/manifests/attempts",
+    "native_refusals_directory": "expansion/refusals",
+    "refusal_counts": "expansion/reports/refusals.csv",
+    "bridge_table_probe_log": "expansion/plan/bridge-table-probes.jsonl.gz"
+  },
+  "curve_index": "manifests/curves.csv.gz",
+  "split_policy": "manifests/splits.json",
+  "group_membership": "manifests/groups.csv.gz"
+}

@@ -1,53 +1,49 @@
-# Inventory for v1.0.0
+# Native PHOEBE corpus v1.1.0
 
-**50,638 unique native light curves** contain 12,593,106 phase–flux pairs. All targets are Johnson V. **48,550** have complete replay provenance and an FFT-compatible grid. **33,806** of those are in the training partition. The bolometric table supplies physics inputs for these Johnson V simulations.
+The primary corpus contains **52,638 unique Johnson V light curves**. The expansion filled all **2,000** requested slots. Its curves span 1,904 physical configurations, 1,564 protected groups and 1,250 held-together neighborhoods. A different inclination counts as a new configuration. Blackbody and TMAP runs of the same binary count as two curves from one configuration. The full index also preserves 22 successful blackbody curves whose TMAP partners were refused. Those supplementary groups contain 21 training-partition curves and one sealed curve, bringing the total stored to **52,660**. [Combined index](manifests/curves.csv.gz) · [Protected groups](manifests/groups.csv.gz) · [Sources](manifests/sources.json)
 
-## Coverage by protected split
+| Primary corpus | Train | Development | Diagnostic | Sealed | Total |
+|---|---:|---:|---:|---:|---:|
+| v1.0.0 archive | 35,040 | 5,460 | 700 | 9,438 | 50,638 |
+| New native curves | 1,750 | 125 | 0 | 125 | 2,000 |
+| **v1.1.0 primary** | **36,790** | **5,585** | **700** | **9,563** | **52,638** |
+| Replay- and FFT-ready primary | 35,556 | 5,281 | 620 | 9,093 | 50,550 |
 
-| Geometry | Donor | Primary atmosphere | Secondary atmosphere | Train | Development | Diagnostic | Sealed test | Total |
-|---|---|---|---|---:|---:|---:|---:|---:|
-| contact | — | ck2004 | ck2004 | 1,807 | 358 | 22 | 328 | 2,515 |
-| detached | — | blackbody | ck2004 | 1,417 | 371 | 189 | 1,049 | 3,026 |
-| detached | — | blackbody | unknown | 0 | 0 | 4 | 3 | 7 |
-| detached | — | ck2004 | ck2004 | 27,638 | 3,957 | 243 | 6,663 | 38,501 |
-| detached | — | tmap_sdO | ck2004 | 1,044 | 322 | 182 | 846 | 2,394 |
-| detached | — | tmap_sdO | unknown | 0 | 0 | 16 | 20 | 36 |
-| semi-detached | primary | ck2004 | ck2004 | 1,519 | 214 | 22 | 248 | 2,003 |
-| semi-detached | secondary | ck2004 | ck2004 | 1,615 | 238 | 22 | 281 | 2,156 |
-| **All** | | | | **35,040** | **5,460** | **700** | **9,438** | **50,638** |
-| **Replay- and FFT-ready** | | | | **33,806** | **5,156** | **620** | **8,968** | **48,550** |
+## New coverage
 
-The coverage CSV gives exact temperature extrema and readiness for each geometry, donor, atmosphere pair, passband and protected split. Historical split counts can overlap when a curve was copied or reused. [Full coverage](inventory/coverage.csv) · [Historical splits](inventory/original-splits.csv) · [Per-source counts](inventory/sources.csv)
+| Region | Primary atmosphere | Train | Development | Sealed |
+|---|---|---:|---:|---:|
+| Broad ordinary detached | CK2004 | 160 | 12 | 12 |
+| Broad contact | CK2004 | 160 | 9 | 9 |
+| Broad semi-detached, primary donor | CK2004 | 160 | 8 | 8 |
+| Broad semi-detached, secondary donor | CK2004 | 160 | 8 | 8 |
+| Broad hot detached | Blackbody | 80 | 8 | 8 |
+| Broad hot detached | TMAP (`tmap_sdO`) | 80 | 8 | 8 |
+| Small-radius grazing detached | CK2004 | 450 | 30 | 30 |
+| Shallow contact | CK2004 | 200 | 14 | 14 |
+| Near-lobe semi-detached, primary donor | CK2004 | 100 | 8 | 8 |
+| Near-lobe semi-detached, secondary donor | CK2004 | 100 | 8 | 8 |
+| Detached temperature bridge | CK2004 | 100 | 12 | 12 |
 
-## Temperature and sampling
+All new secondaries use CK2004. The four broad ordinary training strata span primary temperatures of 3,561–24,861 K, primary masses of 0.423–11.895 solar masses, and periods of 0.200–94.565 days. The paired hot primaries span 45,455–138,805 K. Each bridge temperature bin contributed 25 dedicated curves and three more in each holdout. The bridge training targets span 25,004–43,578 K, reaching 43,968 K across all partitions. Of 1,488 candidate designs screened in both the Johnson V and bolometric tables, 650 passed at both components' temperature, mean gravity and composition. The other 838 failed the support probe before native light-curve generation. [Region, geometry, atmosphere, passband and split](expansion/reports/coverage.csv) · [Temperature extrema](expansion/reports/temperature.csv) · [Bridge probes](expansion/plan/bridge-table-probes.jsonl.gz)
 
-Temperatures below are in kelvin, rounded to the nearest kelvin.
+The 150 grazing training designs each have three inclinations and span `(R1+R2)/a` from 0.09118 to 0.20926. In all 150 triplets the inside curve had two detectable eclipses. None of the near or outside curves reached the frozen threshold of a relative-flux deficit of 0.0001 on two adjacent phases. The 200 shallow-contact training successes span fill-out 0.0202–0.0998. Their smallest mass ratio was 0.2257. All 23 attempted designs below that mass ratio across the three partitions were refused by the native mesh. The near-lobe training successes span 0.8553–0.9935 of the non-donor's Roche lobe. [Grazing measurements](expansion/reports/grazing-counts.csv) · [Native refusals by reason and stratum](expansion/reports/refusals.csv)
 
-| Geometry and donor | Primary atmosphere | Primary temperature | Secondary temperature |
-|---|---|---:|---:|
-| contact | ck2004 | 3,587–24,945 | 3,547–29,732 |
-| detached | blackbody | 44,022–144,172 | 3,504–8,488 |
-| detached | ck2004 | 3,507–24,836 | 3,506–28,048 |
-| detached | tmap_sdO | 44,022–139,321 | 3,501–8,488 |
-| semi-detached (primary donor) | ck2004 | 3,560–24,952 | 3,503–29,531 |
-| semi-detached (secondary donor) | ck2004 | 3,553–24,555 | 3,509–29,716 |
+## Native generation and replay
 
-The archives use **65–513 stored samples** and **64–512 distinct orbital phases**. Of 50,428 uniform full-cycle grids, 36,940 are half-open and ready for an FFT as stored. Of the 48,550 replay-ready curves, 11,610 need an explicit decision to omit a repeated last phase. The 210 nonuniform grazing grids retain the extra eclipse samples. Across all rows, 13,698 repeat an orbital endpoint and 3,530 of these have different stored flux at the two ends. [Counts for all 11 grid configurations](inventory/phase-grids.csv)
+The four hosts completed 3,289 native light-curve attempts in a 14.0-minute window. There were 2,022 successful outputs, 1,062 atmosphere-coverage refusals and 205 mesh refusals. Each stratum filled within its frozen attempt limit. Throughput below counts quota curves over each host's first lease to last receipt, including idle time between them. The maximum worker RSS is in MiB. [Quota accounting](expansion/reports/quotas.csv) · [Host timing and memory](expansion/reports/hosts.json) · [Pilot host measurements](expansion/reports/pilot-hosts.json)
 
-## Source reconciliation and splits
+| Host | Quota curves | Attempts | Native refusals | Wall minutes | Quota curves/min | Peak worker RSS |
+|---|---:|---:|---:|---:|---:|---:|
+| Cabbage | 501 | 828 | 324 | 12.41 | 40.36 | 252.0 |
+| Ada | 549 | 909 | 353 | 13.16 | 41.71 | 249.7 |
+| Boole | 533 | 854 | 316 | 13.99 | 38.10 | 256.9 |
+| Somerville | 417 | 698 | 274 | 8.04 | 51.89 | 257.0 |
 
-- The ordinary run contributed 6,166 distinct successes, including mesh checks, recovered outputs, original sealed evaluations and real-system parameter anchors. The target at each anchor is the native simulated flux.
-- Hot-wide contributed 3,000 native successes. Its earlier pilot supplied 238 successful members already present in hot-wide. The independent hot validation supplied 163. The M 3-1 bridge supplied 1,968 successful members and 1,966 unique primary-source targets. Fresh joint-blind evaluations contributed 291.
-- The GitHub joint-hot file contains exactly 2,400 hot-wide and 1,200 bridge curves. Their saved parameters, phases, fluxes and split labels matched. Its contribution to the unique curve count is zero. [Upstream joint data](https://github.com/paulnord/phoebe-lab-preview/tree/93dac06423df72c44984ad291edc2a0de043feb0/experiments/joint-hot/data)
-- Historical Cabbage detached raw checkpoints, two contact archives, semi-detached archives, boundary and literature-local grids, grazing probes, hot screening, and app regression targets are enumerated by source. 25,894 successful rows in convenience aggregates were matched to native source identities. Native refusals comprise 6,303 distinct records and 7,227 source memberships. A separate 537 candidates were rejected before native calculation. [Source counts](inventory/sources.csv) · [Native refusals](refusals/native-attempts.jsonl.gz) · [Proposal screens](refusals/proposal-screens.jsonl.gz)
-- There are 34,175 protected groups. 585 cross original split labels, including 83 that cross historical roles. 225 unique curves have source copies under multiple split labels. Separately, 2,361 curves touch a parent or bridge-anchor relationship across protected partitions. The sealed test partition stays permanently outside training. [Split policy](manifests/split-policy.json) · [Related designs](manifests/related-designs.csv.gz)
+Somerville's initial reference differed by 0.0006163 in normalized flux. Forcing OpenBLAS to use its Haswell kernel reduced that to 2.22 × 10⁻¹⁶. Matching NumPy's CPU dispatch as well gave bit-identical raw and normalized reference curves on all four hosts. Ada independently replayed seven new training curves originally computed on Boole or Cabbage, covering all three geometries, both donors, the temperature bridge and both hot atmospheres. Six matched bit for bit. For the primary-donor semi-detached case, the maximum differences were 4.44 × 10⁻¹⁶ in normalized flux and 6.66 × 10⁻¹⁶ W/m² in native flux. [Reference comparison](expansion/parity/README.md) · [Seven cross-host replays](expansion/reports/ada-packaged-input-replays.json) · [Three Cabbage replays](expansion/reports/packaged-input-replays.json)
 
-## Unresolved evidence
+## Fourier targets and archive limitations
 
-**2,088 rows are outside the replay-ready subset.** All lack originating-host SHA-256 fingerprints for the Johnson V and bolometric tables. The 60 boundary-pilot targets also lack the successful retry mesh. One early Hen 2-11 blackbody screen lacks its mesh, bringing the total to 61. For the 43 early hot screens, the unarchived screening driver leaves the precise normalization, companion atmosphere and several fixed radiative, orbital and exposure settings unresolved. Each affected row lists its unknown fields. [Counts by missing field](inventory/summary.json) · [Source-specific evidence](metadata/sources.json)
+Every new curve stores its original 512 distinct, uniform phases, native and median-normalized fluxes, and 257 one-sided complex Fourier coefficients. Phase zero is superior conjunction. The grid starts at −0.5 and ends at 0.498046875. The largest full-spectrum round-trip error was 1.33 × 10⁻¹⁵ in normalized flux. Among the 201 non-sealed native pilot successes, 16 harmonics gave pooled RMS 0.0028363 and worst error 0.0803385. At 128 harmonics these were 0.0000524 and 0.0017080. Both 96 and 128 recovered all detectable eclipses and introduced none at the specified threshold. Sealed fluxes and spectra have their own shards. [All six orders and eclipse depth, width and timing](expansion/reports/FFT.md) · [Split policy](manifests/splits.json)
 
-The reports for the earlier observed-range and Cabbage-range expansions describe additional simulations. The available checkouts, Cabbage files and GitHub release listings yielded their drivers and published summaries, without an original per-row flux archive for those campaigns. Their reported simulation totals are excluded. [Observed-range study](https://github.com/paulnord/phoebe-lab-preview/tree/main/experiments/observed_ranges) · [Cabbage-range study](https://github.com/paulnord/phoebe-lab-preview/tree/main/experiments/cabbage_ranges)
-
-## Verification
-
-All 50,638 records passed the JSON Schema and independent phase-grid, hash and split checks. Re-reading 57,087 originating memberships reproduced every phase and flux hash. All 48,932 audited source files matched their recorded SHA-256. Nine native replays on Ada covered all three geometries, both semi-detached donors, all three primary atmospheres and both verified table sets. Every stored sample matched at its archived precision. The maximum absolute and RMS differences were both **0**. [Validation counts](inventory/validation.json) · [Per-replay comparisons](replay/results.json)
+The archived 50,638 curves retain their original samples, split labels and metadata flags. The 2,088 archived rows with unresolved provenance stay outside the replay-ready subset. Historical repeated endpoints and nonuniform phase grids remain flagged. Some archived FFT-ready records require explicitly dropping the repeated endpoint. All 2,022 new native outputs have complete replay metadata and half-open grids. Independent checks verified each new array, spectrum, checksum, group assignment and neighborhood exclusion against the parent corpus. [Archived inventory and missing sources](base/v1.0.0/INVENTORY.md) · [Combined coverage](inventory/coverage.csv) · [Verification](inventory/verification.json) · [File checksums](SHA256SUMS)

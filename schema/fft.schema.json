@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dense native relative-flux Fourier spectrum",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "curve_id": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "group_id": {
+      "type": "string"
+    },
+    "flux_sha256": {
+      "type": "string"
+    },
+    "phase_sha256": {
+      "type": "string"
+    },
+    "coeff_sha256": {
+      "type": "string"
+    },
+    "partition": {
+      "enum": [
+        "train",
+        "development",
+        "sealed_test"
+      ]
+    },
+    "n": {
+      "const": 512
+    },
+    "k_min": {
+      "const": 0
+    },
+    "k_max": {
+      "const": 256
+    },
+    "real": {
+      "type": "array",
+      "minItems": 257,
+      "maxItems": 257,
+      "items": {
+        "type": "number"
+      }
+    },
+    "imaginary": {
+      "type": "array",
+      "minItems": 257,
+      "maxItems": 257,
+      "items": {
+        "type": "number"
+      }
+    },
+    "full_reconstruction_max_absolute": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "curve_id",
+    "source_id",
+    "group_id",
+    "flux_sha256",
+    "phase_sha256",
+    "coeff_sha256",
+    "partition",
+    "n",
+    "k_min",
+    "k_max",
+    "real",
+    "imaginary",
+    "full_reconstruction_max_absolute"
+  ]
+}

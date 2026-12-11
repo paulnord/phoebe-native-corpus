@@ -1,0 +1,346 @@
+{
+  "period@primary@star@component": {
+    "value": 1.0,
+    "unit": "d"
+  },
+  "period@secondary@star@component": {
+    "value": 1.0,
+    "unit": "d"
+  },
+  "period@binary@orbit@component": {
+    "value": 1.0,
+    "unit": "d"
+  },
+  "per0@binary@orbit@component": {
+    "value": 0.0,
+    "unit": "deg"
+  },
+  "ecc@binary@orbit@component": {
+    "value": 0.0,
+    "unit": ""
+  },
+  "t0_supconj@binary@orbit@component": {
+    "value": 0.0,
+    "unit": "d"
+  },
+  "long_an@primary@star@component": {
+    "value": 0.0,
+    "unit": "deg"
+  },
+  "long_an@secondary@star@component": {
+    "value": 0.0,
+    "unit": "deg"
+  },
+  "long_an@binary@orbit@component": {
+    "value": 0.0,
+    "unit": "deg"
+  },
+  "syncpar@primary@star@component": {
+    "value": 1.0,
+    "unit": ""
+  },
+  "syncpar@secondary@star@component": {
+    "value": 1.0,
+    "unit": ""
+  },
+  "pitch@primary@star@component": {
+    "value": 0.0,
+    "unit": "deg"
+  },
+  "pitch@secondary@star@component": {
+    "value": 0.0,
+    "unit": "deg"
+  },
+  "yaw@primary@star@component": {
+    "value": 0.0,
+    "unit": "deg"
+  },
+  "yaw@secondary@star@component": {
+    "value": 0.0,
+    "unit": "deg"
+  },
+  "gravb_bol@primary@star@component": {
+    "value": 0.32,
+    "unit": ""
+  },
+  "gravb_bol@secondary@star@component": {
+    "value": 0.32,
+    "unit": ""
+  },
+  "irrad_frac_refl_bol@primary@star@component": {
+    "value": 0.6,
+    "unit": ""
+  },
+  "irrad_frac_refl_bol@secondary@star@component": {
+    "value": 0.6,
+    "unit": ""
+  },
+  "irrad_frac_lost_bol@primary@star@component": {
+    "value": 0.4,
+    "unit": ""
+  },
+  "irrad_frac_lost_bol@secondary@star@component": {
+    "value": 0.4,
+    "unit": ""
+  },
+  "abun@primary@star@component": {
+    "value": 0.0,
+    "unit": ""
+  },
+  "abun@secondary@star@component": {
+    "value": 0.0,
+    "unit": ""
+  },
+  "loghefrac@primary@star@component": {
+    "value": 0.0,
+    "unit": ""
+  },
+  "loghefrac@secondary@star@component": {
+    "value": 0.0,
+    "unit": ""
+  },
+  "atm@primary@phoebe01@phoebe@compute": {
+    "value": "ck2004",
+    "unit": ""
+  },
+  "atm@secondary@phoebe01@phoebe@compute": {
+    "value": "ck2004",
+    "unit": ""
+  },
+  "Av@system": {
+    "value": 0.0,
+    "unit": ""
+  },
+  "Rv@system": {
+    "value": 3.1,
+    "unit": ""
+  },
+  "distance@system": {
+    "value": 1.0,
+    "unit": "m"
+  },
+  "pblum_mode@observed_lc@lc@dataset": {
+    "value": "component-coupled",
+    "unit": ""
+  },
+  "pblum@primary@observed_lc@lc@dataset": {
+    "value": 12.566370614359172,
+    "unit": "W"
+  },
+  "pblum@secondary@observed_lc@lc@dataset": {
+    "value": 12.566370614359172,
+    "unit": "W"
+  },
+  "intens_weighting@observed_lc@lc@dataset": {
+    "value": "energy",
+    "unit": ""
+  },
+  "exptime@observed_lc@lc@dataset": {
+    "value": 0.0,
+    "unit": "s"
+  },
+  "fti_method@observed_lc@phoebe01@phoebe@compute": {
+    "value": "none",
+    "unit": ""
+  },
+  "fti_oversample@observed_lc@phoebe01@phoebe@compute": {
+    "value": 5,
+    "unit": ""
+  },
+  "ld_mode@primary@observed_lc@lc@dataset": {
+    "value": "interp",
+    "unit": ""
+  },
+  "ld_mode@secondary@observed_lc@lc@dataset": {
+    "value": "interp",
+    "unit": ""
+  },
+  "ld_func@primary@observed_lc@lc@dataset": {
+    "value": "logarithmic",
+    "unit": ""
+  },
+  "ld_func@secondary@observed_lc@lc@dataset": {
+    "value": "logarithmic",
+    "unit": ""
+  },
+  "ld_coeffs@primary@observed_lc@lc@dataset": {
+    "value": [
+      0.5,
+      0.5
+    ],
+    "unit": ""
+  },
+  "ld_coeffs@secondary@observed_lc@lc@dataset": {
+    "value": [
+      0.5,
+      0.5
+    ],
+    "unit": ""
+  },
+  "ld_coeffs_source@primary@observed_lc@lc@dataset": {
+    "value": "auto",
+    "unit": ""
+  },
+  "ld_coeffs_source@secondary@observed_lc@lc@dataset": {
+    "value": "auto",
+    "unit": ""
+  },
+  "ld_mode_bol@primary@star@component": {
+    "value": "lookup",
+    "unit": ""
+  },
+  "ld_mode_bol@secondary@star@component": {
+    "value": "lookup",
+    "unit": ""
+  },
+  "ld_func_bol@primary@star@component": {
+    "value": "logarithmic",
+    "unit": ""
+  },
+  "ld_func_bol@secondary@star@component": {
+    "value": "logarithmic",
+    "unit": ""
+  },
+  "ld_coeffs_bol@primary@star@component": {
+    "value": [
+      0.5,
+      0.5
+    ],
+    "unit": ""
+  },
+  "ld_coeffs_bol@secondary@star@component": {
+    "value": [
+      0.5,
+      0.5
+    ],
+    "unit": ""
+  },
+  "extrapolation_max_frac@primary@phoebe01@phoebe@compute": {
+    "value": 0.25,
+    "unit": ""
+  },
+  "extrapolation_max_frac@secondary@phoebe01@phoebe@compute": {
+    "value": 0.25,
+    "unit": ""
+  },
+  "eclipse_method@phoebe01@phoebe@compute": {
+    "value": "native",
+    "unit": ""
+  },
+  "irrad_method@phoebe01@phoebe@compute": {
+    "value": "horvat",
+    "unit": ""
+  },
+  "phases_t0@binary@observed_lc@lc@dataset": {
+    "value": "t0_supconj",
+    "unit": ""
+  },
+  "phases_period@binary@observed_lc@lc@dataset": {
+    "value": "period",
+    "unit": ""
+  },
+  "mesh_method@primary@phoebe01@phoebe@compute": {
+    "value": "marching",
+    "unit": ""
+  },
+  "mesh_method@secondary@phoebe01@phoebe@compute": {
+    "value": "marching",
+    "unit": ""
+  },
+  "ntriangles@primary@phoebe01@phoebe@compute": {
+    "value": 1500,
+    "unit": ""
+  },
+  "ntriangles@secondary@phoebe01@phoebe@compute": {
+    "value": 1500,
+    "unit": ""
+  },
+  "distortion_method@primary@phoebe01@phoebe@compute": {
+    "value": "roche",
+    "unit": ""
+  },
+  "distortion_method@secondary@phoebe01@phoebe@compute": {
+    "value": "roche",
+    "unit": ""
+  },
+  "dynamics_method@phoebe01@phoebe@compute": {
+    "value": "keplerian",
+    "unit": ""
+  },
+  "l3@observed_lc@lc@dataset": {
+    "value": 0.0,
+    "unit": "W / m2"
+  },
+  "l3_frac@observed_lc@lc@dataset": {
+    "value": 0.0,
+    "unit": ""
+  },
+  "l3_mode@observed_lc@lc@dataset": {
+    "value": "flux",
+    "unit": ""
+  },
+  "dpdt@binary@orbit@component": {
+    "value": 0.0,
+    "unit": "s / yr"
+  },
+  "dperdt@binary@orbit@component": {
+    "value": 0.0,
+    "unit": "deg / yr"
+  },
+  "ltte@phoebe01@phoebe@compute": {
+    "value": false,
+    "unit": ""
+  },
+  "horizon_method@phoebe01@phoebe@compute": {
+    "value": "boolean",
+    "unit": ""
+  },
+  "atm_extrapolation_method@primary@phoebe01@phoebe@compute": {
+    "value": "linear",
+    "unit": ""
+  },
+  "atm_extrapolation_method@secondary@phoebe01@phoebe@compute": {
+    "value": "linear",
+    "unit": ""
+  },
+  "ld_extrapolation_method@primary@phoebe01@phoebe@compute": {
+    "value": "nearest",
+    "unit": ""
+  },
+  "ld_extrapolation_method@secondary@phoebe01@phoebe@compute": {
+    "value": "nearest",
+    "unit": ""
+  },
+  "blending_method@primary@phoebe01@phoebe@compute": {
+    "value": "blackbody",
+    "unit": ""
+  },
+  "blending_method@secondary@phoebe01@phoebe@compute": {
+    "value": "blackbody",
+    "unit": ""
+  },
+  "ld_coeffs_source_bol@primary@star@component": {
+    "value": "auto",
+    "unit": ""
+  },
+  "ld_coeffs_source_bol@secondary@star@component": {
+    "value": "auto",
+    "unit": ""
+  },
+  "vgamma@system": {
+    "value": 0.0,
+    "unit": "km / s"
+  },
+  "phases_dpdt@binary@observed_lc@lc@dataset": {
+    "value": "dpdt",
+    "unit": ""
+  },
+  "t0@system": {
+    "value": 0.0,
+    "unit": "d"
+  },
+  "ebv@system": {
+    "value": 0.0,
+    "unit": ""
+  }
+}

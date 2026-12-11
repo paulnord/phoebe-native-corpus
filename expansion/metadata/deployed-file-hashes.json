@@ -1,0 +1,34 @@
+{
+  "cabbage": {
+    "expansion/software/original-worker/common.py": "7833b966f810e5644618e02915cce978fee7d3f51b9a8854f044966102fb86a8",
+    "expansion/software/original-worker/worker.py": "c4a5516b52280d0d9b2b33af55f4df5231e5ab30b68bfd442dd6058e54b1c7d4",
+    "expansion/software/node.py": "7af9c2d31f4bb8243c36818d8c50f8ce4cb973cd1f37a8bfe824759110a9507c",
+    "expansion/software/pinned/ordinary.py": "a6f9e30292245dcdebdebccd586a7e0582654094cf3c8dfce963094e742200b2",
+    "expansion/software/pinned/hot.py": "16d950f296d18977baef132ef0742ae686e20a3a650124f13e49c81f2a708324",
+    "expansion/software/pinned/native_planck.py": "0012f9b7a186c74533e0b83af039a71a566b8b2de864692601a79ee276def26d"
+  },
+  "ada": {
+    "expansion/software/original-worker/common.py": "7833b966f810e5644618e02915cce978fee7d3f51b9a8854f044966102fb86a8",
+    "expansion/software/original-worker/worker.py": "c4a5516b52280d0d9b2b33af55f4df5231e5ab30b68bfd442dd6058e54b1c7d4",
+    "expansion/software/node.py": "7af9c2d31f4bb8243c36818d8c50f8ce4cb973cd1f37a8bfe824759110a9507c",
+    "expansion/software/pinned/ordinary.py": "a6f9e30292245dcdebdebccd586a7e0582654094cf3c8dfce963094e742200b2",
+    "expansion/software/pinned/hot.py": "16d950f296d18977baef132ef0742ae686e20a3a650124f13e49c81f2a708324",
+    "expansion/software/pinned/native_planck.py": "0012f9b7a186c74533e0b83af039a71a566b8b2de864692601a79ee276def26d"
+  },
+  "boole": {
+    "expansion/software/original-worker/common.py": "7833b966f810e5644618e02915cce978fee7d3f51b9a8854f044966102fb86a8",
+    "expansion/software/original-worker/worker.py": "c4a5516b52280d0d9b2b33af55f4df5231e5ab30b68bfd442dd6058e54b1c7d4",
+    "expansion/software/node.py": "7af9c2d31f4bb8243c36818d8c50f8ce4cb973cd1f37a8bfe824759110a9507c",
+    "expansion/software/pinned/ordinary.py": "a6f9e30292245dcdebdebccd586a7e0582654094cf3c8dfce963094e742200b2",
+    "expansion/software/pinned/hot.py": "16d950f296d18977baef132ef0742ae686e20a3a650124f13e49c81f2a708324",
+    "expansion/software/pinned/native_planck.py": "0012f9b7a186c74533e0b83af039a71a566b8b2de864692601a79ee276def26d"
+  },
+  "somerville": {
+    "expansion/software/common.py": "44edd81d78cde29c58f0b716e537774c7d53c527e1d23902200220f62e00e353",
+    "expansion/software/worker.py": "1224d1b3838ea8762462bad65df8fc2a39f30c0dc483d5c1f31df0ba508f5b34",
+    "expansion/software/node.py": "7af9c2d31f4bb8243c36818d8c50f8ce4cb973cd1f37a8bfe824759110a9507c",
+    "expansion/software/pinned/ordinary.py": "a6f9e30292245dcdebdebccd586a7e0582654094cf3c8dfce963094e742200b2",
+    "expansion/software/pinned/hot.py": "16d950f296d18977baef132ef0742ae686e20a3a650124f13e49c81f2a708324",
+    "expansion/software/pinned/native_planck.py": "0012f9b7a186c74533e0b83af039a71a566b8b2de864692601a79ee276def26d"
+  }
+}

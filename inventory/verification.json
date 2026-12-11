@@ -1,0 +1,13 @@
+{
+  "base_files_verified": 61,
+  "base_rows_unchanged": 50638,
+  "sealed_base_rows_unchanged": 9438,
+  "expansion_curves_verified": 2022,
+  "separate_native_refusals": 1267,
+  "distinct_new_neighborhoods": 1262,
+  "minimum_archive_distance": 1.0153973130181484,
+  "minimum_between_new_partitions_distance": 1.5601942533966071,
+  "exclusion_distance": 1.0,
+  "maximum_full_fft_reconstruction_error": 1.3322676295501878e-15,
+  "schema_validated": true
+}

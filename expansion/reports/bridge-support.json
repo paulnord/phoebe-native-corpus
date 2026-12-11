@@ -1,0 +1,1 @@
+{"method":"PHOEBE interpolate_imus, energy weighted, extrapolation disabled for table preflight","mu":[0.2,0.7,1.0],"probed":1488,"supported":650,"table_sha256":{"Bolometric:900-40000":"fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1","Johnson:V":"bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"}}

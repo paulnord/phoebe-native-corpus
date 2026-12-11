@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/paulnord/phoebe-native-corpus/v1.0.0/schema/curve.schema.json",
-  "title": "PHOEBE native light curve v1.0.0",
+  "$id": "urn:phoebe-native-corpus:1.1.0:curve",
+  "title": "PHOEBE native light-curve corpus v1.1.0",
   "type": "object",
   "description": "One successful native PHOEBE target and its physical inputs, numerical settings and protected split.",
   "properties": {
@@ -94,6 +94,100 @@
     "fft_training_ready": {
       "type": "boolean",
       "description": "FFT-ready row assigned to the training partition."
+    },
+    "flux_native_W_m2": {
+      "type": "array",
+      "items": {
+        "type": "number",
+        "exclusiveMinimum": 0
+      },
+      "minItems": 512,
+      "maxItems": 512,
+      "description": "Unscaled native PHOEBE flux in watts per square metre."
+    },
+    "normalization_native_W_m2": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "description": "Median over the 512 native samples, in W/m\u00b2."
+    },
+    "native_flux_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "region": {
+      "type": "string"
+    },
+    "stratum": {
+      "type": "string"
+    },
+    "variant": {
+      "type": "string"
+    },
+    "pilot": {
+      "type": "boolean"
+    },
+    "neighborhood_id": {
+      "type": "string"
+    },
+    "proposed_projected_separation_ratio": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "native_settings": {
+      "type": "object",
+      "description": "Runtime PHOEBE parameter twigs and native units, read back from the live binary."
+    },
+    "driver_parameters": {
+      "type": "object",
+      "description": "Exact arguments of the archived driver. Actual dependent radii are reported under derived."
+    },
+    "host": {
+      "type": "string"
+    },
+    "physics_commit": {
+      "type": "string"
+    },
+    "physics_sha256": {
+      "type": "string"
+    },
+    "table_sha256": {
+      "type": "object"
+    },
+    "phoebe_version": {
+      "const": "2.5.4"
+    },
+    "native_features": {
+      "type": "array",
+      "maxItems": 0
+    },
+    "numerical_profile": {
+      "type": "object"
+    },
+    "runtime_environment_ref": {
+      "type": "string"
+    },
+    "source_registry_ref": {
+      "type": "string"
+    },
+    "quota_included": {
+      "type": "boolean"
+    },
+    "corpus_membership": {
+      "enum": [
+        "quota",
+        "partial_group"
+      ]
+    },
+    "native_attempt": {
+      "type": "object"
+    },
+    "parent_design_id": {
+      "type": "string"
+    },
+    "physical_design_id": {
+      "type": "string"
     }
   },
   "required": [
@@ -984,10 +1078,69 @@
         "flux_multiplier": {
           "type": "number",
           "description": "Archived multiplicative scaling following median normalization."
+        },
+        "phase_sha256": {
+          "type": "string"
+        },
+        "horizon_sha256": {
+          "type": "string"
         }
       },
       "required": [],
       "additionalProperties": false
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "source": {
+            "enum": [
+              "expansion-hot",
+              "expansion-ordinary"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "flux_native_W_m2",
+          "normalization_native_W_m2",
+          "native_flux_sha256",
+          "region",
+          "stratum",
+          "variant",
+          "pilot",
+          "neighborhood_id",
+          "proposed_projected_separation_ratio",
+          "native_settings",
+          "driver_parameters",
+          "host",
+          "physics_commit",
+          "physics_sha256",
+          "table_sha256",
+          "phoebe_version",
+          "native_features",
+          "numerical_profile",
+          "runtime_environment_ref",
+          "source_registry_ref",
+          "quota_included",
+          "corpus_membership",
+          "native_attempt",
+          "parent_design_id",
+          "physical_design_id"
+        ],
+        "properties": {
+          "phase": {
+            "minItems": 512,
+            "maxItems": 512
+          },
+          "flux": {
+            "minItems": 512,
+            "maxItems": 512
+          }
+        }
+      }
+    }
+  ]
 }

@@ -1,0 +1,245 @@
+{
+  "method": "The v1.0.0 independent replay adapter reads only the packaged physical inputs, stored phases, geometry constraints and source registry. The accompanying patch captures native flux before normalization. Each case was originally computed on Cabbage or Boole, then replayed on Ada using matching table files.",
+  "adapter": "base/v1.0.0/replay/run.py",
+  "raw_capture_patch": "expansion/software/replay-raw-flux.patch",
+  "adapter_sha256": "011ab53d50f22d68b4eaa35782c18d0917a83552e57c28351157d0d65217a0d8",
+  "partition": "train",
+  "preregistered_tolerance_in_relative_flux": {
+    "max_absolute": 1e-08,
+    "rms": 1e-09
+  },
+  "within_tolerance": true,
+  "comparisons": [
+    {
+      "curve_id": "534e449f2dde8827ae5eea56d297491238ab2cbcf6bd5254e72757f6009893e1",
+      "source": "expansion-ordinary",
+      "source_id": "e11-train-shallow-contact-0002-single",
+      "original_host": "boole",
+      "raw_native_flux": {
+        "sha256": "cd0b77398c4abeddb29388f9a5a87db90ba14b70de3518cbf0c359a4f31d359c",
+        "original_sha256": "cd0b77398c4abeddb29388f9a5a87db90ba14b70de3518cbf0c359a4f31d359c",
+        "max_absolute_W_m2": 0.0,
+        "rms_W_m2": 0.0
+      },
+      "geometry": "contact",
+      "donor": null,
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "passband": "Johnson:V",
+      "n_samples": 512,
+      "host": "ada",
+      "python": "3.13.18",
+      "phoebe": "2.5.4",
+      "numpy": "2.5.5",
+      "hashes": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "rms": 0.0,
+      "max_absolute": 0.0,
+      "exact": true,
+      "original_flux_sha256": "cceb60fcfca30ba7db511ad8ad920196a92f52efd38e237b1cf1c9fe035009dd",
+      "replay_flux_sha256": "cceb60fcfca30ba7db511ad8ad920196a92f52efd38e237b1cf1c9fe035009dd"
+    },
+    {
+      "curve_id": "b2bb91df47c2acb44ec00150643baef10a9cb5c94960217f33c7df7b43a62117",
+      "source": "expansion-ordinary",
+      "source_id": "e11-train-near-primary-0000-single",
+      "original_host": "cabbage",
+      "raw_native_flux": {
+        "sha256": "c3bbb5e977726357a50c0e25d1c5b23bdef07594be192b5d63c66f57c9d30132",
+        "original_sha256": "1741909755bf37fe8a6c84820338b8179eeda227c7a6026d62ae34accf6147fa",
+        "max_absolute_W_m2": 6.661338147750939e-16,
+        "rms_W_m2": 2.808323899101692e-16
+      },
+      "geometry": "semi-detached",
+      "donor": "primary",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "passband": "Johnson:V",
+      "n_samples": 512,
+      "host": "ada",
+      "python": "3.13.18",
+      "phoebe": "2.5.4",
+      "numpy": "2.5.5",
+      "hashes": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "rms": 1.930459645366694e-16,
+      "max_absolute": 4.440892098500626e-16,
+      "exact": false,
+      "original_flux_sha256": "e63d6b67d71c43532c6f0ca191fa4083f8c3829e3c07c972daafeec7eb46be74",
+      "replay_flux_sha256": "6861c3ec68881af0ea599e512049e23b4fbc5c69e10c7d2f738d941d54beb004"
+    },
+    {
+      "curve_id": "0e1d82c26aaad883d5ca3e8e6393e304d6a165b35e52d7331a5e34e7847a2368",
+      "source": "expansion-ordinary",
+      "source_id": "e11-train-near-secondary-0001-single",
+      "original_host": "boole",
+      "raw_native_flux": {
+        "sha256": "69a94556fcdbdfd38d78cc95c5982ee846a6c42cd7fc174ff7ee351e5149f72d",
+        "original_sha256": "69a94556fcdbdfd38d78cc95c5982ee846a6c42cd7fc174ff7ee351e5149f72d",
+        "max_absolute_W_m2": 0.0,
+        "rms_W_m2": 0.0
+      },
+      "geometry": "semi-detached",
+      "donor": "secondary",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "passband": "Johnson:V",
+      "n_samples": 512,
+      "host": "ada",
+      "python": "3.13.18",
+      "phoebe": "2.5.4",
+      "numpy": "2.5.5",
+      "hashes": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "rms": 0.0,
+      "max_absolute": 0.0,
+      "exact": true,
+      "original_flux_sha256": "1ebfe94607670d42a926cad4eedd54de1eb115f51028f59b310f5da289ea2e0d",
+      "replay_flux_sha256": "1ebfe94607670d42a926cad4eedd54de1eb115f51028f59b310f5da289ea2e0d"
+    },
+    {
+      "curve_id": "a154b1d9b818eb362e9ed05a6d6f21bea8bfe40f57ed7d81ccef8114a7121351",
+      "source": "expansion-ordinary",
+      "source_id": "e11-train-grazing-0000-inside",
+      "original_host": "boole",
+      "raw_native_flux": {
+        "sha256": "aa9eccb839b166ea26e7b2340fb094b87f76601272946cfd3c7e1f103fda06be",
+        "original_sha256": "aa9eccb839b166ea26e7b2340fb094b87f76601272946cfd3c7e1f103fda06be",
+        "max_absolute_W_m2": 0.0,
+        "rms_W_m2": 0.0
+      },
+      "geometry": "detached",
+      "donor": null,
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "passband": "Johnson:V",
+      "n_samples": 512,
+      "host": "ada",
+      "python": "3.13.18",
+      "phoebe": "2.5.4",
+      "numpy": "2.5.5",
+      "hashes": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "rms": 0.0,
+      "max_absolute": 0.0,
+      "exact": true,
+      "original_flux_sha256": "3fadef1cb4bdf620c15164d0c312460407b716995b42cfe9a11156db3b55790b",
+      "replay_flux_sha256": "3fadef1cb4bdf620c15164d0c312460407b716995b42cfe9a11156db3b55790b"
+    },
+    {
+      "curve_id": "e1fd043c0b84ea640e16c5c1c7a843ed50ae06016e78836f388221d77717e429",
+      "source": "expansion-ordinary",
+      "source_id": "e11-train-bridge-3-0002-single",
+      "original_host": "boole",
+      "raw_native_flux": {
+        "sha256": "6d81c155e3210703682729feef6ffe5298deef23fff64be0aa603ec9aad16d47",
+        "original_sha256": "6d81c155e3210703682729feef6ffe5298deef23fff64be0aa603ec9aad16d47",
+        "max_absolute_W_m2": 0.0,
+        "rms_W_m2": 0.0
+      },
+      "geometry": "detached",
+      "donor": null,
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "passband": "Johnson:V",
+      "n_samples": 512,
+      "host": "ada",
+      "python": "3.13.18",
+      "phoebe": "2.5.4",
+      "numpy": "2.5.5",
+      "hashes": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "rms": 0.0,
+      "max_absolute": 0.0,
+      "exact": true,
+      "original_flux_sha256": "324780cd74ad3b55206c658e31cddc419af0a488981b4f13d3cd804cc61fa327",
+      "replay_flux_sha256": "324780cd74ad3b55206c658e31cddc419af0a488981b4f13d3cd804cc61fa327"
+    },
+    {
+      "curve_id": "b351a1c08851c123eccdbee863cb5bab8cef996cef9b0d827f0f0c4a9ae70938",
+      "source": "expansion-hot",
+      "source_id": "e11-train-broad-hot-0000-blackbody",
+      "original_host": "boole",
+      "raw_native_flux": {
+        "sha256": "53486a28a967bd972488b880e3f2d1b7b7b864b398e9ba0a354616738918c681",
+        "original_sha256": "53486a28a967bd972488b880e3f2d1b7b7b864b398e9ba0a354616738918c681",
+        "max_absolute_W_m2": 0.0,
+        "rms_W_m2": 0.0
+      },
+      "geometry": "detached",
+      "donor": null,
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "passband": "Johnson:V",
+      "n_samples": 512,
+      "host": "ada",
+      "python": "3.13.18",
+      "phoebe": "2.5.4",
+      "numpy": "2.5.5",
+      "hashes": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "rms": 0.0,
+      "max_absolute": 0.0,
+      "exact": true,
+      "original_flux_sha256": "c98e7d1cf10139c23e125ae3c97d2e45dcc5ffe04dc39353c159492eeed64bce",
+      "replay_flux_sha256": "c98e7d1cf10139c23e125ae3c97d2e45dcc5ffe04dc39353c159492eeed64bce"
+    },
+    {
+      "curve_id": "e7da4cf28da67ee08ad979db9a1f79a3d7f8438ee994236853d0266db8d779bd",
+      "source": "expansion-hot",
+      "source_id": "e11-train-broad-hot-0000-tmap_sdO",
+      "original_host": "boole",
+      "raw_native_flux": {
+        "sha256": "1dfc990cc1165b473b9aa81c37bebd43bb5c42c3a2886d507306e79d22db9759",
+        "original_sha256": "1dfc990cc1165b473b9aa81c37bebd43bb5c42c3a2886d507306e79d22db9759",
+        "max_absolute_W_m2": 0.0,
+        "rms_W_m2": 0.0
+      },
+      "geometry": "detached",
+      "donor": null,
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "passband": "Johnson:V",
+      "n_samples": 512,
+      "host": "ada",
+      "python": "3.13.18",
+      "phoebe": "2.5.4",
+      "numpy": "2.5.5",
+      "hashes": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "rms": 0.0,
+      "max_absolute": 0.0,
+      "exact": true,
+      "original_flux_sha256": "50f3206660c60446ca5edeeb602a4220812d4facdb49b3ea707024cfed1fdf36",
+      "replay_flux_sha256": "50f3206660c60446ca5edeeb602a4220812d4facdb49b3ea707024cfed1fdf36"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "rows": [
+    {
+      "curve_id": "666ae49301be2c9a4c213cd1fb09ccbfaca4bfd1664f8b4473d63eeea2f4bb22",
+      "source": "expansion-ordinary",
+      "source_id": "e11-train-shallow-contact-0001-single",
+      "geometry": "contact",
+      "donor": null,
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "passband": "Johnson:V",
+      "n_samples": 512,
+      "host": "cabbage",
+      "python": "3.13.18",
+      "phoebe": "2.5.4",
+      "numpy": "2.5.5",
+      "hashes": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "rms": 0.0,
+      "max_absolute": 0.0,
+      "exact": true,
+      "original_flux_sha256": "1b2c2f4af6cd6a9628edf59429457bd2d1a792ca0f50681d16f311216690b592",
+      "replay_flux_sha256": "1b2c2f4af6cd6a9628edf59429457bd2d1a792ca0f50681d16f311216690b592"
+    },
+    {
+      "curve_id": "b2bb91df47c2acb44ec00150643baef10a9cb5c94960217f33c7df7b43a62117",
+      "source": "expansion-ordinary",
+      "source_id": "e11-train-near-primary-0000-single",
+      "geometry": "semi-detached",
+      "donor": "primary",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "passband": "Johnson:V",
+      "n_samples": 512,
+      "host": "cabbage",
+      "python": "3.13.18",
+      "phoebe": "2.5.4",
+      "numpy": "2.5.5",
+      "hashes": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "rms": 1.930459645366694e-16,
+      "max_absolute": 4.440892098500626e-16,
+      "exact": false,
+      "original_flux_sha256": "e63d6b67d71c43532c6f0ca191fa4083f8c3829e3c07c972daafeec7eb46be74",
+      "replay_flux_sha256": "6861c3ec68881af0ea599e512049e23b4fbc5c69e10c7d2f738d941d54beb004"
+    },
+    {
+      "curve_id": "e7da4cf28da67ee08ad979db9a1f79a3d7f8438ee994236853d0266db8d779bd",
+      "source": "expansion-hot",
+      "source_id": "e11-train-broad-hot-0000-tmap_sdO",
+      "geometry": "detached",
+      "donor": null,
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "passband": "Johnson:V",
+      "n_samples": 512,
+      "host": "cabbage",
+      "python": "3.13.18",
+      "phoebe": "2.5.4",
+      "numpy": "2.5.5",
+      "hashes": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "rms": 0.0,
+      "max_absolute": 0.0,
+      "exact": true,
+      "original_flux_sha256": "50f3206660c60446ca5edeeb602a4220812d4facdb49b3ea707024cfed1fdf36",
+      "replay_flux_sha256": "50f3206660c60446ca5edeeb602a4220812d4facdb49b3ea707024cfed1fdf36"
+    }
+  ],
+  "method": "Independent v1.0.0 replay adapter using only packaged inputs, table references and stored phases; all references drawn from training."
+}

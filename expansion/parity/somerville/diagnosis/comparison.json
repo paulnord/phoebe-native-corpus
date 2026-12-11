@@ -1,0 +1,37 @@
+{
+  "repeat": {
+    "environment": {},
+    "max_absolute": 0.000616335966079129,
+    "rms": 0.00023631014460017487,
+    "flux_sha256": "fa45fa55a506e0a49aa4270845578183361b5ef3c5c9c0bfbcdbbe07ef5d1d70",
+    "native_flux_sha256": "af5c50ca07c60246b17f03b0503e6391b211fcc583cb89273bf6b28b5e9ade10"
+  },
+  "blas-haswell": {
+    "environment": {
+      "OPENBLAS_CORETYPE": "Haswell"
+    },
+    "max_absolute": 2.220446049250313e-16,
+    "rms": 1.8027775184845912e-16,
+    "flux_sha256": "608581f3c40ded7a5f51f119712b72b9725683330f1ad4f6cbebb5c663c42d1e",
+    "native_flux_sha256": "28cfa651d2c404398ccea6a7854e17f67f8330829c0e0b7ad881da4868c158ad"
+  },
+  "numpy-v3": {
+    "environment": {
+      "NPY_DISABLE_CPU_FEATURES": "X86_V4,AVX512F,AVX512CD,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL"
+    },
+    "max_absolute": 0.000616335966079129,
+    "rms": 0.00023631014460018956,
+    "flux_sha256": "78cb405df2ba5d875936760cd4713d490111615a81d55197e1b78e57e70c7efb",
+    "native_flux_sha256": "ba0454c88a854d40ee68986456dacd18ef8421d624146bf83d9f8e47301804dd"
+  },
+  "both": {
+    "environment": {
+      "OPENBLAS_CORETYPE": "Haswell",
+      "NPY_DISABLE_CPU_FEATURES": "X86_V4,AVX512F,AVX512CD,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL"
+    },
+    "max_absolute": 0.0,
+    "rms": 0.0,
+    "flux_sha256": "cd090eb7fc2d4081a43e1c7f3181af034dd78b3e44748b599e5239cba17d06c1",
+    "native_flux_sha256": "ed3aea4f4fad23d9f26eba155341d04c34a1dcb8d8d9bdc3cc7f7bc94177c66c"
+  }
+}

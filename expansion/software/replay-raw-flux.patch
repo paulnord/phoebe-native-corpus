@@ -1,0 +1,22 @@
+--- a/run.py
++++ b/run.py
+@@ -102,6 +102,11 @@
+     binary.set_value_all('extrapolation_max_frac',value=s['atmosphere_extrapolation_max_fraction'])
+     binary.run_compute(model='audit',progressbar=False)
+     flux=np.asarray(binary.get_value('fluxes',model='audit',dataset='observed_lc'))
++    raw_difference = flux - np.asarray(row['flux_native_W_m2'])
++    raw_result = dict(sha256=hashlib.sha256(flux.astype('<f8').tobytes()).hexdigest(),
++                      original_sha256=row['native_flux_sha256'],
++                      max_absolute_W_m2=float(np.max(np.abs(raw_difference))),
++                      rms_W_m2=float(np.sqrt(np.mean(raw_difference**2))))
+     rule=s['flux_normalization']
+     if rule=='median_excluding_last':
+         flux=flux/np.median(flux[:-1])
+@@ -123,6 +128,7 @@
+     original=np.asarray(row['flux'])
+     difference=flux-original
+     return dict(curve_id=row['curve_id'],source=row['source'],source_id=row['source_id'],
++        original_host=row['host'],raw_native_flux=raw_result,
+         geometry=kind,donor=donor,atmospheres=[p[k]['atmosphere'] for k in ('primary','secondary')],
+         passband=s['passband'],n_samples=len(flux),host=platform.node(),
+         python=platform.python_version(),phoebe=phoebe.__version__,numpy=np.__version__,

@@ -1,0 +1,10 @@
+partition,membership,variant,curves,either_detected,primary_detected,secondary_detected,inconclusive
+development,quota,inside,10,10,10,10,0
+development,quota,near,10,0,0,0,0
+development,quota,outside,10,0,0,0,0
+sealed_test,quota,inside,10,10,10,10,0
+sealed_test,quota,near,10,0,0,0,0
+sealed_test,quota,outside,10,0,0,0,0
+train,quota,inside,150,150,150,150,0
+train,quota,near,150,0,0,0,0
+train,quota,outside,150,0,0,0,0
