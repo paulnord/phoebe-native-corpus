@@ -1,0 +1,107 @@
+{
+  "version": "1.0.0",
+  "permanently_held_out_partition": "sealed_test",
+  "role_priority_highest_first": [
+    "sealed_test",
+    "development",
+    "diagnostic",
+    "train"
+  ],
+  "original_split_to_role": {
+    "train": [
+      "axis",
+      "broad",
+      "grid",
+      "nominal",
+      "orbit_surface",
+      "refine",
+      "slice_inclination",
+      "slice_omega",
+      "target",
+      "train",
+      "train_short",
+      "train_ui"
+    ],
+    "development": [
+      "dev",
+      "tune",
+      "val",
+      "val_short",
+      "val_ui",
+      "valid",
+      "validation",
+      "validation_grazing"
+    ],
+    "sealed_test": [
+      "angle_between",
+      "angle_slice",
+      "axis_test",
+      "blind",
+      "blind_boundary",
+      "blind_contact",
+      "blind_path",
+      "blind_short",
+      "blind_test",
+      "blind_ui",
+      "boundary",
+      "confirm",
+      "eight_slider",
+      "enriched",
+      "faces",
+      "final",
+      "fresh",
+      "grazing",
+      "historical",
+      "holdout",
+      "inclination_between",
+      "inclination_slice",
+      "independent",
+      "joint_local",
+      "joint_wide",
+      "pair_test",
+      "path",
+      "preset",
+      "real",
+      "test",
+      "three_slider",
+      "track"
+    ],
+    "diagnostic": [
+      "atlas_anchor",
+      "blackbody_at_published_T",
+      "coordinated",
+      "corners",
+      "equal_radii",
+      "external_contact",
+      "grazing_seed",
+      "internal_contact",
+      "no_eclipse_seed",
+      "pilot",
+      "probe",
+      "regression",
+      "resolution",
+      "sweep"
+    ]
+  },
+  "overrides": [
+    "Ordinary smoke runs are diagnostics.",
+    "Historical hot-wide and M 3-1 calibration IDs, and joint tuning and calibration folds, receive at least development protection.",
+    "All hard-linked records inherit the most restrictive role, including original memberships of matching native refusals."
+  ],
+  "group_rules": [
+    "Source-scoped original IDs, supplied groups or clusters, including atmosphere pairs and explicit sweep series.",
+    "Old hot-wide radius-pair cells reconstructed using the source group formula, and ordinary survey geometry and design cells.",
+    "Exact physical binary design across atmosphere and numerical configurations. Also compare geometry, donor, period, inclination, eccentricity, mass, mass ratio, both temperatures and both fractional radii to 12 significant digits. Ignore circular periastron orientation for this grouping.",
+    "Referenced resolution tests, conditional slider lines, paired slider tests, step variants and held-out probe series."
+  ],
+  "lineage_only": [
+    "A design sampled near a parent, or a bridge design referring to a wider anchor, may cross effective partitions. Both endpoints are flagged."
+  ],
+  "manifests": {
+    "curve_partition": "manifests/curves.csv.gz",
+    "groups": "manifests/groups.jsonl.gz",
+    "original_memberships": "manifests/source-memberships.jsonl.gz",
+    "historical_aggregate_memberships": "manifests/aggregate-memberships.jsonl.gz",
+    "cross_partition_lineage": "manifests/related-designs.csv.gz"
+  }
+}

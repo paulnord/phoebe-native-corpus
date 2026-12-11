@@ -1,0 +1,252 @@
+{
+  "public_hot_demo_copies_verified": 5,
+  "convenience_archive_success_arrays_verified": {
+    "training.npz@share": 20298,
+    "exact-data.npz@share": 708,
+    "blind.npz@phoebe-slider-training-20261119": 368,
+    "train.npz@phoebe-slider-training-20261119": 1510,
+    "validation.npz@phoebe-slider-training-20261119": 386,
+    "blind.npz@phoebe-near-lobe-20261119": 106,
+    "train.npz@phoebe-near-lobe-20261119": 499,
+    "validation.npz@phoebe-near-lobe-20261119": 111,
+    "advanced-physics-curves.npz@phoebe-advanced-training-20261119": 1056,
+    "no-heating-curves.npz@phoebe-no-heating-20261119": 852
+  },
+  "ordinary-v012-results.tar.gz": {
+    "identical_native_or_generator_members": 7
+  },
+  "ordinary-sealed-results.tar.gz": {
+    "identical_native_or_generator_members": 8
+  },
+  "checkout_copies": [
+    {
+      "original": "~/phoebe-joint-hot/experiments/literature_local/artifacts/literature-local-curves.npz",
+      "copy": "~/phoebe-m31-bridge/experiments/literature_local/artifacts/literature-local-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/literature_local/artifacts/literature-local-curves.npz",
+      "copy": "~/phoebe-dev-integration/experiments/literature_local/artifacts/literature-local-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/literature_local/artifacts/literature-local-curves.npz",
+      "copy": "~/phoebe-ordinary-training/experiments/literature_local/artifacts/literature-local-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/literature_local/artifacts/literature-local-curves.npz",
+      "copy": "~/phoebe-m31-v020-review/experiments/literature_local/artifacts/literature-local-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/literature_local/artifacts/literature-local-curves.npz",
+      "copy": "~/phoebe-cabbage-training/experiments/literature_local/artifacts/literature-local-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/literature_local/artifacts/literature-local-curves.npz",
+      "copy": "~/phoebe-ordinary-dev/experiments/literature_local/artifacts/literature-local-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/literature_local/artifacts/literature-local-curves.npz",
+      "copy": "~/phoebe-hot-dev-package/experiments/literature_local/artifacts/literature-local-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/contact/artifacts/contact-curves-v2.npz",
+      "copy": "~/phoebe-m31-bridge/experiments/contact/artifacts/contact-curves-v2.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/contact/artifacts/contact-curves-v2.npz",
+      "copy": "~/phoebe-dev-integration/experiments/contact/artifacts/contact-curves-v2.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/contact/artifacts/contact-curves-v2.npz",
+      "copy": "~/phoebe-ordinary-training/experiments/contact/artifacts/contact-curves-v2.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/contact/artifacts/contact-curves-v2.npz",
+      "copy": "~/phoebe-m31-v020-review/experiments/contact/artifacts/contact-curves-v2.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/contact/artifacts/contact-curves-v2.npz",
+      "copy": "~/phoebe-cabbage-training/experiments/contact/artifacts/contact-curves-v2.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/contact/artifacts/contact-curves-v2.npz",
+      "copy": "~/phoebe-ordinary-dev/experiments/contact/artifacts/contact-curves-v2.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/contact/artifacts/contact-curves-v2.npz",
+      "copy": "~/phoebe-hot-dev-package/experiments/contact/artifacts/contact-curves-v2.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/contact/artifacts/contact-curves.npz",
+      "copy": "~/phoebe-m31-bridge/experiments/contact/artifacts/contact-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/contact/artifacts/contact-curves.npz",
+      "copy": "~/phoebe-dev-integration/experiments/contact/artifacts/contact-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/contact/artifacts/contact-curves.npz",
+      "copy": "~/phoebe-ordinary-training/experiments/contact/artifacts/contact-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/contact/artifacts/contact-curves.npz",
+      "copy": "~/phoebe-m31-v020-review/experiments/contact/artifacts/contact-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/contact/artifacts/contact-curves.npz",
+      "copy": "~/phoebe-cabbage-training/experiments/contact/artifacts/contact-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/contact/artifacts/contact-curves.npz",
+      "copy": "~/phoebe-ordinary-dev/experiments/contact/artifacts/contact-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/contact/artifacts/contact-curves.npz",
+      "copy": "~/phoebe-hot-dev-package/experiments/contact/artifacts/contact-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/semi_detached/artifacts/semi-curves.npz",
+      "copy": "~/phoebe-m31-bridge/experiments/semi_detached/artifacts/semi-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/semi_detached/artifacts/semi-curves.npz",
+      "copy": "~/phoebe-dev-integration/experiments/semi_detached/artifacts/semi-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/semi_detached/artifacts/semi-curves.npz",
+      "copy": "~/phoebe-ordinary-training/experiments/semi_detached/artifacts/semi-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/semi_detached/artifacts/semi-curves.npz",
+      "copy": "~/phoebe-m31-v020-review/experiments/semi_detached/artifacts/semi-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/semi_detached/artifacts/semi-curves.npz",
+      "copy": "~/phoebe-cabbage-training/experiments/semi_detached/artifacts/semi-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/semi_detached/artifacts/semi-curves.npz",
+      "copy": "~/phoebe-ordinary-dev/experiments/semi_detached/artifacts/semi-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/semi_detached/artifacts/semi-curves.npz",
+      "copy": "~/phoebe-hot-dev-package/experiments/semi_detached/artifacts/semi-curves.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/boundary_pilot/artifacts/boundary-pilot.npz",
+      "copy": "~/phoebe-m31-bridge/experiments/boundary_pilot/artifacts/boundary-pilot.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/boundary_pilot/artifacts/boundary-pilot.npz",
+      "copy": "~/phoebe-dev-integration/experiments/boundary_pilot/artifacts/boundary-pilot.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/boundary_pilot/artifacts/boundary-pilot.npz",
+      "copy": "~/phoebe-ordinary-training/experiments/boundary_pilot/artifacts/boundary-pilot.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/boundary_pilot/artifacts/boundary-pilot.npz",
+      "copy": "~/phoebe-m31-v020-review/experiments/boundary_pilot/artifacts/boundary-pilot.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/boundary_pilot/artifacts/boundary-pilot.npz",
+      "copy": "~/phoebe-cabbage-training/experiments/boundary_pilot/artifacts/boundary-pilot.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/boundary_pilot/artifacts/boundary-pilot.npz",
+      "copy": "~/phoebe-ordinary-dev/experiments/boundary_pilot/artifacts/boundary-pilot.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/boundary_pilot/artifacts/boundary-pilot.npz",
+      "copy": "~/phoebe-hot-dev-package/experiments/boundary_pilot/artifacts/boundary-pilot.npz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/grazing/artifacts/confirmation.jsonl.gz",
+      "copy": "~/phoebe-m31-bridge/experiments/grazing/artifacts/confirmation.jsonl.gz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/grazing/artifacts/confirmation.jsonl.gz",
+      "copy": "~/phoebe-dev-integration/experiments/grazing/artifacts/confirmation.jsonl.gz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/grazing/artifacts/confirmation.jsonl.gz",
+      "copy": "~/phoebe-ordinary-training/experiments/grazing/artifacts/confirmation.jsonl.gz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/grazing/artifacts/confirmation.jsonl.gz",
+      "copy": "~/phoebe-m31-v020-review/experiments/grazing/artifacts/confirmation.jsonl.gz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/grazing/artifacts/confirmation.jsonl.gz",
+      "copy": "~/phoebe-cabbage-training/experiments/grazing/artifacts/confirmation.jsonl.gz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/grazing/artifacts/confirmation.jsonl.gz",
+      "copy": "~/phoebe-ordinary-dev/experiments/grazing/artifacts/confirmation.jsonl.gz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/grazing/artifacts/confirmation.jsonl.gz",
+      "copy": "~/phoebe-hot-dev-package/experiments/grazing/artifacts/confirmation.jsonl.gz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/grazing/artifacts/pilot.jsonl.gz",
+      "copy": "~/phoebe-m31-bridge/experiments/grazing/artifacts/pilot.jsonl.gz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/grazing/artifacts/pilot.jsonl.gz",
+      "copy": "~/phoebe-dev-integration/experiments/grazing/artifacts/pilot.jsonl.gz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/grazing/artifacts/pilot.jsonl.gz",
+      "copy": "~/phoebe-ordinary-training/experiments/grazing/artifacts/pilot.jsonl.gz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/grazing/artifacts/pilot.jsonl.gz",
+      "copy": "~/phoebe-m31-v020-review/experiments/grazing/artifacts/pilot.jsonl.gz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/grazing/artifacts/pilot.jsonl.gz",
+      "copy": "~/phoebe-cabbage-training/experiments/grazing/artifacts/pilot.jsonl.gz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/grazing/artifacts/pilot.jsonl.gz",
+      "copy": "~/phoebe-ordinary-dev/experiments/grazing/artifacts/pilot.jsonl.gz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/grazing/artifacts/pilot.jsonl.gz",
+      "copy": "~/phoebe-hot-dev-package/experiments/grazing/artifacts/pilot.jsonl.gz"
+    },
+    {
+      "original": "~/phoebe-joint-hot/experiments/joint-hot/data/training-curves.jsonl.gz",
+      "copy": "~/phoebe-dev-integration/experiments/joint-hot/data/training-curves.jsonl.gz"
+    }
+  ],
+  "joint_github_raw_sha256": "c3eca4fac5f37165ebff2b07fa0b48262a9b6676126b38efc75d61293bf0b8ee",
+  "joint_copy_matches": {
+    "hot-wide": 2400,
+    "m31": 1200
+  },
+  "precompute_proposals": {
+    "hot-wide": 141,
+    "m31": 343,
+    "joint-blind": 53
+  },
+  "hot_wide_horizon_files": 936,
+  "raw_checkpoint_comparison": {
+    "hot-wide": {
+      "successful_original_checkpoint_rows": 3000,
+      "refused_original_checkpoint_rows": 811
+    },
+    "m31": {
+      "successful_original_checkpoint_rows": 1968,
+      "refused_original_checkpoint_rows": 72
+    },
+    "joint-blind": {
+      "successful_original_checkpoint_rows": 291,
+      "refused_original_checkpoint_rows": 29
+    }
+  },
+  "aggregate_identity_crosscheck": {
+    "rows": 25894,
+    "disambiguated_by_source_id": 13
+  }
+}

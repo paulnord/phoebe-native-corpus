@@ -1,0 +1,81 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-11",
+  "original_files_and_arrays": {
+    "unique_curves_compared_with_original_arrays": 50638,
+    "source_memberships_compared_with_original_arrays": 57087,
+    "source_array_comparisons_by_source": {
+      "advanced": 2400,
+      "boundary": 60,
+      "conditional": 246,
+      "contact-v1": 192,
+      "contact-v2": 628,
+      "eccentric-lobe": 164,
+      "eight-slider": 3557,
+      "github-joint-training": 3600,
+      "grazing-confirmation": 110,
+      "grazing-pilot": 100,
+      "hot-geometry-screens": 43,
+      "hot-independent": 163,
+      "hot-pilot": 238,
+      "hot-wide": 3000,
+      "joint-blind": 291,
+      "literature": 3103,
+      "literature-local": 306,
+      "m31": 1968,
+      "mesh-check": 18,
+      "narrow-app-grid": 12,
+      "near-lobe": 716,
+      "no-heating": 852,
+      "ordinary": 6166,
+      "regional": 1344,
+      "regional-historical": 141,
+      "regional-probes": 27,
+      "regression-fixture": 1,
+      "semi": 648,
+      "slider-sweeps": 462,
+      "slider-training": 2264,
+      "strict-verification": 83,
+      "surrogate": 1114,
+      "surrogate-10k": 10130,
+      "temperature-sweep": 84,
+      "three-slider": 2693,
+      "wide-10k": 10151,
+      "wide-app-grid": 12
+    },
+    "original_files_rehashed": 48932,
+    "source_bytes_rehashed": 633894869,
+    "phase_and_flux_mismatches": 0,
+    "source_file_checksum_mismatches": 0
+  },
+  "packaged_records": {
+    "curve_rows_verified": 50638,
+    "phase_and_flux_arrays_verified": 101276,
+    "partitions": {
+      "train": 35040,
+      "development": 5460,
+      "diagnostic": 700,
+      "sealed_test": 9438
+    },
+    "protected_groups_verified": 34175,
+    "original_source_memberships": 57087,
+    "aggregate_success_memberships": 25894,
+    "native_refusal_records": 6303,
+    "joint_hot_matches": {
+      "m31": 1200,
+      "hot-wide": 2400
+    },
+    "validated_against_json_schema": true
+  },
+  "aggregate_identity": {
+    "rows": 25894,
+    "disambiguated_by_source_id": 13
+  },
+  "second_host_replays": {
+    "host": "Ada",
+    "checked": 9,
+    "bit_identical": 9,
+    "maximum_absolute_flux_difference": 0.0,
+    "maximum_rms_flux_difference": 0.0
+  }
+}

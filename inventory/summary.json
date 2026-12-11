@@ -1,0 +1,202 @@
+{
+  "version": "1.0.0",
+  "counts": {
+    "training_allowed": 35040,
+    "replay_ready": 48550,
+    "fft_grid_ready": 50428,
+    "fft_ready": 48550,
+    "fft_training_ready": 33806,
+    "repeated_endpoint": 13698,
+    "uniform": 50428,
+    "cross_split": 7070,
+    "cross_role": 1750,
+    "cross_partition_lineage": 2361,
+    "endpoint_flux_differs": 3530,
+    "exact_copy_cross_split": 225,
+    "as_stored_fft": 36940,
+    "targets": 50638
+  },
+  "partitions": {
+    "train": 35040,
+    "sealed_test": 9438,
+    "development": 5460,
+    "diagnostic": 700
+  },
+  "unresolved_fields": {
+    "table.Johnson:V": 2088,
+    "table.Bolometric:900-40000": 2088,
+    "mesh.actual_triangle_setting": 61,
+    "inputs.third_light_W_m2": 43,
+    "inputs.primary.spin_pitch_deg": 43,
+    "inputs.secondary.gravity_darkening_bol": 43,
+    "generator.commit": 43,
+    "observation.mesh_method": 43,
+    "inputs.primary.spin_orbit_frequency_ratio": 43,
+    "observation.intensity_weighting": 43,
+    "inputs.omega_deg": 43,
+    "generator.screen_driver": 43,
+    "inputs.primary.spin_yaw_deg": 43,
+    "observation.phase_period": 43,
+    "observation.atmosphere_extrapolation_max_fraction": 31,
+    "normalization.sample_selection": 43,
+    "observation.exposure_s": 43,
+    "observation.dynamics": 43,
+    "inputs.irradiation_method": 43,
+    "inputs.t0_supconj_d": 43,
+    "inputs.secondary.spin_pitch_deg": 43,
+    "inputs.spots": 43,
+    "observation.Rv": 43,
+    "inputs.secondary.limb_darkening": 43,
+    "inputs.third_light_mode": 43,
+    "inputs.ascending_node_deg": 43,
+    "observation.exposure_oversample_configured": 43,
+    "observation.pblum_mode": 43,
+    "observation.horizon_method": 43,
+    "inputs.primary.irradiation_reflection_fraction_bol": 43,
+    "observation.eclipse_method": 43,
+    "inputs.primary.gravity_darkening_bol": 43,
+    "observation.phase_zero": 43,
+    "observation.distance_m": 43,
+    "observation.Av_mag": 43,
+    "observation.exposure_integration": 43,
+    "inputs.primary.limb_darkening": 43,
+    "inputs.secondary.spin_yaw_deg": 43,
+    "observation.ltte": 43,
+    "observation.primary_pblum_W": 43,
+    "inputs.secondary.atmosphere": 43,
+    "inputs.secondary.spin_orbit_frequency_ratio": 43,
+    "inputs.secondary.abundance_dex": 43
+  },
+  "globally_unique_native_refusal_records": 6303,
+  "unique_group_count": 34175,
+  "groups_crossing_original_splits": 585,
+  "groups_crossing_original_roles": 83,
+  "parent_anchor_links": {
+    "('bridge path anchor', True)": 1834,
+    "('sampled near parent', False)": 2035,
+    "('bridge path anchor', False)": 418,
+    "('sampled near parent', True)": 433
+  },
+  "primary_source_counts": {
+    "wide-10k": 10146,
+    "conditional": 246,
+    "surrogate-10k": 9016,
+    "m31": 1966,
+    "ordinary": 6166,
+    "three-slider": 2693,
+    "literature": 3103,
+    "slider-training": 2264,
+    "hot-wide": 3000,
+    "advanced": 1056,
+    "joint-blind": 291,
+    "no-heating": 852,
+    "surrogate": 1114,
+    "eight-slider": 3557,
+    "semi": 648,
+    "slider-sweeps": 462,
+    "boundary": 60,
+    "regional": 1344,
+    "near-lobe": 716,
+    "contact-v2": 628,
+    "hot-independent": 163,
+    "eccentric-lobe": 164,
+    "grazing-confirmation": 110,
+    "literature-local": 306,
+    "temperature-sweep": 82,
+    "hot-geometry-screens": 43,
+    "strict-verification": 83,
+    "contact-v1": 192,
+    "narrow-app-grid": 12,
+    "grazing-pilot": 100,
+    "mesh-check": 18,
+    "regional-probes": 24,
+    "wide-app-grid": 12,
+    "regression-fixture": 1
+  },
+  "temperatures": [
+    {
+      "geometry": "contact",
+      "donor": null,
+      "primary_atmosphere": "ck2004",
+      "n": 2515,
+      "T1_K": [
+        3586.9679596765204,
+        24945.073782484935
+      ],
+      "T2_K": [
+        3547.2516516200153,
+        29732.21013240221
+      ]
+    },
+    {
+      "geometry": "detached",
+      "donor": null,
+      "primary_atmosphere": "blackbody",
+      "n": 3033,
+      "T1_K": [
+        44021.54771349109,
+        144172.3899440378
+      ],
+      "T2_K": [
+        3503.8170747314225,
+        8488.425765433734
+      ]
+    },
+    {
+      "geometry": "detached",
+      "donor": null,
+      "primary_atmosphere": "ck2004",
+      "n": 38501,
+      "T1_K": [
+        3507.4710094373545,
+        24835.566628768684
+      ],
+      "T2_K": [
+        3506.4099978930394,
+        28047.853462663945
+      ]
+    },
+    {
+      "geometry": "detached",
+      "donor": null,
+      "primary_atmosphere": "tmap_sdO",
+      "n": 2430,
+      "T1_K": [
+        44021.54771349109,
+        139321.0600590051
+      ],
+      "T2_K": [
+        3501.086466056814,
+        8488.425765433734
+      ]
+    },
+    {
+      "geometry": "semi-detached",
+      "donor": "primary",
+      "primary_atmosphere": "ck2004",
+      "n": 2003,
+      "T1_K": [
+        3559.703625394968,
+        24951.920276755212
+      ],
+      "T2_K": [
+        3502.561381090821,
+        29531.075706670268
+      ]
+    },
+    {
+      "geometry": "semi-detached",
+      "donor": "secondary",
+      "primary_atmosphere": "ck2004",
+      "n": 2156,
+      "T1_K": [
+        3553.338926875181,
+        24555.167672964308
+      ],
+      "T2_K": [
+        3508.8863645227893,
+        29715.902454281837
+      ]
+    }
+  ]
+}

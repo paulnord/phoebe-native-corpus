@@ -1,0 +1,993 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/paulnord/phoebe-native-corpus/v1.0.0/schema/curve.schema.json",
+  "title": "PHOEBE native light curve v1.0.0",
+  "type": "object",
+  "description": "One successful native PHOEBE target and its physical inputs, numerical settings and protected split.",
+  "properties": {
+    "curve_id": {
+      "type": "string",
+      "description": "Stable corpus identifier for native settings, numerical setup and both saved arrays.",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "source": {
+      "type": "string",
+      "description": "Primary source name."
+    },
+    "source_id": {
+      "type": "string",
+      "description": "Original curve ID or archive split and row offset."
+    },
+    "metadata_ref": {
+      "type": "string",
+      "description": "Key in metadata/sources.json with generator revision, PHOEBE version, table hashes and missing-source evidence."
+    },
+    "factory_settings_ref": {
+      "type": "string",
+      "description": "Relative path to the exact-version PHOEBE factory settings and units for this geometry."
+    },
+    "inputs": {
+      "$ref": "#/$defs/inputs"
+    },
+    "derived": {
+      "$ref": "#/$defs/derived"
+    },
+    "observation": {
+      "$ref": "#/$defs/observation"
+    },
+    "phase_grid": {
+      "$ref": "#/$defs/phase_grid"
+    },
+    "split": {
+      "$ref": "#/$defs/split"
+    },
+    "phase": {
+      "type": "array",
+      "description": "Original phase in orbital cycles, preserving its native ordering and endpoints.",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 2
+    },
+    "flux": {
+      "type": "array",
+      "description": "Successful normalized native PHOEBE flux on the phase coordinates, in archived numerical precision.",
+      "items": {
+        "type": "number",
+        "exclusiveMinimum": 0
+      },
+      "minItems": 2
+    },
+    "phase_sha256": {
+      "type": "string",
+      "description": "SHA-256 of the phase array as contiguous little-endian IEEE 754 binary64.",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "flux_sha256": {
+      "type": "string",
+      "description": "SHA-256 of the flux array using the same binary64 convention.",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "native_auxiliary": {
+      "$ref": "#/$defs/native_auxiliary"
+    },
+    "unknown": {
+      "type": "array",
+      "description": "Unresolved provenance or settings. Source metadata names the missing evidence.",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "replay_ready": {
+      "type": "boolean",
+      "description": "All required replay settings and table fingerprints recovered."
+    },
+    "fft_grid_ready": {
+      "type": "boolean",
+      "description": "Full, uniformly sampled cycle after explicitly omitting a repeated endpoint if present."
+    },
+    "fft_ready": {
+      "type": "boolean",
+      "description": "Replay-ready row on an FFT-compatible grid."
+    },
+    "fft_training_ready": {
+      "type": "boolean",
+      "description": "FFT-ready row assigned to the training partition."
+    }
+  },
+  "required": [
+    "curve_id",
+    "source",
+    "source_id",
+    "metadata_ref",
+    "factory_settings_ref",
+    "inputs",
+    "derived",
+    "observation",
+    "phase_grid",
+    "split",
+    "phase",
+    "flux",
+    "phase_sha256",
+    "flux_sha256",
+    "unknown",
+    "replay_ready",
+    "fft_grid_ready",
+    "fft_ready",
+    "fft_training_ready"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "limb_darkening": {
+      "type": "object",
+      "description": "",
+      "properties": {
+        "mode": {
+          "description": "Passband-specific limb darkening. interp uses the angle-dependent specific intensity table.",
+          "enum": [
+            "interp",
+            "manual",
+            "lookup"
+          ]
+        },
+        "law": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Analytic PHOEBE law when used."
+        },
+        "coefficients": {
+          "description": "Active user-specified passband limb-darkening coefficients in law order.",
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "number"
+          }
+        },
+        "passband_coefficient_source": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Active lookup source when a passband law is looked up."
+        },
+        "bolometric_mode": {
+          "type": "string",
+          "description": "PHOEBE bolometric limb-darkening mode."
+        },
+        "bolometric_law": {
+          "type": "string",
+          "description": "PHOEBE bolometric limb-darkening law."
+        },
+        "bolometric_coefficient_source": {
+          "type": "string",
+          "description": "Bolometric coefficient table selection in PHOEBE."
+        }
+      },
+      "required": [
+        "mode",
+        "law",
+        "coefficients",
+        "passband_coefficient_source",
+        "bolometric_mode",
+        "bolometric_law",
+        "bolometric_coefficient_source"
+      ],
+      "additionalProperties": false
+    },
+    "star": {
+      "type": "object",
+      "description": "",
+      "properties": {
+        "teff_K": {
+          "type": "number",
+          "description": "Effective temperature in kelvin, including the computed secondary temperature passed to the engine."
+        },
+        "atmosphere": {
+          "description": "Exact PHOEBE selector, with original case.",
+          "enum": [
+            "ck2004",
+            "blackbody",
+            "tmap_sdO",
+            null
+          ]
+        },
+        "abundance_dex": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "CK2004 logarithmic metal abundance relative to solar, in dex. Contact uses the shared envelope abundance."
+        },
+        "log10_He_H_by_number": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "TMAP sdO log10 helium-to-hydrogen number ratio."
+        },
+        "spin_orbit_frequency_ratio": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "PHOEBE syncpar, stellar spin frequency divided by the orbital frequency."
+        },
+        "spin_pitch_deg": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Spin-axis pitch in degrees, in the PHOEBE orbital frame."
+        },
+        "spin_yaw_deg": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Spin-axis yaw in degrees, in the PHOEBE orbital frame."
+        },
+        "gravity_darkening_bol": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Bolometric gravity-brightening exponent, PHOEBE gravb_bol."
+        },
+        "irradiation_reflection_fraction_bol": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Fraction of incident bolometric energy reprocessed by this component."
+        },
+        "surface": {
+          "description": "PHOEBE surface-distortion convention.",
+          "enum": [
+            "roche",
+            "sphere"
+          ]
+        },
+        "limb_darkening": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/limb_darkening"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "teff_K",
+        "atmosphere",
+        "abundance_dex",
+        "log10_He_H_by_number",
+        "spin_orbit_frequency_ratio",
+        "spin_pitch_deg",
+        "spin_yaw_deg",
+        "gravity_darkening_bol",
+        "irradiation_reflection_fraction_bol",
+        "surface",
+        "limb_darkening"
+      ],
+      "additionalProperties": false
+    },
+    "radius_constraint": {
+      "type": "object",
+      "description": "",
+      "properties": {
+        "kind": {
+          "description": "Native independent size inputs and Roche constraints.",
+          "enum": [
+            "common_envelope_fillout",
+            "two_fractional_radii",
+            "lobe_filling_donor_plus_free_radius",
+            "lobe_filling_donor_plus_free_lobe_fraction"
+          ]
+        },
+        "fillout_factor": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Common-envelope fill-out from the inner to outer critical potential, dimensionless."
+        },
+        "free_lobe_fraction": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Non-donor equivalent radius divided by its critical Roche radius, dimensionless."
+        },
+        "primary_requiv_over_a": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Independent primary volume-equivalent radius divided by the orbital semimajor axis, when free."
+        },
+        "secondary_requiv_over_a": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Independent secondary volume-equivalent radius divided by the orbital semimajor axis, when free."
+        }
+      },
+      "required": [
+        "kind",
+        "fillout_factor",
+        "free_lobe_fraction",
+        "primary_requiv_over_a",
+        "secondary_requiv_over_a"
+      ],
+      "additionalProperties": false,
+      "oneOf": [
+        {
+          "properties": {
+            "kind": {
+              "const": "common_envelope_fillout"
+            },
+            "fillout_factor": {
+              "type": "number"
+            },
+            "free_lobe_fraction": {
+              "const": null
+            },
+            "primary_requiv_over_a": {
+              "const": null
+            },
+            "secondary_requiv_over_a": {
+              "const": null
+            }
+          }
+        },
+        {
+          "properties": {
+            "kind": {
+              "const": "two_fractional_radii"
+            },
+            "fillout_factor": {
+              "const": null
+            },
+            "free_lobe_fraction": {
+              "const": null
+            },
+            "primary_requiv_over_a": {
+              "type": "number"
+            },
+            "secondary_requiv_over_a": {
+              "type": "number"
+            }
+          }
+        },
+        {
+          "properties": {
+            "kind": {
+              "const": "lobe_filling_donor_plus_free_lobe_fraction"
+            },
+            "fillout_factor": {
+              "const": null
+            },
+            "free_lobe_fraction": {
+              "type": "number"
+            },
+            "primary_requiv_over_a": {
+              "const": null
+            },
+            "secondary_requiv_over_a": {
+              "const": null
+            }
+          }
+        },
+        {
+          "properties": {
+            "kind": {
+              "const": "lobe_filling_donor_plus_free_radius"
+            },
+            "fillout_factor": {
+              "const": null
+            },
+            "free_lobe_fraction": {
+              "const": null
+            },
+            "primary_requiv_over_a": {
+              "type": "number"
+            },
+            "secondary_requiv_over_a": {
+              "const": null
+            }
+          }
+        },
+        {
+          "properties": {
+            "kind": {
+              "const": "lobe_filling_donor_plus_free_radius"
+            },
+            "fillout_factor": {
+              "const": null
+            },
+            "free_lobe_fraction": {
+              "const": null
+            },
+            "primary_requiv_over_a": {
+              "const": null
+            },
+            "secondary_requiv_over_a": {
+              "type": "number"
+            }
+          }
+        }
+      ]
+    },
+    "inputs": {
+      "type": "object",
+      "description": "",
+      "properties": {
+        "geometry": {
+          "description": "Native binary geometry.",
+          "enum": [
+            "detached",
+            "semi-detached",
+            "contact"
+          ]
+        },
+        "donor": {
+          "description": "Roche-lobe-filling component in a semi-detached binary.",
+          "enum": [
+            null,
+            "primary",
+            "secondary"
+          ]
+        },
+        "period_d": {
+          "type": "number",
+          "description": "Orbital period in days."
+        },
+        "inclination_deg": {
+          "type": "number",
+          "description": "Orbital inclination in degrees. Edge-on is 90 degrees."
+        },
+        "eccentricity": {
+          "type": "number",
+          "description": "Orbital eccentricity."
+        },
+        "omega_deg": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "PHOEBE per0 in degrees, retained even for a circular orbit."
+        },
+        "ascending_node_deg": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Longitude of the orbital ascending node, degrees in the native coordinate frame."
+        },
+        "t0_supconj_d": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "PHOEBE time of superior conjunction in model days."
+        },
+        "mass_primary_Msun": {
+          "type": "number",
+          "description": "Primary mass in solar masses."
+        },
+        "q_M2_over_M1": {
+          "type": "number",
+          "description": "Secondary mass divided by primary mass."
+        },
+        "temperature_ratio_T2_T1": {
+          "type": "number",
+          "description": "Source-design temperature ratio. The generator evaluates T2 = T1 times this ratio."
+        },
+        "irradiation_method": {
+          "description": "Native PHOEBE heating calculation.",
+          "enum": [
+            "none",
+            "horvat",
+            null
+          ]
+        },
+        "radius_constraint": {
+          "$ref": "#/$defs/radius_constraint"
+        },
+        "primary": {
+          "$ref": "#/$defs/star"
+        },
+        "secondary": {
+          "$ref": "#/$defs/star"
+        },
+        "envelope_abundance_dex": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Common-envelope abundance relative to solar, dex, when applicable."
+        },
+        "spots": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Enabled surface spots. The archived runs have none.",
+          "items": {},
+          "maxItems": 0
+        },
+        "third_light_mode": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "PHOEBE third-light convention."
+        },
+        "third_light_W_m2": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Additive third-light flux in W m^-2."
+        },
+        "irradiation_enabled": {
+          "type": "boolean",
+          "description": "Irradiation enabled in the original design."
+        }
+      },
+      "required": [
+        "geometry",
+        "donor",
+        "period_d",
+        "inclination_deg",
+        "eccentricity",
+        "omega_deg",
+        "ascending_node_deg",
+        "t0_supconj_d",
+        "mass_primary_Msun",
+        "q_M2_over_M1",
+        "temperature_ratio_T2_T1",
+        "irradiation_method",
+        "radius_constraint",
+        "primary",
+        "secondary",
+        "envelope_abundance_dex",
+        "spots",
+        "third_light_mode",
+        "third_light_W_m2",
+        "irradiation_enabled"
+      ],
+      "additionalProperties": false
+    },
+    "derived": {
+      "type": "object",
+      "description": "Outputs of the native geometric constraints. Replay is controlled by inputs.radius_constraint.",
+      "properties": {
+        "mass_secondary_Msun": {
+          "type": "number",
+          "description": "M1 times q, solar masses."
+        },
+        "semi_major_axis_Rsun": {
+          "type": "number",
+          "description": "Relative orbit semimajor axis from the mass constraint, solar radii."
+        },
+        "primary_requiv_over_a": {
+          "type": "number",
+          "description": "Resulting primary equivalent radius over semimajor axis."
+        },
+        "secondary_requiv_over_a": {
+          "type": "number",
+          "description": "Resulting secondary equivalent radius over semimajor axis."
+        },
+        "primary_requiv_Rsun": {
+          "type": "number",
+          "description": "Resulting primary volume-equivalent radius, solar radii."
+        },
+        "secondary_requiv_Rsun": {
+          "type": "number",
+          "description": "Resulting secondary volume-equivalent radius, solar radii."
+        },
+        "common_envelope_potential": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Dimensionless common Roche potential resulting from q and fill-out."
+        },
+        "radius_provenance": {
+          "type": "string",
+          "description": "Whether fractional radii were stored in the source or evaluated with the pinned geometry constraints."
+        }
+      },
+      "required": [
+        "mass_secondary_Msun",
+        "semi_major_axis_Rsun",
+        "primary_requiv_over_a",
+        "secondary_requiv_over_a",
+        "primary_requiv_Rsun",
+        "secondary_requiv_Rsun",
+        "common_envelope_potential",
+        "radius_provenance"
+      ],
+      "additionalProperties": false
+    },
+    "observation": {
+      "type": "object",
+      "description": "",
+      "properties": {
+        "passband": {
+          "description": "Passband of the target flux.",
+          "enum": [
+            "Johnson:V"
+          ]
+        },
+        "exposure_s": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Exposure duration, seconds."
+        },
+        "exposure_integration": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "PHOEBE finite-time-integration method."
+        },
+        "exposure_oversample_configured": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Configured exposure oversampling factor.",
+          "minimum": 0
+        },
+        "phase_zero": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "PHOEBE epoch qualifier at phase zero."
+        },
+        "phase_period": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "PHOEBE period qualifier for phase coordinates."
+        },
+        "flux_normalization": {
+          "description": "Exact operation applied to the stored target. Formulae appear in README.",
+          "enum": [
+            "median_all",
+            "median_all_round_9",
+            "median_excluding_last",
+            "median_only_horizon_global_49",
+            "median_all_times_archived_scale",
+            "relative_median_selection_unknown"
+          ]
+        },
+        "intensity_weighting": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Passband integration weighting."
+        },
+        "pblum_mode": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Passband luminosity coupling mode."
+        },
+        "primary_pblum_W": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Primary passband luminosity in watts."
+        },
+        "distance_m": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Model observer distance in metres."
+        },
+        "Av_mag": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "V-band extinction in magnitudes."
+        },
+        "Rv": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Total-to-selective extinction ratio."
+        },
+        "triangles_per_star": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Requested PHOEBE target triangle count on each separate star.",
+          "minimum": 0
+        },
+        "triangles_common_envelope": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Requested PHOEBE triangle count on the common envelope.",
+          "minimum": 0
+        },
+        "mesh_method": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Surface mesh construction method."
+        },
+        "horizon_method": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Visible horizon calculation."
+        },
+        "eclipse_method": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Eclipse calculation for the saved flux target."
+        },
+        "dynamics": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Orbital dynamics calculation."
+        },
+        "atmosphere_extrapolation_max_fraction": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Maximum allowed fraction of surface elements that require atmosphere extrapolation."
+        },
+        "ltte": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Light travel time effects enabled."
+        }
+      },
+      "required": [
+        "passband",
+        "exposure_s",
+        "exposure_integration",
+        "exposure_oversample_configured",
+        "phase_zero",
+        "phase_period",
+        "flux_normalization",
+        "intensity_weighting",
+        "pblum_mode",
+        "primary_pblum_W",
+        "distance_m",
+        "Av_mag",
+        "Rv",
+        "triangles_per_star",
+        "triangles_common_envelope",
+        "mesh_method",
+        "horizon_method",
+        "eclipse_method",
+        "dynamics",
+        "atmosphere_extrapolation_max_fraction",
+        "ltte"
+      ],
+      "additionalProperties": false
+    },
+    "phase_grid": {
+      "type": "object",
+      "description": "",
+      "properties": {
+        "n_samples": {
+          "type": "integer",
+          "description": "Length of each stored phase and flux array.",
+          "minimum": 0
+        },
+        "n_distinct_coordinate_values": {
+          "type": "integer",
+          "description": "Count of distinct stored phase coordinates before folding.",
+          "minimum": 0
+        },
+        "distinct_orbital_phases": {
+          "type": "integer",
+          "description": "Phase count modulo one orbit, using a tolerance of 2e-11 cycles.",
+          "minimum": 0
+        },
+        "repeated_orbital_endpoint": {
+          "type": "boolean",
+          "description": "First and last coordinates differ by one orbit within 2e-11 cycles."
+        },
+        "endpoint_abs_flux_difference": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Absolute normalized flux difference between equivalent end phases."
+        },
+        "uniform": {
+          "type": "boolean",
+          "description": "Coordinates increase at a constant step within 2e-11 cycles."
+        },
+        "full_uniform_cycle": {
+          "type": "boolean",
+          "description": "Uniform grid with a full orbit covered by distinct samples."
+        },
+        "step_cycles": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Step in cycles when uniform."
+        },
+        "phase_min": {
+          "type": "number",
+          "description": "Minimum stored orbital phase in cycles."
+        },
+        "phase_max": {
+          "type": "number",
+          "description": "Maximum stored orbital phase in cycles."
+        },
+        "origin": {
+          "type": "string",
+          "description": "Archived phase array or exact grid formula from the source generator."
+        }
+      },
+      "required": [
+        "n_samples",
+        "n_distinct_coordinate_values",
+        "distinct_orbital_phases",
+        "repeated_orbital_endpoint",
+        "endpoint_abs_flux_difference",
+        "uniform",
+        "full_uniform_cycle",
+        "step_cycles",
+        "phase_min",
+        "phase_max",
+        "origin"
+      ],
+      "additionalProperties": false
+    },
+    "split": {
+      "type": "object",
+      "description": "",
+      "properties": {
+        "original": {
+          "type": "string",
+          "description": "Original split label for the primary source membership."
+        },
+        "source_group": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Original group when recorded on the primary membership."
+        },
+        "group_id": {
+          "type": "string",
+          "description": "Corpus-level protected group identifier."
+        },
+        "partition": {
+          "description": "Corpus partition after protecting original assignments and related designs.",
+          "enum": [
+            "train",
+            "development",
+            "sealed_test",
+            "diagnostic"
+          ]
+        },
+        "training_allowed": {
+          "type": "boolean",
+          "description": "The group is assigned to train."
+        },
+        "sealed": {
+          "type": "boolean",
+          "description": "Permanently excluded from training as a sealed evaluation group."
+        },
+        "group_crosses_original_splits": {
+          "type": "boolean",
+          "description": "More than one original split name occurs in the protected group."
+        },
+        "group_crosses_original_roles": {
+          "type": "boolean",
+          "description": "More than one original split role occurs in the protected group."
+        },
+        "cross_partition_lineage": {
+          "type": "boolean",
+          "description": "This design shares a sampling parent or bridge anchor across protected partitions."
+        }
+      },
+      "required": [
+        "original",
+        "source_group",
+        "group_id",
+        "partition",
+        "training_allowed",
+        "sealed",
+        "group_crosses_original_splits",
+        "group_crosses_original_roles",
+        "cross_partition_lineage"
+      ],
+      "additionalProperties": false
+    },
+    "native_auxiliary": {
+      "type": "object",
+      "description": "Optional diagnostic arrays and recorded normalization values. The supervised target is flux.",
+      "properties": {
+        "horizon": {
+          "type": "array",
+          "description": "Native only-horizon diagnostic intensity samples, normalized as archived.",
+          "items": {
+            "type": "number"
+          }
+        },
+        "horizon_phase": {
+          "type": "array",
+          "description": "Phase in cycles for each horizon diagnostic value.",
+          "items": {
+            "type": "number"
+          }
+        },
+        "horizon_error": {
+          "type": "string",
+          "description": "Original horizon diagnostic error."
+        },
+        "continuum": {
+          "type": "array",
+          "description": "Ordinary diagnostic continuum relative to the source median.",
+          "items": {
+            "type": "number"
+          }
+        },
+        "continuum_phase": {
+          "type": "array",
+          "description": "Ordinary continuum phase in cycles.",
+          "items": {
+            "type": "number"
+          }
+        },
+        "continuum_error": {
+          "type": "string",
+          "description": "Original continuum diagnostic error."
+        },
+        "normalization": {
+          "type": "number",
+          "description": "Median native flux used by the ordinary generator before rounding."
+        },
+        "flux_multiplier": {
+          "type": "number",
+          "description": "Archived multiplicative scaling following median normalization."
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    }
+  }
+}

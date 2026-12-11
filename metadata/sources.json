@@ -1,0 +1,981 @@
+{
+  "boundary": {
+    "details": "Native PHOEBE NPZ. Arrays retain their stored split and index. No originating-run table fingerprint was found in the generator, its report or archive. Circular constrained geometry keeps PHOEBE per0 at zero.",
+    "engine_sha256": "94339469febef0ff2f27a6e0813c3d2cd840917eb6dd6d51736c16e78dd59d1e",
+    "files_sha256": {
+      "~/phoebe-joint-hot/experiments/boundary_pilot.py": "3a65e2db01a9105b524157ab54a5c056466626df97b4b9593e594ea9a8b3fc24",
+      "~/phoebe-joint-hot/experiments/boundary_pilot/artifacts/boundary-pilot.npz": "d34927e0589cb2ae29d71b8cfcc78a196d92d8b354e9438ebf060362b4471d31",
+      "~/phoebe-joint-hot/experiments/contact/contact_native.py": "94339469febef0ff2f27a6e0813c3d2cd840917eb6dd6d51736c16e78dd59d1e",
+      "~/phoebe-joint-hot/experiments/semi_detached/semi_native.py": "cb515ccc552a0a26f8388dae52d1bf0048454a792f928dd4f4f7ce968e6876a3"
+    },
+    "generator_commit": "d1d554d1fa03428195de5e29035b018aa8d9d026",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "First commit containing the original native archive and its generator.",
+    "table_sha256": {
+      "Bolometric:900-40000": null,
+      "Johnson:V": null
+    },
+    "unknown": [],
+    "archive_revision_files": {
+      "experiments/boundary_pilot.py": {
+        "git_blob": "13b6174bc5cf6d87b8ec9fe72fa8d25aeb97a45a",
+        "sha256": "3a65e2db01a9105b524157ab54a5c056466626df97b4b9593e594ea9a8b3fc24"
+      },
+      "experiments/boundary_pilot/artifacts/boundary-pilot.npz": {
+        "git_blob": "fe8b9e8c14fb9d172231d86fd8218cadd2e742a9",
+        "sha256": "d34927e0589cb2ae29d71b8cfcc78a196d92d8b354e9438ebf060362b4471d31"
+      },
+      "experiments/contact/contact_native.py": {
+        "git_blob": "5a7cb8dd98d305b6a9a546021eed279a14eb3870",
+        "sha256": "94339469febef0ff2f27a6e0813c3d2cd840917eb6dd6d51736c16e78dd59d1e"
+      },
+      "experiments/semi_detached/semi_native.py": {
+        "git_blob": "507a92fd7bf401f3ace56946654aa419cd369233",
+        "sha256": "cb515ccc552a0a26f8388dae52d1bf0048454a792f928dd4f4f7ce968e6876a3"
+      }
+    },
+    "repository": "https://github.com/paulnord/phoebe-lab-preview",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json",
+    "missing_source": "Original generating host table fingerprints were absent from the run archive and checked-in generator. The boundary pilot also did not save the successful retry mesh."
+  },
+  "contact-v1": {
+    "details": "Native PHOEBE NPZ. Arrays retain their stored split and index. No originating-run table fingerprint was found in the generator, its report or archive. Circular constrained geometry keeps PHOEBE per0 at zero.",
+    "engine_sha256": "94339469febef0ff2f27a6e0813c3d2cd840917eb6dd6d51736c16e78dd59d1e",
+    "files_sha256": {
+      "~/phoebe-joint-hot/experiments/contact/artifacts/contact-curves.npz": "eb4936db6d19f602c227b462bf2b0969d9b83d59dbad750a7af2f7ff2b85d2e9",
+      "~/phoebe-joint-hot/experiments/contact/contact_native.py": "94339469febef0ff2f27a6e0813c3d2cd840917eb6dd6d51736c16e78dd59d1e",
+      "~/phoebe-joint-hot/experiments/contact/train_contact.py": "c93f2f1cc844b602273fb4c269f4ea507acdd9e05c36008f4fea221f9b873f5f"
+    },
+    "generator_commit": "b7ce074c8231cc8db9bc2e4016b667071daaa845",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "First commit containing the original native archive and its generator.",
+    "table_sha256": {
+      "Bolometric:900-40000": null,
+      "Johnson:V": null
+    },
+    "unknown": [],
+    "archive_revision_files": {
+      "experiments/contact/artifacts/contact-curves.npz": {
+        "git_blob": "1353ca80ff867ce1f9e6e1690b50dafe4d8af96d",
+        "sha256": "eb4936db6d19f602c227b462bf2b0969d9b83d59dbad750a7af2f7ff2b85d2e9"
+      },
+      "experiments/contact/contact_native.py": {
+        "git_blob": "5a7cb8dd98d305b6a9a546021eed279a14eb3870",
+        "sha256": "94339469febef0ff2f27a6e0813c3d2cd840917eb6dd6d51736c16e78dd59d1e"
+      },
+      "experiments/contact/train_contact.py": {
+        "git_blob": "519e57ef86722a606a111f1cc34c8469d13107b6",
+        "sha256": "c93f2f1cc844b602273fb4c269f4ea507acdd9e05c36008f4fea221f9b873f5f"
+      }
+    },
+    "repository": "https://github.com/paulnord/phoebe-lab-preview",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json",
+    "missing_source": "Original generating host table fingerprints were absent from the run archive and checked-in generator. The boundary pilot also did not save the successful retry mesh."
+  },
+  "contact-v2": {
+    "details": "Native PHOEBE NPZ. Arrays retain their stored split and index. No originating-run table fingerprint was found in the generator, its report or archive. Circular constrained geometry keeps PHOEBE per0 at zero.",
+    "engine_sha256": "94339469febef0ff2f27a6e0813c3d2cd840917eb6dd6d51736c16e78dd59d1e",
+    "files_sha256": {
+      "~/phoebe-joint-hot/experiments/contact/artifacts/contact-curves-v2.npz": "dde66290f0d8f8a1562b98909e34d534dba8c175db032d04de4f69296e233d03",
+      "~/phoebe-joint-hot/experiments/contact/contact_native.py": "94339469febef0ff2f27a6e0813c3d2cd840917eb6dd6d51736c16e78dd59d1e",
+      "~/phoebe-joint-hot/experiments/contact/train_contact_v2.py": "89033470f4708d89d5e38b4edb8da5a30cc98393c5d225c6427f47ba8b30092d"
+    },
+    "generator_commit": "8d67ac73481a4c33832f8ca03a5ce9a7495ec7b6",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "First commit containing the original native archive and its generator.",
+    "table_sha256": {
+      "Bolometric:900-40000": null,
+      "Johnson:V": null
+    },
+    "unknown": [],
+    "archive_revision_files": {
+      "experiments/contact/artifacts/contact-curves-v2.npz": {
+        "git_blob": "e6aa55c977262e7c0347d4f4fc3e5085dcb2acc1",
+        "sha256": "dde66290f0d8f8a1562b98909e34d534dba8c175db032d04de4f69296e233d03"
+      },
+      "experiments/contact/contact_native.py": {
+        "git_blob": "5a7cb8dd98d305b6a9a546021eed279a14eb3870",
+        "sha256": "94339469febef0ff2f27a6e0813c3d2cd840917eb6dd6d51736c16e78dd59d1e"
+      },
+      "experiments/contact/train_contact_v2.py": {
+        "git_blob": "8b498a62d76896def9f1bd38641c7c1da107f408",
+        "sha256": "89033470f4708d89d5e38b4edb8da5a30cc98393c5d225c6427f47ba8b30092d"
+      }
+    },
+    "repository": "https://github.com/paulnord/phoebe-lab-preview",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json",
+    "missing_source": "Original generating host table fingerprints were absent from the run archive and checked-in generator. The boundary pilot also did not save the successful retry mesh."
+  },
+  "github-joint-training": {
+    "archive_blob": "55e0aa03ad952dcd093beae6395192e156b935a3",
+    "archive_commit": "93dac06423df72c44984ad291edc2a0de043feb0",
+    "details": "Membership alias only. Verified original IDs, parameters, phase and flux against both source populations.",
+    "engine_sha256": "16d950f296d18977baef132ef0742ae686e20a3a650124f13e49c81f2a708324",
+    "files_sha256": {
+      "~/phoebe-hot-wide/kit/native_model.py": "16d950f296d18977baef132ef0742ae686e20a3a650124f13e49c81f2a708324",
+      "~/phoebe-joint-hot/experiments/joint-hot/data/provenance.json": "b026a7ebb7c3c527f980e639bf62b788e7984ee19338f4cb00ae52667a6a42cc",
+      "~/phoebe-joint-hot/experiments/joint-hot/data/training-curves.jsonl.gz": "c3eca4fac5f37165ebff2b07fa0b48262a9b6676126b38efc75d61293bf0b8ee",
+      "~/phoebe-joint-hot/experiments/joint-hot/fit_joint.py": "a0ecfcc0e8d61f831ae262470a1920a29c2ba2ab801eed5d8d69bdf2a0e137c4"
+    },
+    "generator_commit": "1e4d638ecbed95cdb27f137b3de43befae40dac0",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "repository": "https://github.com/paulnord/phoebe-lab-preview",
+    "revision_scope": "Git revision containing the native physics implementation; local wrappers are identified by SHA-256.",
+    "table_sha256": {
+      "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+      "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+    },
+    "unknown": [],
+    "fold_provenance": "~/phoebe-joint-hot/.qa/joint-hot-final/fit-lock.json",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "grazing-confirmation": {
+    "details": "Paired eclipse/horizon references. The stored flux is normalized by the horizon median on the 49-point global grid. Per-run table hashes were not recorded.",
+    "engine_git_blob": "0fc9182237a7c0e907a602493a021d04a4042cc0",
+    "engine_sha256": "a6f9e30292245dcdebdebccd586a7e0582654094cf3c8dfce963094e742200b2",
+    "files_sha256": {
+      "~/phoebe-joint-hot/experiments/grazing/README.md": "6847c6f9d1d37eaf8ba675d13509c23ea9f89381c32fe342f97807d2726dc528",
+      "~/phoebe-joint-hot/experiments/grazing/artifacts/confirmation.jsonl.gz": "72a36f6b4ff11960cab9ecebbaf92a153c039d50923096e695c0c6597568909b",
+      "~/phoebe-joint-hot/experiments/grazing/native.py": "e4b60aa6b306c82831b6c04c916a10710d1afcc28fee8aa6fec1e29f80b49bb0"
+    },
+    "generator_commit": "76ba6f9a07254d441ca5e70d8f097e2b9f74aa62",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Git revision containing the native physics implementation; local wrappers are identified by SHA-256.",
+    "table_sha256": {
+      "Bolometric:900-40000": null,
+      "Johnson:V": null
+    },
+    "unknown": [],
+    "native_engine_path": "site/engine/model.py",
+    "archive_revision_files": {
+      "experiments/grazing/README.md": {
+        "git_blob": "b86fad537f294b35edf55353092b91ee820a207c",
+        "sha256": "6847c6f9d1d37eaf8ba675d13509c23ea9f89381c32fe342f97807d2726dc528"
+      },
+      "experiments/grazing/artifacts/confirmation.jsonl.gz": {
+        "git_blob": "069c583298f42f55c1eae22494f5c370b074f263",
+        "sha256": "72a36f6b4ff11960cab9ecebbaf92a153c039d50923096e695c0c6597568909b"
+      },
+      "experiments/grazing/native.py": {
+        "git_blob": "4061e11bd77e1c5ad3258382b90101c21cd3a1bb",
+        "sha256": "e4b60aa6b306c82831b6c04c916a10710d1afcc28fee8aa6fec1e29f80b49bb0"
+      }
+    },
+    "repository": "https://github.com/paulnord/phoebe-lab-preview",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json",
+    "missing_source": "Original generating host table fingerprints were absent from the run archive and checked-in generator. The boundary pilot also did not save the successful retry mesh."
+  },
+  "grazing-pilot": {
+    "details": "Paired eclipse/horizon references. The stored flux is normalized by the horizon median on the 49-point global grid. Per-run table hashes were not recorded.",
+    "engine_git_blob": "0fc9182237a7c0e907a602493a021d04a4042cc0",
+    "engine_sha256": "a6f9e30292245dcdebdebccd586a7e0582654094cf3c8dfce963094e742200b2",
+    "files_sha256": {
+      "~/phoebe-joint-hot/experiments/grazing/README.md": "6847c6f9d1d37eaf8ba675d13509c23ea9f89381c32fe342f97807d2726dc528",
+      "~/phoebe-joint-hot/experiments/grazing/artifacts/pilot.jsonl.gz": "9518ad97862e88118940421b453c6b7cab5cbd950a2a7e05290f94f21fa28bd6",
+      "~/phoebe-joint-hot/experiments/grazing/native.py": "e4b60aa6b306c82831b6c04c916a10710d1afcc28fee8aa6fec1e29f80b49bb0"
+    },
+    "generator_commit": "76ba6f9a07254d441ca5e70d8f097e2b9f74aa62",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Git revision containing the native physics implementation; local wrappers are identified by SHA-256.",
+    "table_sha256": {
+      "Bolometric:900-40000": null,
+      "Johnson:V": null
+    },
+    "unknown": [],
+    "native_engine_path": "site/engine/model.py",
+    "archive_revision_files": {
+      "experiments/grazing/README.md": {
+        "git_blob": "b86fad537f294b35edf55353092b91ee820a207c",
+        "sha256": "6847c6f9d1d37eaf8ba675d13509c23ea9f89381c32fe342f97807d2726dc528"
+      },
+      "experiments/grazing/artifacts/pilot.jsonl.gz": {
+        "git_blob": "da3baaa9bb8a532afa218fd9f6a87acf291ef1fc",
+        "sha256": "9518ad97862e88118940421b453c6b7cab5cbd950a2a7e05290f94f21fa28bd6"
+      },
+      "experiments/grazing/native.py": {
+        "git_blob": "4061e11bd77e1c5ad3258382b90101c21cd3a1bb",
+        "sha256": "e4b60aa6b306c82831b6c04c916a10710d1afcc28fee8aa6fec1e29f80b49bb0"
+      }
+    },
+    "repository": "https://github.com/paulnord/phoebe-lab-preview",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json",
+    "missing_source": "Original generating host table fingerprints were absent from the run archive and checked-in generator. The boundary pilot also did not save the successful retry mesh."
+  },
+  "hot-geometry-screens": {
+    "details": "Early geometry probes. Handoff identifies the physics family, band and relative normalization. Per-table fingerprints and the original normalization code for these screening runs are absent.",
+    "engine_sha256": null,
+    "files_sha256": {
+      "~/phoebe-cabbage-training/training/cabbage-hot-star-preview/CABBAGE_HANDOFF.md": "af1abace05ca4b0dff45660b6c5038fb38202ab7f0a7703d45252c4717e92878",
+      "~/phoebe-cabbage-training/training/cabbage-hot-star-preview/PLAN.md": "ffa9ae6a0c1ad77582abadd3d29ee7baa4eb44ca5e16a43b6f1784fea40648ed",
+      "~/phoebe-hot-wide/kit/native_model.py": "16d950f296d18977baef132ef0742ae686e20a3a650124f13e49c81f2a708324"
+    },
+    "generator_commit": null,
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Contemporaneous candidate engine only. The original screening driver and its exact call settings were not archived.",
+    "table_sha256": {
+      "Bolometric:900-40000": null,
+      "Johnson:V": null
+    },
+    "unknown": [
+      "normalization.sample_selection",
+      "generator.screen_driver"
+    ],
+    "candidate_physics_commit": "34ec53305d466b7c91cc4f5ff2556dddfc856666",
+    "repository": "https://github.com/paulnord/phoebe-lab-preview",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json",
+    "missing_source": "The pre-campaign screening driver, runtime bundle snapshot, normalization sample choice and original table fingerprints are missing. The raw design supplies period, inclination, eccentricity, masses, fractional radii, temperatures, primary atmosphere, hot efficiency and enabled irradiation. PLAN.md supplies the original geometry screen mesh and atmosphere threshold. Later campaign defaults cannot establish the early fixed settings.",
+    "candidate_engine_sha256": "16d950f296d18977baef132ef0742ae686e20a3a650124f13e49c81f2a708324",
+    "original_archive_files": {
+      "training/cabbage-hot-star-preview/geometry_screen.jsonl": {
+        "archive_commit": "8136dc26ab37786cce2854fccfe15dfad65232bd",
+        "blob": "3ae32a40796ac80a85d2e8d38b33742b80731c57",
+        "sha256": "08be5bb76fdaaa7d0b3a316f100e18ba7224e7e283b6c143af2db2579e9076b6"
+      },
+      "training/cabbage-hot-star-preview/paired_geometry_results.jsonl": {
+        "archive_commit": "1e4f2300b7b96f9cdfdf35dd5533fef6f291341b",
+        "blob": "fee81d419ff2e72e86066cf91cad715ca3e8da2c",
+        "sha256": "15f94080ad1fb382a742b103f5c95a23ca2b67c022a6673be5f9b19aeab5ce99"
+      },
+      "training/cabbage-hot-star-preview/hen211_blackbody_screen.json": {
+        "archive_commit": "5dba91780de91ef06772ddeffab00086530ff9eb",
+        "blob": "5bf508d49ec72bb808ab1bf4c1ab235e0a4d5eb1",
+        "sha256": "5a69a7190f006ba681523309d8dbcf766065ec8d80b5c034315f7247d253188f"
+      },
+      "training/cabbage-hot-star-preview/paired_geometry_results_summary.json": {
+        "archive_commit": "287072d5cbe2da86c254e2a2ad8651dcd9741a57",
+        "blob": "990fdc80093f3e995314195004d9c67e351d6033",
+        "sha256": "ce3f4812338c676037dfd369798f13cff904af225155c09cfe2400ce4bfbdca1"
+      },
+      "training/cabbage-hot-star-preview/PLAN.md": {
+        "archive_commit": "0ec4f2b0be06e27a07f72a227e3d18ff5d88c60d",
+        "blob": "e16367eb5554736ac83be1cd95c25dac72442f50",
+        "sha256": "ffa9ae6a0c1ad77582abadd3d29ee7baa4eb44ca5e16a43b6f1784fea40648ed"
+      },
+      "training/cabbage-hot-star-preview/CABBAGE_HANDOFF.md": {
+        "archive_commit": "fd216219efb7b1ec45d32e897a0435fc369d322f",
+        "blob": "6cc7073cba0a76299458b06d6880116f533290b7",
+        "sha256": "af1abace05ca4b0dff45660b6c5038fb38202ab7f0a7703d45252c4717e92878"
+      }
+    }
+  },
+  "hot-independent": {
+    "details": "Pinned hot native kit. Blackbody has manual linear passband limb darkening on the primary. TMAP sdO uses the native He/H coordinate. CK2004 on the companion. Both tables are SHA-256 verified.",
+    "engine_sha256": "16d950f296d18977baef132ef0742ae686e20a3a650124f13e49c81f2a708324",
+    "files_sha256": {
+      "~/phoebe-hot-wide/dev-validation/manifest.json": "3674afb1d233040620d521dcf2cb722a2b2118c4ad5758d990305d648bbc05b8",
+      "~/phoebe-hot-wide/dev-validation/validate.py": "f316add2e03ac55c7f44b4b2a1b1800d8de6a4a7387bd2379b7235d03c7c079d",
+      "~/phoebe-hot-wide/kit/native_model.py": "16d950f296d18977baef132ef0742ae686e20a3a650124f13e49c81f2a708324",
+      "~/phoebe-hot-wide/kit/run_batch.py": "9a8f94d40bc2d2fd41d139bb45b879dbf5db00576225e9e67081a33b193fae89",
+      "~/phoebe-hot-wide/runs/stage.json": "9134a129f026c6bd95fc4799a51dcf663803a132b5559ada95a23870776cdd95"
+    },
+    "generator_commit": "1e4d638ecbed95cdb27f137b3de43befae40dac0",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Commit of the native physics kit and simulator; study drivers and baseline evidence have separate hashes.",
+    "table_sha256": {
+      "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+      "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab-preview",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "hot-pilot": {
+    "details": "Pinned hot native kit. Blackbody has manual linear passband limb darkening on the primary. TMAP sdO uses the native He/H coordinate. CK2004 on the companion. Both tables are SHA-256 verified.",
+    "engine_sha256": "16d950f296d18977baef132ef0742ae686e20a3a650124f13e49c81f2a708324",
+    "files_sha256": {
+      "~/phoebe-cabbage-training/training/cabbage-hot-star-preview/run_batch.py": "9a8f94d40bc2d2fd41d139bb45b879dbf5db00576225e9e67081a33b193fae89",
+      "~/phoebe-cabbage-training/training/cabbage-hot-star-preview/runs/manifest.json": "3d09373c126f8cfa47f3169ca0961b830b997724d303e9e8a76c0a53c34929e5",
+      "~/phoebe-hot-wide/kit/native_model.py": "16d950f296d18977baef132ef0742ae686e20a3a650124f13e49c81f2a708324",
+      "~/phoebe-hot-wide/kit/run_batch.py": "9a8f94d40bc2d2fd41d139bb45b879dbf5db00576225e9e67081a33b193fae89"
+    },
+    "generator_commit": "1e4d638ecbed95cdb27f137b3de43befae40dac0",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Commit of the native physics kit and simulator; study drivers and baseline evidence have separate hashes.",
+    "table_sha256": {
+      "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+      "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab-preview",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "hot-wide": {
+    "details": "Pinned hot native kit. Blackbody has manual linear passband limb darkening on the primary. TMAP sdO uses the native He/H coordinate. CK2004 on the companion. Both tables are SHA-256 verified.",
+    "engine_sha256": "16d950f296d18977baef132ef0742ae686e20a3a650124f13e49c81f2a708324",
+    "files_sha256": {
+      "~/phoebe-hot-wide/kit/native_model.py": "16d950f296d18977baef132ef0742ae686e20a3a650124f13e49c81f2a708324",
+      "~/phoebe-hot-wide/kit/run_batch.py": "9a8f94d40bc2d2fd41d139bb45b879dbf5db00576225e9e67081a33b193fae89",
+      "~/phoebe-hot-wide/runs/freeze.json": "1f9747299d2f55d46efadb1da735ade9e18df9601c60c3e13b64b6b76d2a1fdc",
+      "~/phoebe-hot-wide/runs/stage.json": "9134a129f026c6bd95fc4799a51dcf663803a132b5559ada95a23870776cdd95",
+      "~/phoebe-hot-wide/src/design.py": "33dbb4e06caaa79c41dc2afd07210c441a8bc2117ae3f684763119afc237e082",
+      "~/phoebe-hot-wide/src/native_run.py": "2ad068b39d0c369b879fcefc7817e77fd6a691dc2c44e3ef683380f96f4a0652"
+    },
+    "generator_commit": "1e4d638ecbed95cdb27f137b3de43befae40dac0",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Commit of the native physics kit and simulator; study drivers and baseline evidence have separate hashes.",
+    "table_sha256": {
+      "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+      "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab-preview",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "joint-blind": {
+    "details": "Pinned hot native kit. Blackbody has manual linear passband limb darkening on the primary. TMAP sdO uses the native He/H coordinate. CK2004 on the companion. Both tables are SHA-256 verified.",
+    "engine_sha256": "16d950f296d18977baef132ef0742ae686e20a3a650124f13e49c81f2a708324",
+    "files_sha256": {
+      "~/phoebe-hot-wide/kit/native_model.py": "16d950f296d18977baef132ef0742ae686e20a3a650124f13e49c81f2a708324",
+      "~/phoebe-hot-wide/kit/run_batch.py": "9a8f94d40bc2d2fd41d139bb45b879dbf5db00576225e9e67081a33b193fae89",
+      "~/phoebe-joint-hot/.qa/joint-hot-final/blind-design-lock.json": "9479f456626b179582f716650d454a5adb4a1670dffb10a6c098b223a9752f08",
+      "~/phoebe-joint-hot/experiments/joint-hot/blind.py": "e237571b91579e058784527c7781690584d422c5e7a4b308118d90f91ec6322e",
+      "~/phoebe-joint-hot/experiments/joint-hot/data/provenance.json": "b026a7ebb7c3c527f980e639bf62b788e7984ee19338f4cb00ae52667a6a42cc"
+    },
+    "generator_commit": "1e4d638ecbed95cdb27f137b3de43befae40dac0",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Commit of the native physics kit and simulator; study drivers and baseline evidence have separate hashes.",
+    "table_sha256": {
+      "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+      "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab-preview",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "literature-local": {
+    "details": "Native PHOEBE NPZ. Arrays retain their stored split and index. No originating-run table fingerprint was found in the generator, its report or archive. Circular constrained geometry keeps PHOEBE per0 at zero.",
+    "engine_sha256": "2207a25ef35c3b5c3a92ebe27f556538130d19eb8e2098c519f43e5e9dda7482",
+    "files_sha256": {
+      "~/phoebe-joint-hot/experiments/literature_local/artifacts/literature-local-curves.npz": "0f2acbabd08ab980f3ba0c37bc5005aabd59d721afd07b85e7de53ed7f04f959",
+      "~/phoebe-joint-hot/experiments/literature_local/train_local.py": "2207a25ef35c3b5c3a92ebe27f556538130d19eb8e2098c519f43e5e9dda7482"
+    },
+    "generator_commit": "fc45a18aeddc3585acf002738ef9402bc73d0989",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "First commit containing the original native archive and its generator.",
+    "table_sha256": {
+      "Bolometric:900-40000": null,
+      "Johnson:V": null
+    },
+    "unknown": [],
+    "archive_revision_files": {
+      "experiments/literature_local/artifacts/literature-local-curves.npz": {
+        "git_blob": "f42521ad531b3c3cf4bbf9b365326f015948f590",
+        "sha256": "0f2acbabd08ab980f3ba0c37bc5005aabd59d721afd07b85e7de53ed7f04f959"
+      },
+      "experiments/literature_local/train_local.py": {
+        "git_blob": "823734f40c806bd38f30c2a0d0f51acb6e38641d",
+        "sha256": "2207a25ef35c3b5c3a92ebe27f556538130d19eb8e2098c519f43e5e9dda7482"
+      }
+    },
+    "repository": "https://github.com/paulnord/phoebe-lab-preview",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json",
+    "missing_source": "Original generating host table fingerprints were absent from the run archive and checked-in generator. The boundary pilot also did not save the successful retry mesh."
+  },
+  "m31": {
+    "details": "Pinned hot native kit. Blackbody has manual linear passband limb darkening on the primary. TMAP sdO uses the native He/H coordinate. CK2004 on the companion. Both tables are SHA-256 verified.",
+    "engine_sha256": "16d950f296d18977baef132ef0742ae686e20a3a650124f13e49c81f2a708324",
+    "files_sha256": {
+      "~/phoebe-hot-wide/kit/native_model.py": "16d950f296d18977baef132ef0742ae686e20a3a650124f13e49c81f2a708324",
+      "~/phoebe-hot-wide/kit/run_batch.py": "9a8f94d40bc2d2fd41d139bb45b879dbf5db00576225e9e67081a33b193fae89",
+      "~/phoebe-m31-bridge/experiments/m31-bridge/design_bridge.py": "f210b185a180e44f683eac6e57fb475996cfe0286bbfd5c07fb77b10fd4653d8",
+      "~/phoebe-m31-bridge/experiments/m31-bridge/export_data.py": "e94fcddf963f9dfb1d58673df4577cde401521378d11ce97bc531374ff9f8d0a",
+      "~/phoebe-m31-bridge/experiments/m31-bridge/results/baseline-lock.json": "7623f4625b2d737a68fc11ee62cfd1fcb2bd77d148778b284b528899bdc890a8",
+      "~/phoebe-m31-bridge/experiments/m31-bridge/results/candidate-lock.json": "ee054844f907eea20c9f1352cf771d9c97345471f299a2b728921a29bd6bcccd",
+      "~/phoebe-m31-bridge/experiments/m31-bridge/results/design-lock.json": "54daca33126becfebb7acb6232c364086e29953445f04719802aefebe4d6e591",
+      "~/phoebe-m31-bridge/experiments/m31-bridge/run_native.py": "42480615d12066315dd96002b43e6709b3e647ca406489257045913ef7b6994d"
+    },
+    "generator_commit": "1e4d638ecbed95cdb27f137b3de43befae40dac0",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Commit of the native physics kit and simulator; study drivers and baseline evidence have separate hashes.",
+    "study_baseline_commit": "e49c6d794d9b7b39770fae1c273362a686e1f2d6",
+    "table_sha256": {
+      "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+      "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab-preview",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "ordinary": {
+    "details": "Runtime fingerprints and archived generation script. Generator stores only phase count and round(median-normalized flux,9). The configured UI epoch is retained with the source membership. Native phase zero is PHOEBE superior conjunction.",
+    "engine_sha256": "a6f9e30292245dcdebdebccd586a7e0582654094cf3c8dfce963094e742200b2",
+    "files_sha256": {
+      "~/phoebe-ordinary-training/experiments/ordinary_batch/design.py": "a50fbb8c285e90a9db9d16c80fad8ad1bb0ae2124638914ad6d19381c43afcb2",
+      "~/phoebe-ordinary-training/experiments/ordinary_batch/native.py": "5d0eb06a16bd74dcbd1a55751595680f922a37337a56a7c73a222ac8ecbf8829",
+      "~/phoebe-ordinary-training/experiments/ordinary_batch/refusal.py": "1a592979903dd0b554dcb747c8af28c0130320df08adb1533e37e2c1968c30d2",
+      "~/phoebe-ordinary-training/experiments/ordinary_batch/run.py": "7350a193ab8a412dcc607f26a2f68ab086e85761dedcc03780f3934c2b071d61",
+      "~/phoebe-ordinary-training/runs/ordinary/fingerprints.json": "7d1e5d865f4466a4b79b1ab0e3558ea23453dde9d6e9282660796d6af3d10ce5",
+      "~/phoebe-ordinary-training/runs/ordinary/pilot-refusal-diagnosis/retry_contact.py": "a494c8c5b269d4d30f0e39792dbe92c4d8288c658da17d9ef67b9b3a83cfd296",
+      "~/phoebe-ordinary-training/runs/ordinary/sealed-comparison/slider_study.py": "79b8fdf034c48c702bded6a4968e9bf7fc64059bed17464854f36c6ecc30b997",
+      "~/phoebe-ordinary-training/site/engine/model.py": "a6f9e30292245dcdebdebccd586a7e0582654094cf3c8dfce963094e742200b2"
+    },
+    "generator_commit": "59b7b102bf5b7f91f4a49fe520788d528a4b0f7e",
+    "phoebe_version": "2.5.4",
+    "planck_patch": true,
+    "revision_scope": "Git revision containing the native physics implementation; local wrappers are identified by SHA-256.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab-preview",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json",
+    "embedded_native_planck_sha256": "0012f9b7a186c74533e0b83af039a71a566b8b2de864692601a79ee276def26d",
+    "planck_patch_path": "replay/upstream/native_planck.py"
+  },
+  "semi": {
+    "details": "Native PHOEBE NPZ. Arrays retain their stored split and index. No originating-run table fingerprint was found in the generator, its report or archive. Circular constrained geometry keeps PHOEBE per0 at zero.",
+    "engine_sha256": "cb515ccc552a0a26f8388dae52d1bf0048454a792f928dd4f4f7ce968e6876a3",
+    "files_sha256": {
+      "~/phoebe-joint-hot/experiments/semi_detached/artifacts/semi-curves.npz": "34e614ac4fd0ce2101fd1bc54bbf1e03940c59d5531aae877bcf7e436a8e28cd",
+      "~/phoebe-joint-hot/experiments/semi_detached/semi_native.py": "cb515ccc552a0a26f8388dae52d1bf0048454a792f928dd4f4f7ce968e6876a3",
+      "~/phoebe-joint-hot/experiments/semi_detached/train_semi.py": "6862a27154f647d0c8cebd42d79e796d58353e24f66af0c9a528b3324f6a8baf"
+    },
+    "generator_commit": "8d67ac73481a4c33832f8ca03a5ce9a7495ec7b6",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "First commit containing the original native archive and its generator.",
+    "table_sha256": {
+      "Bolometric:900-40000": null,
+      "Johnson:V": null
+    },
+    "unknown": [],
+    "archive_revision_files": {
+      "experiments/semi_detached/artifacts/semi-curves.npz": {
+        "git_blob": "7cce975dbcdad7e50bd2045882b0542b3da2cd70",
+        "sha256": "34e614ac4fd0ce2101fd1bc54bbf1e03940c59d5531aae877bcf7e436a8e28cd"
+      },
+      "experiments/semi_detached/semi_native.py": {
+        "git_blob": "507a92fd7bf401f3ace56946654aa419cd369233",
+        "sha256": "cb515ccc552a0a26f8388dae52d1bf0048454a792f928dd4f4f7ce968e6876a3"
+      },
+      "experiments/semi_detached/train_semi.py": {
+        "git_blob": "a44c2c7110ffe6af66e85e69c0585b4f0c076bc6",
+        "sha256": "6862a27154f647d0c8cebd42d79e796d58353e24f66af0c9a528b3324f6a8baf"
+      }
+    },
+    "repository": "https://github.com/paulnord/phoebe-lab-preview",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json",
+    "missing_source": "Original generating host table fingerprints were absent from the run archive and checked-in generator. The boundary pilot also did not save the successful retry mesh."
+  },
+  "advanced": {
+    "details": "Detached native checkpoints from the hash-pinned literature engine. A strict run sets atmosphere extrapolation_max_frac=0. Start-up snapshots confirm synchronous spins, energy weighting, CK2004, gravity darkening and bolometric redistribution. Per-run strict flag or original standard generator identifies the branch. The table evidence traces the offline wheel on Cabbage.",
+    "engine_sha256": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+    "files_sha256": {
+      "~/scratch/phoebe-advanced-training-20261119/campaign.py": "00fccae81f58d009ecf3a126b8148ee5395c21b75ce74a37f1cdea6104e10dfc",
+      "~/scratch/phoebe-advanced-training-20261119/design.json": "963086ff3eb245561a0c75fe978ac03dd4eab0009d2ded0f51e5703e2b1a3fc5",
+      "~/scratch/phoebe-literature-20261118/experiments/literature/Reproduce.tcsh": "70135392690ea42527a64c61a73c8bdbf826b2f7232ed8740f2b7ded6841f1c0",
+      "~/scratch/phoebe-literature-20261118/experiments/literature/exact.py": "b9ea4d2b0399b55a554a955a82f9f2d20dc927f2a7958eae7ab0f24c39cf136d",
+      "~/scratch/phoebe-literature-20261118/site/engine/model.py": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+      "~/scratch/phoebe-literature-results-20261118/manifest.json": "3f5ee8077fa214977eaafd3dc820ab05b7c9191fddc9254bb04a3fa750e96550",
+      "~/scratch/phoebe-literature-results-20261118/physics.json": "6f6caa8236dd0dc7a1ed468ef73308ff1f3f0398841c77b1fac4fecb1adfb45e"
+    },
+    "generator_commit": "b90b5d3882d2bf7b3f734f6ead0948b9e4bcda8d",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Commit containing the manifest-matched native physics implementation. Local campaign wrappers have distinct SHA-256 revisions.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "conditional": {
+    "details": "Named detached checkpoints. The exact native engine fixes M1 at 1.2 solar masses and T1 at 6300 K. Johnson V is locked by the run. Bolometric is recovered from the surviving offline Cabbage PHOEBE 2.5.4 wheel installation and wheel RECORD; see table evidence.",
+    "engine_sha256": "71f683368d521127174d2cf1455812cdccb9d960808a230a6be6380fb06dc9d2",
+    "files_sha256": {
+      "~/scratch/phoebe-slider-sweep-results-20261118/conditional/manifest.json": "7d7a5fc7826c628b7a742dbaa02084ea2d12c140d3da7057bc0994a077b1af91",
+      "~/scratch/phoebe-slider-sweep-results-20261118/conditional/run_batches.py": "c30826f18ad3363894067ae6a71dfc366b0f1cdfcf73d1b8ab40be5ae8c76453",
+      "~/scratch/phoebe-slider-sweeps-20261118/experiments/surrogate/README.md": "5960fb59b883a620dd45fec2a4f3ca82bc08bc2bc5077949d1ae36f436e96b8a",
+      "~/scratch/phoebe-slider-sweeps-20261118/experiments/surrogate/conditional_data.py": "d11929ff424b8d60655fa9b4ad8d31fbe286cdfeec58ddbd0a739dddf6de26a6",
+      "~/scratch/phoebe-slider-sweeps-20261118/experiments/surrogate/generate.py": "2db4de381c2d36495ff249ddb318cc14f6720c9e960676906abbfe54e58f83f2",
+      "~/scratch/phoebe-slider-sweeps-20261118/site/engine/model.py": "71f683368d521127174d2cf1455812cdccb9d960808a230a6be6380fb06dc9d2"
+    },
+    "generator_commit": "9606661a2b1f7d7b4a5cfda70bdc20cb30d763b1",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Archived generator worktree with the run-manifest engine hash. Additional campaign/extension script hashes are in the manifest.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "eccentric-lobe": {
+    "details": "Detached native checkpoints from the hash-pinned literature engine. A strict run sets atmosphere extrapolation_max_frac=0. Start-up snapshots confirm synchronous spins, energy weighting, CK2004, gravity darkening and bolometric redistribution. Per-run strict flag or original standard generator identifies the branch. The table evidence traces the offline wheel on Cabbage.",
+    "engine_sha256": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+    "files_sha256": {
+      "~/scratch/phoebe-eccentric-lobe-20261119/design.json": "29a804f5728ecf713d003eeb5ef54b36221326174946fa69d86aa6eee22f9c79",
+      "~/scratch/phoebe-eccentric-lobe-20261119/grid.py": "b9e40a2ff4ab8129778c9a6700e75ce80b760f56e0e4eaa061d65dcaf8aded89",
+      "~/scratch/phoebe-literature-20261118/experiments/literature/Reproduce.tcsh": "70135392690ea42527a64c61a73c8bdbf826b2f7232ed8740f2b7ded6841f1c0",
+      "~/scratch/phoebe-literature-20261118/experiments/literature/exact.py": "b9ea4d2b0399b55a554a955a82f9f2d20dc927f2a7958eae7ab0f24c39cf136d",
+      "~/scratch/phoebe-literature-20261118/site/engine/model.py": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+      "~/scratch/phoebe-literature-results-20261118/manifest.json": "3f5ee8077fa214977eaafd3dc820ab05b7c9191fddc9254bb04a3fa750e96550",
+      "~/scratch/phoebe-literature-results-20261118/physics.json": "6f6caa8236dd0dc7a1ed468ef73308ff1f3f0398841c77b1fac4fecb1adfb45e"
+    },
+    "generator_commit": "b90b5d3882d2bf7b3f734f6ead0948b9e4bcda8d",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Commit containing the manifest-matched native physics implementation. Local campaign wrappers have distinct SHA-256 revisions.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "eight-slider": {
+    "details": "Named detached checkpoints. The exact native engine fixes M1 at 1.2 solar masses and T1 at 6300 K. Johnson V is locked by the run. Bolometric is recovered from the surviving offline Cabbage PHOEBE 2.5.4 wheel installation and wheel RECORD; see table evidence.",
+    "engine_sha256": "71f683368d521127174d2cf1455812cdccb9d960808a230a6be6380fb06dc9d2",
+    "files_sha256": {
+      "~/scratch/phoebe-eight-neural-20261118/experiments/surrogate/README.md": "5960fb59b883a620dd45fec2a4f3ca82bc08bc2bc5077949d1ae36f436e96b8a",
+      "~/scratch/phoebe-eight-neural-20261118/experiments/surrogate/eight_data.py": "a3d4b996283123d559b02f7a88143d06e796a6bcf0a57a5780353fb7cebaa44e",
+      "~/scratch/phoebe-eight-neural-20261118/experiments/surrogate/generate.py": "2db4de381c2d36495ff249ddb318cc14f6720c9e960676906abbfe54e58f83f2",
+      "~/scratch/phoebe-eight-neural-20261118/site/engine/model.py": "71f683368d521127174d2cf1455812cdccb9d960808a230a6be6380fb06dc9d2",
+      "~/scratch/phoebe-eight-results-20261118/manifest.json": "dbc3098b58a3a62c2e98a720dc22b131f1187d42a4dc09925fe85d487a421761",
+      "~/scratch/phoebe-eight-results-20261118/run_batches.py": "ce206c22dec27e4a047aba2b2c258781dea4d367ab99b6a7429038cbf830e458"
+    },
+    "generator_commit": "8309c81fc024621851fbb59f143693bb41a9ea66",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Archived generator worktree with the run-manifest engine hash. Additional campaign/extension script hashes are in the manifest.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "literature": {
+    "details": "Detached native checkpoints from the hash-pinned literature engine. A strict run sets atmosphere extrapolation_max_frac=0. Start-up snapshots confirm synchronous spins, energy weighting, CK2004, gravity darkening and bolometric redistribution. Per-run strict flag or original standard generator identifies the branch. The table evidence traces the offline wheel on Cabbage.",
+    "engine_sha256": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+    "files_sha256": {
+      "~/scratch/phoebe-literature-20261118/experiments/literature/Reproduce.tcsh": "70135392690ea42527a64c61a73c8bdbf826b2f7232ed8740f2b7ded6841f1c0",
+      "~/scratch/phoebe-literature-20261118/experiments/literature/exact.py": "b9ea4d2b0399b55a554a955a82f9f2d20dc927f2a7958eae7ab0f24c39cf136d",
+      "~/scratch/phoebe-literature-20261118/site/engine/model.py": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+      "~/scratch/phoebe-literature-results-20261118/enrich.json": "268c93f545cfb871e97fd290a273e8094558a0e98cb785df8d36fa286af01d5e",
+      "~/scratch/phoebe-literature-results-20261118/manifest.json": "3f5ee8077fa214977eaafd3dc820ab05b7c9191fddc9254bb04a3fa750e96550",
+      "~/scratch/phoebe-literature-results-20261118/paired-extension.json": "41fdbbb51bd01d2e391255fb00bde402ca8fd6a5949990713fabca7125416a9c",
+      "~/scratch/phoebe-literature-results-20261118/physics.json": "6f6caa8236dd0dc7a1ed468ef73308ff1f3f0398841c77b1fac4fecb1adfb45e",
+      "~/scratch/phoebe-literature-results-20261118/supplement.json": "4ea529ed6f137745d0567e9f6f42cb1cb3cba4c2a913343f743ef62b30f61d85"
+    },
+    "generator_commit": "b90b5d3882d2bf7b3f734f6ead0948b9e4bcda8d",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Commit containing the manifest-matched native physics implementation. Local campaign wrappers have distinct SHA-256 revisions.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "mesh-check": {
+    "details": "Detached native checkpoints from the hash-pinned literature engine. A strict run sets atmosphere extrapolation_max_frac=0. Start-up snapshots confirm synchronous spins, energy weighting, CK2004, gravity darkening and bolometric redistribution. Per-run strict flag or original standard generator identifies the branch. The table evidence traces the offline wheel on Cabbage.",
+    "engine_sha256": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+    "files_sha256": {
+      "~/scratch/phoebe-literature-20261118/experiments/literature/Reproduce.tcsh": "70135392690ea42527a64c61a73c8bdbf826b2f7232ed8740f2b7ded6841f1c0",
+      "~/scratch/phoebe-literature-20261118/experiments/literature/exact.py": "b9ea4d2b0399b55a554a955a82f9f2d20dc927f2a7958eae7ab0f24c39cf136d",
+      "~/scratch/phoebe-literature-20261118/site/engine/model.py": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+      "~/scratch/phoebe-literature-results-20261118/manifest.json": "3f5ee8077fa214977eaafd3dc820ab05b7c9191fddc9254bb04a3fa750e96550",
+      "~/scratch/phoebe-literature-results-20261118/physics.json": "6f6caa8236dd0dc7a1ed468ef73308ff1f3f0398841c77b1fac4fecb1adfb45e",
+      "~/scratch/phoebe-mesh-check-20261119/check.py": "6a57704acdd65b2d0cead8406da92cd6db59b76ef8ad502e179fb7b6c4b4ff71",
+      "~/scratch/phoebe-mesh-check-20261119/design.json": "d6679d61dd9692c11bea266e2d225fd0d2946271dc4d5f13c863b6c1c9a0aeb3"
+    },
+    "generator_commit": "b90b5d3882d2bf7b3f734f6ead0948b9e4bcda8d",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Commit containing the manifest-matched native physics implementation. Local campaign wrappers have distinct SHA-256 revisions.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "near-lobe": {
+    "details": "Detached native checkpoints from the hash-pinned literature engine. A strict run sets atmosphere extrapolation_max_frac=0. Start-up snapshots confirm synchronous spins, energy weighting, CK2004, gravity darkening and bolometric redistribution. Per-run strict flag or original standard generator identifies the branch. The table evidence traces the offline wheel on Cabbage.",
+    "engine_sha256": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+    "files_sha256": {
+      "~/scratch/phoebe-literature-20261118/experiments/literature/Reproduce.tcsh": "70135392690ea42527a64c61a73c8bdbf826b2f7232ed8740f2b7ded6841f1c0",
+      "~/scratch/phoebe-literature-20261118/experiments/literature/exact.py": "b9ea4d2b0399b55a554a955a82f9f2d20dc927f2a7958eae7ab0f24c39cf136d",
+      "~/scratch/phoebe-literature-20261118/site/engine/model.py": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+      "~/scratch/phoebe-literature-results-20261118/manifest.json": "3f5ee8077fa214977eaafd3dc820ab05b7c9191fddc9254bb04a3fa750e96550",
+      "~/scratch/phoebe-literature-results-20261118/physics.json": "6f6caa8236dd0dc7a1ed468ef73308ff1f3f0398841c77b1fac4fecb1adfb45e",
+      "~/scratch/phoebe-near-lobe-20261119/design.csv": "0a6239af34fd140f01fac545d5b80a2f7656df6189f2d4acfdb2dcfcc27e829c",
+      "~/scratch/phoebe-near-lobe-20261119/generate.py": "4b3bc2778f89492439b43de019fd9ffd0031210ca2429c1112f0a3e194ad64c4",
+      "~/scratch/phoebe-near-lobe-20261119/provenance.json": "21e38c6845f91f2895b8a599c76a7cffc44da670415717e5f0015a0035f6c305"
+    },
+    "generator_commit": "b90b5d3882d2bf7b3f734f6ead0948b9e4bcda8d",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Commit containing the manifest-matched native physics implementation. Local campaign wrappers have distinct SHA-256 revisions.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "no-heating": {
+    "details": "Detached native checkpoints from the hash-pinned literature engine. A strict run sets atmosphere extrapolation_max_frac=0. Start-up snapshots confirm synchronous spins, energy weighting, CK2004, gravity darkening and bolometric redistribution. Per-run strict flag or original standard generator identifies the branch. The table evidence traces the offline wheel on Cabbage.",
+    "engine_sha256": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+    "files_sha256": {
+      "~/scratch/phoebe-literature-20261118/experiments/literature/Reproduce.tcsh": "70135392690ea42527a64c61a73c8bdbf826b2f7232ed8740f2b7ded6841f1c0",
+      "~/scratch/phoebe-literature-20261118/experiments/literature/exact.py": "b9ea4d2b0399b55a554a955a82f9f2d20dc927f2a7958eae7ab0f24c39cf136d",
+      "~/scratch/phoebe-literature-20261118/site/engine/model.py": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+      "~/scratch/phoebe-literature-results-20261118/manifest.json": "3f5ee8077fa214977eaafd3dc820ab05b7c9191fddc9254bb04a3fa750e96550",
+      "~/scratch/phoebe-literature-results-20261118/physics.json": "6f6caa8236dd0dc7a1ed468ef73308ff1f3f0398841c77b1fac4fecb1adfb45e",
+      "~/scratch/phoebe-no-heating-20261119/design.json": "f813d19482aeef65af76e0319aac4aac86c562c24b4ba8724723eeced98be882",
+      "~/scratch/phoebe-no-heating-20261119/generate.py": "a2f3125d179fcb6c186eebc90c712d7c9d3712fff33223b85863c2bcbf126d43"
+    },
+    "generator_commit": "b90b5d3882d2bf7b3f734f6ead0948b9e4bcda8d",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Commit containing the manifest-matched native physics implementation. Local campaign wrappers have distinct SHA-256 revisions.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "regional": {
+    "details": "Detached native checkpoints from the hash-pinned literature engine. A strict run sets atmosphere extrapolation_max_frac=0. Start-up snapshots confirm synchronous spins, energy weighting, CK2004, gravity darkening and bolometric redistribution. Per-run strict flag or original standard generator identifies the branch. The table evidence traces the offline wheel on Cabbage.",
+    "engine_sha256": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+    "files_sha256": {
+      "~/scratch/phoebe-literature-20261118/experiments/literature/Reproduce.tcsh": "70135392690ea42527a64c61a73c8bdbf826b2f7232ed8740f2b7ded6841f1c0",
+      "~/scratch/phoebe-literature-20261118/experiments/literature/exact.py": "b9ea4d2b0399b55a554a955a82f9f2d20dc927f2a7958eae7ab0f24c39cf136d",
+      "~/scratch/phoebe-literature-20261118/site/engine/model.py": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+      "~/scratch/phoebe-literature-results-20261118/manifest.json": "3f5ee8077fa214977eaafd3dc820ab05b7c9191fddc9254bb04a3fa750e96550",
+      "~/scratch/phoebe-literature-results-20261118/physics.json": "6f6caa8236dd0dc7a1ed468ef73308ff1f3f0398841c77b1fac4fecb1adfb45e",
+      "~/scratch/phoebe-surface-expansion-20261119/design.json": "afdf5f89bfd2515fdae49d93ed52949cd1a92eb4e3a40cf62ba81de47e1e5774",
+      "~/scratch/phoebe-surface-expansion-20261119/generate.py": "329bdd4634fe9dc667c6832442c1e65cdc35bc8f01302a8f26dd0753c571c069"
+    },
+    "generator_commit": "b90b5d3882d2bf7b3f734f6ead0948b9e4bcda8d",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Commit containing the manifest-matched native physics implementation. Local campaign wrappers have distinct SHA-256 revisions.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "regional-historical": {
+    "details": "Detached native checkpoints from the hash-pinned literature engine. A strict run sets atmosphere extrapolation_max_frac=0. Start-up snapshots confirm synchronous spins, energy weighting, CK2004, gravity darkening and bolometric redistribution. Per-run strict flag or original standard generator identifies the branch. The table evidence traces the offline wheel on Cabbage.",
+    "engine_sha256": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+    "files_sha256": {
+      "~/scratch/phoebe-literature-20261118/experiments/literature/Reproduce.tcsh": "70135392690ea42527a64c61a73c8bdbf826b2f7232ed8740f2b7ded6841f1c0",
+      "~/scratch/phoebe-literature-20261118/experiments/literature/exact.py": "b9ea4d2b0399b55a554a955a82f9f2d20dc927f2a7958eae7ab0f24c39cf136d",
+      "~/scratch/phoebe-literature-20261118/site/engine/model.py": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+      "~/scratch/phoebe-literature-results-20261118/manifest.json": "3f5ee8077fa214977eaafd3dc820ab05b7c9191fddc9254bb04a3fa750e96550",
+      "~/scratch/phoebe-literature-results-20261118/physics.json": "6f6caa8236dd0dc7a1ed468ef73308ff1f3f0398841c77b1fac4fecb1adfb45e",
+      "~/scratch/phoebe-surface-expansion-20261119/historical.py": "9f9cf68216a92097d45248ab839d0fc097d2e2d549c22435c9ebc3efd39ce9b0",
+      "~/scratch/phoebe-surface-expansion-20261119/historical/design.json": "99f12082fab66accc606692b84baa142b23d80b00ea16aba175986b6fc17398e"
+    },
+    "generator_commit": "b90b5d3882d2bf7b3f734f6ead0948b9e4bcda8d",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Commit containing the manifest-matched native physics implementation. Local campaign wrappers have distinct SHA-256 revisions.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "regional-probes": {
+    "details": "Detached native checkpoints from the hash-pinned literature engine. A strict run sets atmosphere extrapolation_max_frac=0. Start-up snapshots confirm synchronous spins, energy weighting, CK2004, gravity darkening and bolometric redistribution. Per-run strict flag or original standard generator identifies the branch. The table evidence traces the offline wheel on Cabbage.",
+    "engine_sha256": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+    "files_sha256": {
+      "~/scratch/phoebe-literature-20261118/experiments/literature/Reproduce.tcsh": "70135392690ea42527a64c61a73c8bdbf826b2f7232ed8740f2b7ded6841f1c0",
+      "~/scratch/phoebe-literature-20261118/experiments/literature/exact.py": "b9ea4d2b0399b55a554a955a82f9f2d20dc927f2a7958eae7ab0f24c39cf136d",
+      "~/scratch/phoebe-literature-20261118/site/engine/model.py": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+      "~/scratch/phoebe-literature-results-20261118/manifest.json": "3f5ee8077fa214977eaafd3dc820ab05b7c9191fddc9254bb04a3fa750e96550",
+      "~/scratch/phoebe-literature-results-20261118/physics.json": "6f6caa8236dd0dc7a1ed468ef73308ff1f3f0398841c77b1fac4fecb1adfb45e",
+      "~/scratch/phoebe-surface-expansion-20261119/probes.py": "9f29121ac7388e2bac359105c19fd1f80abcf0077e807920267d7523216a3deb",
+      "~/scratch/phoebe-surface-expansion-20261119/probes/design.json": "c4ae17721276f88def8612dbe5f3cb6d5056886225486882084504b0644e1d32"
+    },
+    "generator_commit": "b90b5d3882d2bf7b3f734f6ead0948b9e4bcda8d",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Commit containing the manifest-matched native physics implementation. Local campaign wrappers have distinct SHA-256 revisions.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "slider-sweeps": {
+    "details": "Named detached checkpoints. The exact native engine fixes M1 at 1.2 solar masses and T1 at 6300 K. Johnson V is locked by the run. Bolometric is recovered from the surviving offline Cabbage PHOEBE 2.5.4 wheel installation and wheel RECORD; see table evidence.",
+    "engine_sha256": "71f683368d521127174d2cf1455812cdccb9d960808a230a6be6380fb06dc9d2",
+    "files_sha256": {
+      "~/scratch/phoebe-slider-sweep-results-20261118/manifest.json": "3ec177fb0948b8fdfbaffec284c93f1327d3afa732538c1587a67bbbc6e73272",
+      "~/scratch/phoebe-slider-sweep-results-20261118/run_batches.py": "3aec8678a3d5de086f9eec48da5cae127ca2def793bdb67f7e51abdec4d6fd38",
+      "~/scratch/phoebe-slider-sweeps-20261118/experiments/surrogate/README.md": "5960fb59b883a620dd45fec2a4f3ca82bc08bc2bc5077949d1ae36f436e96b8a",
+      "~/scratch/phoebe-slider-sweeps-20261118/experiments/surrogate/generate.py": "2db4de381c2d36495ff249ddb318cc14f6720c9e960676906abbfe54e58f83f2",
+      "~/scratch/phoebe-slider-sweeps-20261118/experiments/surrogate/sweep_data.py": "c767afa4d6b16c04a38be4cc414d7f1c9e5ca08335f14c099ed87ceda6f0544a",
+      "~/scratch/phoebe-slider-sweeps-20261118/site/engine/model.py": "71f683368d521127174d2cf1455812cdccb9d960808a230a6be6380fb06dc9d2"
+    },
+    "generator_commit": "9606661a2b1f7d7b4a5cfda70bdc20cb30d763b1",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Archived generator worktree with the run-manifest engine hash. Additional campaign/extension script hashes are in the manifest.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "slider-training": {
+    "details": "Detached native checkpoints from the hash-pinned literature engine. A strict run sets atmosphere extrapolation_max_frac=0. Start-up snapshots confirm synchronous spins, energy weighting, CK2004, gravity darkening and bolometric redistribution. Per-run strict flag or original standard generator identifies the branch. The table evidence traces the offline wheel on Cabbage.",
+    "engine_sha256": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+    "files_sha256": {
+      "~/scratch/phoebe-literature-20261118/experiments/literature/Reproduce.tcsh": "70135392690ea42527a64c61a73c8bdbf826b2f7232ed8740f2b7ded6841f1c0",
+      "~/scratch/phoebe-literature-20261118/experiments/literature/exact.py": "b9ea4d2b0399b55a554a955a82f9f2d20dc927f2a7958eae7ab0f24c39cf136d",
+      "~/scratch/phoebe-literature-20261118/site/engine/model.py": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+      "~/scratch/phoebe-literature-results-20261118/manifest.json": "3f5ee8077fa214977eaafd3dc820ab05b7c9191fddc9254bb04a3fa750e96550",
+      "~/scratch/phoebe-literature-results-20261118/physics.json": "6f6caa8236dd0dc7a1ed468ef73308ff1f3f0398841c77b1fac4fecb1adfb45e",
+      "~/scratch/phoebe-slider-training-20261119/design.csv": "86d760bb447aad378c88167424b9e22bd12478a6d423cd92a14e22399cddeb6f",
+      "~/scratch/phoebe-slider-training-20261119/generate.py": "4fd231dad1cb1e3e54f027b5cd9879a3e7d47db2d224338f654902d31bf221c8",
+      "~/scratch/phoebe-slider-training-20261119/provenance.json": "a0c545a1eaf03f8135dcc7e0b1b2cfe6db74645c1ea7753606dd2de097c6a24d"
+    },
+    "generator_commit": "b90b5d3882d2bf7b3f734f6ead0948b9e4bcda8d",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Commit containing the manifest-matched native physics implementation. Local campaign wrappers have distinct SHA-256 revisions.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "strict-verification": {
+    "details": "Detached native checkpoints from the hash-pinned literature engine. A strict run sets atmosphere extrapolation_max_frac=0. Start-up snapshots confirm synchronous spins, energy weighting, CK2004, gravity darkening and bolometric redistribution. Per-run strict flag or original standard generator identifies the branch. The table evidence traces the offline wheel on Cabbage.",
+    "engine_sha256": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+    "files_sha256": {
+      "~/scratch/phoebe-literature-20261118/experiments/literature/Reproduce.tcsh": "70135392690ea42527a64c61a73c8bdbf826b2f7232ed8740f2b7ded6841f1c0",
+      "~/scratch/phoebe-literature-20261118/experiments/literature/exact.py": "b9ea4d2b0399b55a554a955a82f9f2d20dc927f2a7958eae7ab0f24c39cf136d",
+      "~/scratch/phoebe-literature-20261118/site/engine/model.py": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+      "~/scratch/phoebe-literature-results-20261118/manifest.json": "3f5ee8077fa214977eaafd3dc820ab05b7c9191fddc9254bb04a3fa750e96550",
+      "~/scratch/phoebe-literature-results-20261118/physics.json": "6f6caa8236dd0dc7a1ed468ef73308ff1f3f0398841c77b1fac4fecb1adfb45e"
+    },
+    "generator_commit": "b90b5d3882d2bf7b3f734f6ead0948b9e4bcda8d",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Commit containing the manifest-matched native physics implementation. Local campaign wrappers have distinct SHA-256 revisions.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "surrogate": {
+    "details": "Named detached checkpoints. The exact native engine fixes M1 at 1.2 solar masses and T1 at 6300 K. Johnson V is locked by the run. Bolometric is recovered from the surviving offline Cabbage PHOEBE 2.5.4 wheel installation and wheel RECORD; see table evidence.",
+    "engine_sha256": "71f683368d521127174d2cf1455812cdccb9d960808a230a6be6380fb06dc9d2",
+    "files_sha256": {
+      "~/scratch/phoebe-surrogate-20261118/experiments/surrogate/README.md": "5960fb59b883a620dd45fec2a4f3ca82bc08bc2bc5077949d1ae36f436e96b8a",
+      "~/scratch/phoebe-surrogate-20261118/experiments/surrogate/generate.py": "2db4de381c2d36495ff249ddb318cc14f6720c9e960676906abbfe54e58f83f2",
+      "~/scratch/phoebe-surrogate-20261118/site/engine/model.py": "71f683368d521127174d2cf1455812cdccb9d960808a230a6be6380fb06dc9d2",
+      "~/scratch/phoebe-surrogate-results-20261118/manifest.json": "965eb34467e89feb6ee630e86d67ec9d5476242c26fda891d3a2f13e6c76187b"
+    },
+    "generator_commit": "bc079709654bd5808f8ca9f9da5a015d17f79045",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Archived generator worktree with the run-manifest engine hash. Additional campaign/extension script hashes are in the manifest.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "surrogate-10k": {
+    "details": "Named detached checkpoints. The exact native engine fixes M1 at 1.2 solar masses and T1 at 6300 K. Johnson V is locked by the run. Bolometric is recovered from the surviving offline Cabbage PHOEBE 2.5.4 wheel installation and wheel RECORD; see table evidence.",
+    "engine_sha256": "71f683368d521127174d2cf1455812cdccb9d960808a230a6be6380fb06dc9d2",
+    "files_sha256": {
+      "~/scratch/phoebe-surrogate-20261118/experiments/surrogate/README.md": "5960fb59b883a620dd45fec2a4f3ca82bc08bc2bc5077949d1ae36f436e96b8a",
+      "~/scratch/phoebe-surrogate-20261118/experiments/surrogate/extend.py": "888bcd6c5a9745f7582be0bbbfcca9aad19813a107397edee3c0707b05402c19",
+      "~/scratch/phoebe-surrogate-20261118/experiments/surrogate/generate.py": "2db4de381c2d36495ff249ddb318cc14f6720c9e960676906abbfe54e58f83f2",
+      "~/scratch/phoebe-surrogate-20261118/site/engine/model.py": "71f683368d521127174d2cf1455812cdccb9d960808a230a6be6380fb06dc9d2",
+      "~/scratch/phoebe-surrogate-results-20261118/ten-thousand/manifest.json": "9c957e90604780ef7c7abd2b7e1476181cea7ebfb5f81302ef0986b25db94c00"
+    },
+    "generator_commit": "bc079709654bd5808f8ca9f9da5a015d17f79045",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Archived generator worktree with the run-manifest engine hash. Additional campaign/extension script hashes are in the manifest.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "temperature-sweep": {
+    "details": "Detached native checkpoints from the hash-pinned literature engine. A strict run sets atmosphere extrapolation_max_frac=0. Start-up snapshots confirm synchronous spins, energy weighting, CK2004, gravity darkening and bolometric redistribution. Per-run strict flag or original standard generator identifies the branch. The table evidence traces the offline wheel on Cabbage.",
+    "engine_sha256": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+    "files_sha256": {
+      "~/scratch/phoebe-literature-20261118/experiments/literature/Reproduce.tcsh": "70135392690ea42527a64c61a73c8bdbf826b2f7232ed8740f2b7ded6841f1c0",
+      "~/scratch/phoebe-literature-20261118/experiments/literature/exact.py": "b9ea4d2b0399b55a554a955a82f9f2d20dc927f2a7958eae7ab0f24c39cf136d",
+      "~/scratch/phoebe-literature-20261118/site/engine/model.py": "27a8dd195a0025b51daec059d5055b6b9e5707573671de37e08c1c429ffaae27",
+      "~/scratch/phoebe-literature-results-20261118/manifest.json": "3f5ee8077fa214977eaafd3dc820ab05b7c9191fddc9254bb04a3fa750e96550",
+      "~/scratch/phoebe-literature-results-20261118/physics.json": "6f6caa8236dd0dc7a1ed468ef73308ff1f3f0398841c77b1fac4fecb1adfb45e",
+      "~/scratch/phoebe-temperature-sweep-20261119/design.json": "ba5c5935bd5a86a29fddeaee1588aae04536834ad516caf7dae92db16739f2a6",
+      "~/scratch/phoebe-temperature-sweep-20261119/generate.py": "ac0901c643c839f1b42d91f004d64eb84c930c14ad66a537f58a03a9d97f6962"
+    },
+    "generator_commit": "b90b5d3882d2bf7b3f734f6ead0948b9e4bcda8d",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Commit containing the manifest-matched native physics implementation. Local campaign wrappers have distinct SHA-256 revisions.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "three-slider": {
+    "details": "Named detached checkpoints. The exact native engine fixes M1 at 1.2 solar masses and T1 at 6300 K. Johnson V is locked by the run. Bolometric is recovered from the surviving offline Cabbage PHOEBE 2.5.4 wheel installation and wheel RECORD; see table evidence.",
+    "engine_sha256": "71f683368d521127174d2cf1455812cdccb9d960808a230a6be6380fb06dc9d2",
+    "files_sha256": {
+      "~/scratch/phoebe-joint-neural-20261118/experiments/surrogate/README.md": "5960fb59b883a620dd45fec2a4f3ca82bc08bc2bc5077949d1ae36f436e96b8a",
+      "~/scratch/phoebe-joint-neural-20261118/experiments/surrogate/generate.py": "2db4de381c2d36495ff249ddb318cc14f6720c9e960676906abbfe54e58f83f2",
+      "~/scratch/phoebe-joint-neural-20261118/experiments/surrogate/joint_data.py": "9c53f3f882d8fbfb453101cfd03dcca2d78c12b95f84bfc89b262ccc1449504e",
+      "~/scratch/phoebe-joint-neural-20261118/site/engine/model.py": "71f683368d521127174d2cf1455812cdccb9d960808a230a6be6380fb06dc9d2",
+      "~/scratch/phoebe-joint-results-20261118/manifest.json": "99a001cfa72ec849cd85a244c9439c7b022d929b9d5a54bea3b65bcbd896a617",
+      "~/scratch/phoebe-joint-results-20261118/run_batches.py": "86dd7c291f7d66a04e682253c06653c79934c4931e894fffc2c1572cf27b1115"
+    },
+    "generator_commit": "117accae6f6181fe30e7e704de56e355cb1ed290",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Archived generator worktree with the run-manifest engine hash. Additional campaign/extension script hashes are in the manifest.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "wide-10k": {
+    "details": "Named detached checkpoints. The exact native engine fixes M1 at 1.2 solar masses and T1 at 6300 K. Johnson V is locked by the run. Bolometric is recovered from the surviving offline Cabbage PHOEBE 2.5.4 wheel installation and wheel RECORD; see table evidence.",
+    "engine_sha256": "71f683368d521127174d2cf1455812cdccb9d960808a230a6be6380fb06dc9d2",
+    "files_sha256": {
+      "~/scratch/phoebe-wide-20261118/experiments/surrogate/README.md": "5960fb59b883a620dd45fec2a4f3ca82bc08bc2bc5077949d1ae36f436e96b8a",
+      "~/scratch/phoebe-wide-20261118/experiments/surrogate/generate.py": "2db4de381c2d36495ff249ddb318cc14f6720c9e960676906abbfe54e58f83f2",
+      "~/scratch/phoebe-wide-20261118/experiments/surrogate/wide_data.py": "4994a54069b36e0a9644696571e410623e57c0901759ee7fde7f3ae585df0b51",
+      "~/scratch/phoebe-wide-20261118/site/engine/model.py": "71f683368d521127174d2cf1455812cdccb9d960808a230a6be6380fb06dc9d2",
+      "~/scratch/phoebe-wide-results-20261118/commands.tcsh": "db92c4b402b4692ccce0cb17e8cda5ba90522f5da201acfe5d5aa079ad426415",
+      "~/scratch/phoebe-wide-results-20261118/manifest.json": "fcb79abab4e5e9fd5207753d1d718e144f2f2884b747871950f0b7fc85d30bd6"
+    },
+    "generator_commit": "5100c8181fad1119b6a213f5ca1f00e65d811c08",
+    "phoebe_version": "2.5.4",
+    "planck_patch": false,
+    "revision_scope": "Archived generator worktree with the run-manifest engine hash. Additional campaign/extension script hashes are in the manifest.",
+    "table_sha256": {
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+    },
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "narrow-app-grid": {
+    "phoebe_version": "2.5.4",
+    "generator_commit": "bc079709654bd5808f8ca9f9da5a015d17f79045",
+    "revision_scope": "Git revision containing the native physics implementation; local wrappers are identified by SHA-256.",
+    "table_sha256": {
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1"
+    },
+    "engine_sha256": "71f683368d521127174d2cf1455812cdccb9d960808a230a6be6380fb06dc9d2",
+    "files_sha256": {
+      "~/scratch/phoebe-surrogate-20261118/site/engine/model.py": "71f683368d521127174d2cf1455812cdccb9d960808a230a6be6380fb06dc9d2",
+      "~/scratch/phoebe-surrogate-20261118/experiments/surrogate/quality.py": "d0346ddd1b2c157904896fc0cde1f83eb2a2487cddf41dcc3f93229ce46b4dcf",
+      "~/scratch/phoebe-surrogate-results-20261118/ten-thousand/manifest.json": "9c957e90604780ef7c7abd2b7e1476181cea7ebfb5f81302ef0986b25db94c00"
+    },
+    "planck_patch": false,
+    "details": "Held-out app-grid reference. The native curve was divided by its median and multiplied by the archived scalar from the demo dataset comparison. The target is the exact native model array at its original scale.",
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "wide-app-grid": {
+    "phoebe_version": "2.5.4",
+    "generator_commit": "5100c8181fad1119b6a213f5ca1f00e65d811c08",
+    "revision_scope": "Git revision containing the native physics implementation; local wrappers are identified by SHA-256.",
+    "table_sha256": {
+      "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+      "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1"
+    },
+    "engine_sha256": "71f683368d521127174d2cf1455812cdccb9d960808a230a6be6380fb06dc9d2",
+    "files_sha256": {
+      "~/scratch/phoebe-wide-20261118/site/engine/model.py": "71f683368d521127174d2cf1455812cdccb9d960808a230a6be6380fb06dc9d2",
+      "~/scratch/phoebe-wide-20261118/experiments/surrogate/wide_handoff.py": "fc3b75eb709d7922c4219a5540f57aba6ed7ec7d2214f7e545ad65c4d8d9ce08",
+      "~/scratch/phoebe-wide-results-20261118/manifest.json": "fcb79abab4e5e9fd5207753d1d718e144f2f2884b747871950f0b7fc85d30bd6"
+    },
+    "planck_patch": false,
+    "details": "Held-out app-grid reference. The native curve was divided by its median and multiplied by the archived scalar from the demo dataset comparison. The target is the exact native model array at its original scale.",
+    "unknown": [],
+    "repository": "https://github.com/paulnord/phoebe-lab",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json"
+  },
+  "regression-fixture": {
+    "phoebe_version": "2.5.4",
+    "generator_commit": "7ad631ee1ada4ba7d06bcb7556261168c4358562",
+    "revision_scope": "Git revision containing the native physics implementation; local wrappers are identified by SHA-256.",
+    "table_sha256": {
+      "Johnson:V": null,
+      "Bolometric:900-40000": null
+    },
+    "engine_sha256": "e30170133f63614dfe21633ce9605fe097894d4b894ae8ea9adfed657dfc528d",
+    "files_sha256": {
+      "~/phoebe-joint-hot/tests/native-reference.json": "f06b80f59217bd29e75d0c31806058ea136fb2a76ccbd782d0fa921c98abca2a"
+    },
+    "planck_patch": false,
+    "details": "Checked-in 513-sample native regression fixture. Its exact multiplier is the median of the odd-length scaled curve, since the unscaled sample median was exactly 1. The original table files are undocumented.",
+    "unknown": [],
+    "generator_script_sha256": "b84d94019fb72584c7b1a8570a542f0418231f2f9e0f7c0cd4c9b31a15b90802",
+    "repository": "https://github.com/paulnord/phoebe-lab-preview",
+    "factory_settings": "metadata/defaults-{detached,contact,semi_primary,semi_secondary}.json",
+    "missing_source": "Original generating host table fingerprints were absent from the run archive and checked-in generator. The boundary pilot also did not save the successful retry mesh."
+  }
+}

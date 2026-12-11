@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-11",
+  "compile_host": "Cabbage",
+  "replay_host": "Ada",
+  "sample_selection": "Four ordinary geometry and donor branches, two hot primary atmospheres, a half-open detached grid, a 513-sample M 3-1 bridge, and a 201-sample native app-grid validation curve using its archived multiplicative flux scale. The four ordinary outputs use archived nine-decimal rounding.",
+  "comparison": "Direct comparison with every stored normalized sample on the original grid. Hashes use little-endian binary64.",
+  "n_replayed": 9,
+  "n_exact": 9,
+  "maximum_absolute_flux_difference": 0.0,
+  "maximum_rms_flux_difference": 0.0,
+  "rows": [
+    {
+      "curve_id": "0e9e29d746077648101d88c74b1714789a4df0c239047c3dd204a7b090c9e46b",
+      "source": "hot-wide",
+      "source_id": "hen211-train-onset-01",
+      "geometry": "detached",
+      "donor": null,
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "passband": "Johnson:V",
+      "n_samples": 257,
+      "host": "ada",
+      "python": "3.13.18",
+      "phoebe": "2.5.4",
+      "numpy": "2.5.5",
+      "hashes": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "rms": 0.0,
+      "max_absolute": 0.0,
+      "exact": true,
+      "original_flux_sha256": "6fdfa3b5b6cc343ca20f825a687620fe362ed60c8d9f7088e60c58e63b603ce1",
+      "replay_flux_sha256": "6fdfa3b5b6cc343ca20f825a687620fe362ed60c8d9f7088e60c58e63b603ce1"
+    },
+    {
+      "curve_id": "b1a33c6b58167e2409199292681f3e69289b06108e110bbfd7967c64152a8a86",
+      "source": "hot-wide",
+      "source_id": "abell46-train-onset-01",
+      "geometry": "detached",
+      "donor": null,
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "passband": "Johnson:V",
+      "n_samples": 257,
+      "host": "ada",
+      "python": "3.13.18",
+      "phoebe": "2.5.4",
+      "numpy": "2.5.5",
+      "hashes": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "rms": 0.0,
+      "max_absolute": 0.0,
+      "exact": true,
+      "original_flux_sha256": "2b5adebe8db0a679199c922ddc58091ab246d45c8db105d269d32a5d15d81e7a",
+      "replay_flux_sha256": "2b5adebe8db0a679199c922ddc58091ab246d45c8db105d269d32a5d15d81e7a"
+    },
+    {
+      "curve_id": "ee7956b93e348ab37f44bb3f8d196ca5744cb58f956baa956e70a848b2dcecf5",
+      "source": "hot-wide",
+      "source_id": "wide-target-000098",
+      "geometry": "detached",
+      "donor": null,
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "passband": "Johnson:V",
+      "n_samples": 513,
+      "host": "ada",
+      "python": "3.13.18",
+      "phoebe": "2.5.4",
+      "numpy": "2.5.5",
+      "hashes": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "rms": 0.0,
+      "max_absolute": 0.0,
+      "exact": true,
+      "original_flux_sha256": "d0f936bd762d92e9e3acd60694241a65c9fd758bc37d5e67703518e75628d266",
+      "replay_flux_sha256": "d0f936bd762d92e9e3acd60694241a65c9fd758bc37d5e67703518e75628d266"
+    },
+    {
+      "curve_id": "8ad8f532313714d62914fa7be0727c4bf961ea94eb4b3acbf6061986c0610813",
+      "source": "ordinary",
+      "source_id": "broad-contact-0002-000",
+      "geometry": "contact",
+      "donor": null,
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "passband": "Johnson:V",
+      "n_samples": 129,
+      "host": "ada",
+      "python": "3.13.18",
+      "phoebe": "2.5.4",
+      "numpy": "2.5.5",
+      "hashes": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "rms": 0.0,
+      "max_absolute": 0.0,
+      "exact": true,
+      "original_flux_sha256": "4caa072ba2a145cdf7eabdecd8f37a1c78ffaa6309f3afebafcd0b5253144293",
+      "replay_flux_sha256": "4caa072ba2a145cdf7eabdecd8f37a1c78ffaa6309f3afebafcd0b5253144293"
+    },
+    {
+      "curve_id": "16be0bf83b91d88cf7415956317af09fe304672829d04055fe97b215a7993773",
+      "source": "ordinary",
+      "source_id": "broad-detached-0001-000",
+      "geometry": "detached",
+      "donor": null,
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "passband": "Johnson:V",
+      "n_samples": 129,
+      "host": "ada",
+      "python": "3.13.18",
+      "phoebe": "2.5.4",
+      "numpy": "2.5.5",
+      "hashes": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "rms": 0.0,
+      "max_absolute": 0.0,
+      "exact": true,
+      "original_flux_sha256": "bf0a644fcc5ffa4dc1ea9c55a7bea288cf84a76f00ad74b4365315589f8794a3",
+      "replay_flux_sha256": "bf0a644fcc5ffa4dc1ea9c55a7bea288cf84a76f00ad74b4365315589f8794a3"
+    },
+    {
+      "curve_id": "3343dbdfb0cc96111054825218517ac4c323178e4931285a53c31f3f7bc524d2",
+      "source": "ordinary",
+      "source_id": "broad-semi_primary-0002-000",
+      "geometry": "semi-detached",
+      "donor": "primary",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "passband": "Johnson:V",
+      "n_samples": 129,
+      "host": "ada",
+      "python": "3.13.18",
+      "phoebe": "2.5.4",
+      "numpy": "2.5.5",
+      "hashes": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "rms": 0.0,
+      "max_absolute": 0.0,
+      "exact": true,
+      "original_flux_sha256": "da653c1e6a7b1f31dc77acdded61c6b6d9b729f3a245bcf3221d80b013f9ebf3",
+      "replay_flux_sha256": "da653c1e6a7b1f31dc77acdded61c6b6d9b729f3a245bcf3221d80b013f9ebf3"
+    },
+    {
+      "curve_id": "c75da20f2abd617f232ff486b9f2677fefddd1310ac6ea15555551c43a049927",
+      "source": "ordinary",
+      "source_id": "broad-semi_secondary-0002-000",
+      "geometry": "semi-detached",
+      "donor": "secondary",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "passband": "Johnson:V",
+      "n_samples": 129,
+      "host": "ada",
+      "python": "3.13.18",
+      "phoebe": "2.5.4",
+      "numpy": "2.5.5",
+      "hashes": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "rms": 0.0,
+      "max_absolute": 0.0,
+      "exact": true,
+      "original_flux_sha256": "f4fe54c5995a61e5c79272ccacc3327e8703b3314468d2a34a7ba5dc8c7a32c0",
+      "replay_flux_sha256": "f4fe54c5995a61e5c79272ccacc3327e8703b3314468d2a34a7ba5dc8c7a32c0"
+    },
+    {
+      "curve_id": "4edcb466253cc1a4af22e08f868125baa30e52bd55cfd9fc14b5b7f822ec3544",
+      "source": "wide-10k",
+      "source_id": "00016",
+      "geometry": "detached",
+      "donor": null,
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "passband": "Johnson:V",
+      "n_samples": 256,
+      "host": "ada",
+      "python": "3.13.18",
+      "phoebe": "2.5.4",
+      "numpy": "2.5.5",
+      "hashes": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "rms": 0.0,
+      "max_absolute": 0.0,
+      "exact": true,
+      "original_flux_sha256": "1ed70633c8155f87c542e92fa378ce06c279309f82d2d3ad3c13d0345bed6ccc",
+      "replay_flux_sha256": "1ed70633c8155f87c542e92fa378ce06c279309f82d2d3ad3c13d0345bed6ccc"
+    },
+    {
+      "curve_id": "029f70abaee0d86ad1ddbad62228ff1cc71a2500d1d7ebb4a4be8a822a4d7a3c",
+      "source": "narrow-app-grid",
+      "source_id": "1098/refined",
+      "geometry": "detached",
+      "donor": null,
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "passband": "Johnson:V",
+      "n_samples": 201,
+      "host": "ada",
+      "python": "3.13.18",
+      "phoebe": "2.5.4",
+      "numpy": "2.5.5",
+      "hashes": {
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1"
+      },
+      "rms": 0.0,
+      "max_absolute": 0.0,
+      "exact": true,
+      "original_flux_sha256": "b89b4c2d3af40993247f8a2b2b2002e9c286bdd3cef30b12383236e00a321cc6",
+      "replay_flux_sha256": "b89b4c2d3af40993247f8a2b2b2002e9c286bdd3cef30b12383236e00a321cc6"
+    }
+  ]
+}
