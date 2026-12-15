@@ -1,0 +1,56 @@
+{
+  "OGLE-IV:I": {
+    "file": "ogle-iv_i.fits",
+    "bytes": 6379200,
+    "sha256": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448",
+    "content": [
+      "blackbody:Inorm",
+      "ck2004:Imu",
+      "ck2004:Inorm",
+      "ck2004:ld",
+      "ck2004:ldint",
+      "tmap_sdO:Imu",
+      "tmap_sdO:Inorm",
+      "tmap_sdO:ld",
+      "tmap_sdO:ldint"
+    ],
+    "url": "https://tables.phoebe-project.org/pbs/OGLE-IV:I/blackbody:Inorm,ck2004:Imu,ck2004:Inorm,ck2004:ld,ck2004:ldint,tmap_sdO:Imu,tmap_sdO:Inorm,tmap_sdO:ld,tmap_sdO:ldint?phoebe_version=2.5.4&gzipped=false",
+    "catalog_timestamp": "Tue Nov 24 09:47:55 2026"
+  },
+  "GaiaDR3:G": {
+    "file": "gaiadr3_g.fits",
+    "bytes": 6266880,
+    "sha256": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+    "content": [
+      "blackbody:Inorm",
+      "ck2004:Imu",
+      "ck2004:Inorm",
+      "ck2004:ld",
+      "ck2004:ldint",
+      "tmap_sdO:Imu",
+      "tmap_sdO:Inorm",
+      "tmap_sdO:ld",
+      "tmap_sdO:ldint"
+    ],
+    "url": "https://tables.phoebe-project.org/pbs/GaiaDR3:G/blackbody:Inorm,ck2004:Imu,ck2004:Inorm,ck2004:ld,ck2004:ldint,tmap_sdO:Imu,tmap_sdO:Inorm,tmap_sdO:ld,tmap_sdO:ldint?phoebe_version=2.5.4&gzipped=false",
+    "catalog_timestamp": "Tue Nov 24 09:47:55 2026"
+  },
+  "Kepler:mean": {
+    "file": "kepler_mean.fits",
+    "bytes": 6264000,
+    "sha256": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+    "content": [
+      "blackbody:Inorm",
+      "ck2004:Imu",
+      "ck2004:Inorm",
+      "ck2004:ld",
+      "ck2004:ldint",
+      "tmap_sdO:Imu",
+      "tmap_sdO:Inorm",
+      "tmap_sdO:ld",
+      "tmap_sdO:ldint"
+    ],
+    "url": "https://tables.phoebe-project.org/pbs/Kepler:mean/blackbody:Inorm,ck2004:Imu,ck2004:Inorm,ck2004:ld,ck2004:ldint,tmap_sdO:Imu,tmap_sdO:Inorm,tmap_sdO:ld,tmap_sdO:ldint?phoebe_version=2.5.4&gzipped=false",
+    "catalog_timestamp": "Tue Nov 24 09:47:55 2026"
+  }
+}

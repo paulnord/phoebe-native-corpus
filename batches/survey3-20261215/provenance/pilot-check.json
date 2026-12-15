@@ -1,0 +1,1022 @@
+{
+  "passed": true,
+  "settings_per_host": 9,
+  "passbands": [
+    "OGLE-IV:I",
+    "GaiaDR3:G",
+    "Kepler:mean"
+  ],
+  "phases": 512,
+  "checks": [
+    {
+      "group": "mb10k-r01-train_broad-hot-00002",
+      "stratum": "broad-hot/tmap_sdO",
+      "host": "cabbage",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "e51493fb795af5ffa953fdb806ee3e17969c45bfa3f791cf913b1f38fc40ae2b",
+        "GaiaDR3:G": "52581da3951e51159da7decdce27c8093480d01667d82f1984671190d15bf718",
+        "Kepler:mean": "257e07914a152a3ed67d4c586299e548adbcdee5730f30ac437e65207706595f"
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00002",
+      "stratum": "broad-hot/tmap_sdO",
+      "host": "ada",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "e51493fb795af5ffa953fdb806ee3e17969c45bfa3f791cf913b1f38fc40ae2b",
+        "GaiaDR3:G": "52581da3951e51159da7decdce27c8093480d01667d82f1984671190d15bf718",
+        "Kepler:mean": "257e07914a152a3ed67d4c586299e548adbcdee5730f30ac437e65207706595f"
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00002",
+      "stratum": "broad-hot/tmap_sdO",
+      "host": "boole",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "e51493fb795af5ffa953fdb806ee3e17969c45bfa3f791cf913b1f38fc40ae2b",
+        "GaiaDR3:G": "52581da3951e51159da7decdce27c8093480d01667d82f1984671190d15bf718",
+        "Kepler:mean": "257e07914a152a3ed67d4c586299e548adbcdee5730f30ac437e65207706595f"
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00002",
+      "stratum": "broad-hot/tmap_sdO",
+      "host": "somerville",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "e51493fb795af5ffa953fdb806ee3e17969c45bfa3f791cf913b1f38fc40ae2b",
+        "GaiaDR3:G": "52581da3951e51159da7decdce27c8093480d01667d82f1984671190d15bf718",
+        "Kepler:mean": "257e07914a152a3ed67d4c586299e548adbcdee5730f30ac437e65207706595f"
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00008",
+      "stratum": "broad-hot/blackbody",
+      "host": "cabbage",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "b2451423298865936e3acf1ad8691b2743d6cd9544eb3c520bca19d50addca6a",
+        "GaiaDR3:G": "470924513822fa1159c7160037a1b5f6ca688ef0b7095337ae10dd90453f5e88",
+        "Kepler:mean": "34dfda998b45cad52e9803f61b7cc76adb48938ee72e2d470a4b0d69815de4f1"
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00008",
+      "stratum": "broad-hot/blackbody",
+      "host": "ada",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "b2451423298865936e3acf1ad8691b2743d6cd9544eb3c520bca19d50addca6a",
+        "GaiaDR3:G": "470924513822fa1159c7160037a1b5f6ca688ef0b7095337ae10dd90453f5e88",
+        "Kepler:mean": "34dfda998b45cad52e9803f61b7cc76adb48938ee72e2d470a4b0d69815de4f1"
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00008",
+      "stratum": "broad-hot/blackbody",
+      "host": "boole",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "b2451423298865936e3acf1ad8691b2743d6cd9544eb3c520bca19d50addca6a",
+        "GaiaDR3:G": "470924513822fa1159c7160037a1b5f6ca688ef0b7095337ae10dd90453f5e88",
+        "Kepler:mean": "34dfda998b45cad52e9803f61b7cc76adb48938ee72e2d470a4b0d69815de4f1"
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00008",
+      "stratum": "broad-hot/blackbody",
+      "host": "somerville",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "b2451423298865936e3acf1ad8691b2743d6cd9544eb3c520bca19d50addca6a",
+        "GaiaDR3:G": "470924513822fa1159c7160037a1b5f6ca688ef0b7095337ae10dd90453f5e88",
+        "Kepler:mean": "34dfda998b45cad52e9803f61b7cc76adb48938ee72e2d470a4b0d69815de4f1"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-contact-00000",
+      "stratum": "broad-contact/ordinary",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "49284543f00f2eb62c85ea3b8e790a1472c7430ab41a3edfeff24e624cecd397",
+        "GaiaDR3:G": "b0085a847b033b95ea193e7541a00133b73053f419c8c21aea6ebad4f470f60a",
+        "Kepler:mean": "ec949cfd79afbafd8865427a7a986b40a39226b05e75203fef0daa46372b28d9"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-contact-00000",
+      "stratum": "broad-contact/ordinary",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "49284543f00f2eb62c85ea3b8e790a1472c7430ab41a3edfeff24e624cecd397",
+        "GaiaDR3:G": "b0085a847b033b95ea193e7541a00133b73053f419c8c21aea6ebad4f470f60a",
+        "Kepler:mean": "ec949cfd79afbafd8865427a7a986b40a39226b05e75203fef0daa46372b28d9"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-contact-00000",
+      "stratum": "broad-contact/ordinary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "49284543f00f2eb62c85ea3b8e790a1472c7430ab41a3edfeff24e624cecd397",
+        "GaiaDR3:G": "b0085a847b033b95ea193e7541a00133b73053f419c8c21aea6ebad4f470f60a",
+        "Kepler:mean": "ec949cfd79afbafd8865427a7a986b40a39226b05e75203fef0daa46372b28d9"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-contact-00000",
+      "stratum": "broad-contact/ordinary",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "49284543f00f2eb62c85ea3b8e790a1472c7430ab41a3edfeff24e624cecd397",
+        "GaiaDR3:G": "b0085a847b033b95ea193e7541a00133b73053f419c8c21aea6ebad4f470f60a",
+        "Kepler:mean": "ec949cfd79afbafd8865427a7a986b40a39226b05e75203fef0daa46372b28d9"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-detached-00002",
+      "stratum": "broad-detached/ordinary",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "458a05c86ab92da1e049f3f843b79f07a4978c44c04b80607c6db36b7769db86",
+        "GaiaDR3:G": "60e99b1ba265a371e74773bbb162b22c442e07f123418d1d81d0191a4e94d2a6",
+        "Kepler:mean": "7faeb7c3cdf963d000b247244a5c8dd17a71c799e87b4c60193fb53424eee43a"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-detached-00002",
+      "stratum": "broad-detached/ordinary",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "458a05c86ab92da1e049f3f843b79f07a4978c44c04b80607c6db36b7769db86",
+        "GaiaDR3:G": "60e99b1ba265a371e74773bbb162b22c442e07f123418d1d81d0191a4e94d2a6",
+        "Kepler:mean": "7faeb7c3cdf963d000b247244a5c8dd17a71c799e87b4c60193fb53424eee43a"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-detached-00002",
+      "stratum": "broad-detached/ordinary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "458a05c86ab92da1e049f3f843b79f07a4978c44c04b80607c6db36b7769db86",
+        "GaiaDR3:G": "60e99b1ba265a371e74773bbb162b22c442e07f123418d1d81d0191a4e94d2a6",
+        "Kepler:mean": "7faeb7c3cdf963d000b247244a5c8dd17a71c799e87b4c60193fb53424eee43a"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-detached-00002",
+      "stratum": "broad-detached/ordinary",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "458a05c86ab92da1e049f3f843b79f07a4978c44c04b80607c6db36b7769db86",
+        "GaiaDR3:G": "60e99b1ba265a371e74773bbb162b22c442e07f123418d1d81d0191a4e94d2a6",
+        "Kepler:mean": "7faeb7c3cdf963d000b247244a5c8dd17a71c799e87b4c60193fb53424eee43a"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-primary-00000",
+      "stratum": "broad-semi-primary/ordinary",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "fc1af341acb9e24137334a6b3fc44c7a6c0bb78f790c773a160825fa8df24aac",
+        "GaiaDR3:G": "dce8ae76fb8c26cba2368f1f59a69eb0e347984953ebb33643ca530972599db4",
+        "Kepler:mean": "20caae5923b254f506537dc804621b9bc11fe2a2569db5639123c33e6bae4620"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-primary-00000",
+      "stratum": "broad-semi-primary/ordinary",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "fc1af341acb9e24137334a6b3fc44c7a6c0bb78f790c773a160825fa8df24aac",
+        "GaiaDR3:G": "dce8ae76fb8c26cba2368f1f59a69eb0e347984953ebb33643ca530972599db4",
+        "Kepler:mean": "20caae5923b254f506537dc804621b9bc11fe2a2569db5639123c33e6bae4620"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-primary-00000",
+      "stratum": "broad-semi-primary/ordinary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "fc1af341acb9e24137334a6b3fc44c7a6c0bb78f790c773a160825fa8df24aac",
+        "GaiaDR3:G": "dce8ae76fb8c26cba2368f1f59a69eb0e347984953ebb33643ca530972599db4",
+        "Kepler:mean": "20caae5923b254f506537dc804621b9bc11fe2a2569db5639123c33e6bae4620"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-primary-00000",
+      "stratum": "broad-semi-primary/ordinary",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "fc1af341acb9e24137334a6b3fc44c7a6c0bb78f790c773a160825fa8df24aac",
+        "GaiaDR3:G": "dce8ae76fb8c26cba2368f1f59a69eb0e347984953ebb33643ca530972599db4",
+        "Kepler:mean": "20caae5923b254f506537dc804621b9bc11fe2a2569db5639123c33e6bae4620"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-secondary-00000",
+      "stratum": "broad-semi-secondary/ordinary",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "76cbc6381d6f71f5f961f2f358dbfd90bf95769cc915c36b6f0acf0367bc2856",
+        "GaiaDR3:G": "b1df013f8b0b35df8db258878e2183122ff54b722c7b38c805d16fa5bc2df7ed",
+        "Kepler:mean": "b9079edff7b3da3d9d82d12eaafe65ab5aad05dab1e0032f237043dfd5a365ef"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-secondary-00000",
+      "stratum": "broad-semi-secondary/ordinary",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "76cbc6381d6f71f5f961f2f358dbfd90bf95769cc915c36b6f0acf0367bc2856",
+        "GaiaDR3:G": "b1df013f8b0b35df8db258878e2183122ff54b722c7b38c805d16fa5bc2df7ed",
+        "Kepler:mean": "b9079edff7b3da3d9d82d12eaafe65ab5aad05dab1e0032f237043dfd5a365ef"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-secondary-00000",
+      "stratum": "broad-semi-secondary/ordinary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "76cbc6381d6f71f5f961f2f358dbfd90bf95769cc915c36b6f0acf0367bc2856",
+        "GaiaDR3:G": "b1df013f8b0b35df8db258878e2183122ff54b722c7b38c805d16fa5bc2df7ed",
+        "Kepler:mean": "b9079edff7b3da3d9d82d12eaafe65ab5aad05dab1e0032f237043dfd5a365ef"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-secondary-00000",
+      "stratum": "broad-semi-secondary/ordinary",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "76cbc6381d6f71f5f961f2f358dbfd90bf95769cc915c36b6f0acf0367bc2856",
+        "GaiaDR3:G": "b1df013f8b0b35df8db258878e2183122ff54b722c7b38c805d16fa5bc2df7ed",
+        "Kepler:mean": "b9079edff7b3da3d9d82d12eaafe65ab5aad05dab1e0032f237043dfd5a365ef"
+      }
+    },
+    {
+      "group": "mb10k-train_eccentric-grazing-00002",
+      "stratum": "eccentric-grazing/ordinary",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "77e0d05b85c713018ad89d8c4bce6093f4e4aed4d013f767f2dd7b35eb58bfbc",
+        "GaiaDR3:G": "aad001ce8660dfd317ac33b3f2d62fe4dff796f1235ee03711ec170b5e282af3",
+        "Kepler:mean": "07c229672da05e78e4cd90b5eccb28f80560781b1657c8f9cde657a9bb323053"
+      }
+    },
+    {
+      "group": "mb10k-train_eccentric-grazing-00002",
+      "stratum": "eccentric-grazing/ordinary",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "77e0d05b85c713018ad89d8c4bce6093f4e4aed4d013f767f2dd7b35eb58bfbc",
+        "GaiaDR3:G": "aad001ce8660dfd317ac33b3f2d62fe4dff796f1235ee03711ec170b5e282af3",
+        "Kepler:mean": "07c229672da05e78e4cd90b5eccb28f80560781b1657c8f9cde657a9bb323053"
+      }
+    },
+    {
+      "group": "mb10k-train_eccentric-grazing-00002",
+      "stratum": "eccentric-grazing/ordinary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "77e0d05b85c713018ad89d8c4bce6093f4e4aed4d013f767f2dd7b35eb58bfbc",
+        "GaiaDR3:G": "aad001ce8660dfd317ac33b3f2d62fe4dff796f1235ee03711ec170b5e282af3",
+        "Kepler:mean": "07c229672da05e78e4cd90b5eccb28f80560781b1657c8f9cde657a9bb323053"
+      }
+    },
+    {
+      "group": "mb10k-train_eccentric-grazing-00002",
+      "stratum": "eccentric-grazing/ordinary",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "77e0d05b85c713018ad89d8c4bce6093f4e4aed4d013f767f2dd7b35eb58bfbc",
+        "GaiaDR3:G": "aad001ce8660dfd317ac33b3f2d62fe4dff796f1235ee03711ec170b5e282af3",
+        "Kepler:mean": "07c229672da05e78e4cd90b5eccb28f80560781b1657c8f9cde657a9bb323053"
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00000",
+      "stratum": "m31-overlap/tmap_sdO",
+      "host": "cabbage",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "5835415582395151b91154e9b878ae8001e359f52c8be5cd1bca980abb95832d",
+        "GaiaDR3:G": "1962d68be751d34c20ab239dc91cb7571c221c90f1e86b9336f9c611ec90b705",
+        "Kepler:mean": "8827247e74a40da76b341b07e78f13463d664d522522aa345148dfc410611a53"
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00000",
+      "stratum": "m31-overlap/tmap_sdO",
+      "host": "ada",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "5835415582395151b91154e9b878ae8001e359f52c8be5cd1bca980abb95832d",
+        "GaiaDR3:G": "1962d68be751d34c20ab239dc91cb7571c221c90f1e86b9336f9c611ec90b705",
+        "Kepler:mean": "8827247e74a40da76b341b07e78f13463d664d522522aa345148dfc410611a53"
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00000",
+      "stratum": "m31-overlap/tmap_sdO",
+      "host": "boole",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "5835415582395151b91154e9b878ae8001e359f52c8be5cd1bca980abb95832d",
+        "GaiaDR3:G": "1962d68be751d34c20ab239dc91cb7571c221c90f1e86b9336f9c611ec90b705",
+        "Kepler:mean": "8827247e74a40da76b341b07e78f13463d664d522522aa345148dfc410611a53"
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00000",
+      "stratum": "m31-overlap/tmap_sdO",
+      "host": "somerville",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "5835415582395151b91154e9b878ae8001e359f52c8be5cd1bca980abb95832d",
+        "GaiaDR3:G": "1962d68be751d34c20ab239dc91cb7571c221c90f1e86b9336f9c611ec90b705",
+        "Kepler:mean": "8827247e74a40da76b341b07e78f13463d664d522522aa345148dfc410611a53"
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00001",
+      "stratum": "m31-overlap/blackbody",
+      "host": "cabbage",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "c626f4f5de9dce283156afbb9617676a77d4e7fae66a9625c345bd3e81ddbfd5",
+        "GaiaDR3:G": "98ac37ecd9facabc29393dbbe6309094bbbc70ec5162531dfb8524d84180f132",
+        "Kepler:mean": "a68c2fa3ca9c641b0b6f29fbeea4dbdff9ab7e079b75d175523033b739011008"
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00001",
+      "stratum": "m31-overlap/blackbody",
+      "host": "ada",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "c626f4f5de9dce283156afbb9617676a77d4e7fae66a9625c345bd3e81ddbfd5",
+        "GaiaDR3:G": "98ac37ecd9facabc29393dbbe6309094bbbc70ec5162531dfb8524d84180f132",
+        "Kepler:mean": "a68c2fa3ca9c641b0b6f29fbeea4dbdff9ab7e079b75d175523033b739011008"
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00001",
+      "stratum": "m31-overlap/blackbody",
+      "host": "boole",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "c626f4f5de9dce283156afbb9617676a77d4e7fae66a9625c345bd3e81ddbfd5",
+        "GaiaDR3:G": "98ac37ecd9facabc29393dbbe6309094bbbc70ec5162531dfb8524d84180f132",
+        "Kepler:mean": "a68c2fa3ca9c641b0b6f29fbeea4dbdff9ab7e079b75d175523033b739011008"
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00001",
+      "stratum": "m31-overlap/blackbody",
+      "host": "somerville",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "max_relative_error_V_vs_archive": 0.0,
+      "max_relative_error_joint_vs_separate": {
+        "OGLE-IV:I": 0.0,
+        "GaiaDR3:G": 0.0,
+        "Kepler:mean": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "GaiaDR3:G": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "Kepler:mean": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+        "OGLE-IV:I": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448"
+      },
+      "sha256_flux_by_band": {
+        "OGLE-IV:I": "c626f4f5de9dce283156afbb9617676a77d4e7fae66a9625c345bd3e81ddbfd5",
+        "GaiaDR3:G": "98ac37ecd9facabc29393dbbe6309094bbbc70ec5162531dfb8524d84180f132",
+        "Kepler:mean": "a68c2fa3ca9c641b0b6f29fbeea4dbdff9ab7e079b75d175523033b739011008"
+      }
+    }
+  ],
+  "unsupported": [],
+  "native_failures": []
+}

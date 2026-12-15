@@ -5,5 +5,7 @@ Each batch has its own parameter manifest, native curves, protected groups, seal
 | Batch | Usable curves | Training | Development | Sealed | Coverage |
 |---|---:|---:|---:|---:|---|
 | [v1.2.0-batch](v1.2.0-batch/) | 2,562 | 2,042 | 460 | 60 | Broad ordinary and hot binaries, M 3-1 atmosphere pairs, eccentric grazing triplets |
+| [Ten-band design](multiband-10k-20261211/) | 100,000 | 80,000 | 20,000 | — | Ten filters on 10,000 binary settings |
+| [Survey extension](survey3-20261215/) | 30,000 | 24,000 | 6,000 | — | OGLE-IV I, Gaia DR3 G and Kepler/K2 on the same 10,000 settings |
 
 For coverage plots, download the compressed parameter CSV and select `membership == "quota"`. The file also includes 48 supplementary blackbody curves whose TMAP partners were refused. [Parameter CSV](https://github.com/paulnord/phoebe-native-corpus/releases/download/v1.2.0-batch/parameters.csv.gz) · [Field definitions](v1.2.0-batch/PARAMETERS.md) · [Inventory](v1.2.0-batch/INVENTORY.md) · [Release and downloads](https://github.com/paulnord/phoebe-native-corpus/releases/tag/v1.2.0-batch)

@@ -1,0 +1,606 @@
+{
+  "broad-hot/tmap_sdO": {
+    "free_lobe_fraction": null,
+    "group_id": "mb10k-r01-train_broad-hot-00002",
+    "group_size": 1,
+    "members": [
+      {
+        "id": "mb10k-r01-train_broad-hot-00002",
+        "parameters": {
+          "contact": false,
+          "distortion": false,
+          "donor": "primary",
+          "eccentricity": 0.3869735239967704,
+          "epoch": 0.0,
+          "fillout_factor": 0.25,
+          "hot_atmosphere": "tmap_sdO",
+          "hot_efficiency": 0.7387495312839747,
+          "hot_loghefrac": -0.7206775441486388,
+          "inclination": 39.57339537652516,
+          "irradiation": false,
+          "mass_ratio": 0.5764412611339649,
+          "native_physical_inputs": {
+            "blackbody_linear_ld": 0.1382086957618594,
+            "metallicity_dex": -0.4219820573925972,
+            "primary": {
+              "gravity_darkening": 0.49262601626105607,
+              "reflection_fraction": 0.5515651872381568,
+              "spin_ratio": 0.8939409077874195
+            },
+            "secondary": {
+              "gravity_darkening": 0.5557500675786287,
+              "reflection_fraction": 0.7387495312839747,
+              "spin_ratio": 1.0476298561883826
+            }
+          },
+          "omega": 191.16489753127098,
+          "period": 0.381712491135977,
+          "primary_mass": 0.7709962342811005,
+          "primary_teff": 106458.69615965654,
+          "radius_primary": 0.04926191138811103,
+          "radius_secondary": 0.1562971562247905,
+          "semidetached": false,
+          "temperature_ratio": 0.059846980792414774
+        },
+        "proposed_projected_separation_ratio": null,
+        "variant": "tmap_sdO"
+      }
+    ],
+    "mesh": 1000,
+    "mode": "detached",
+    "neighborhood_id": "detached/-3/-2/60",
+    "partition": "train",
+    "proposed_radii_over_a": [
+      0.04926191138811103,
+      0.1562971562247905
+    ],
+    "regime": "hot",
+    "region": "broad-hot",
+    "sampling_details": {
+      "proposed_logg_cgs": [
+        6.193010206644125,
+        4.950885631174198
+      ]
+    },
+    "sequence": 2,
+    "sobol_index": 9,
+    "stratum": "train/broad-hot"
+  },
+  "broad-hot/blackbody": {
+    "free_lobe_fraction": null,
+    "group_id": "mb10k-r01-train_broad-hot-00008",
+    "group_size": 1,
+    "members": [
+      {
+        "id": "mb10k-r01-train_broad-hot-00008",
+        "parameters": {
+          "contact": false,
+          "distortion": true,
+          "donor": "primary",
+          "eccentricity": 0.16577633169293404,
+          "epoch": 0.0,
+          "fillout_factor": 0.25,
+          "hot_atmosphere": "blackbody",
+          "hot_efficiency": 0.3930486579425633,
+          "hot_loghefrac": -1.354897393314168,
+          "inclination": 68.21625488201555,
+          "irradiation": false,
+          "mass_ratio": 1.119191177211876,
+          "native_physical_inputs": {
+            "blackbody_linear_ld": 0.14856645919382572,
+            "metallicity_dex": 0.013349931687116623,
+            "primary": {
+              "gravity_darkening": 0.33289716416038573,
+              "reflection_fraction": 0.4221316298469901,
+              "spin_ratio": 1.1153391894200473
+            },
+            "secondary": {
+              "gravity_darkening": 0.8960394002497196,
+              "reflection_fraction": 0.3930486579425633,
+              "spin_ratio": 0.9310045139199155
+            }
+          },
+          "omega": 307.69556500017643,
+          "period": 0.257243953087401,
+          "primary_mass": 0.5014587122770106,
+          "primary_teff": 127498.4581442955,
+          "radius_primary": 0.19531169606121768,
+          "radius_secondary": 0.3144164065354587,
+          "semidetached": false,
+          "temperature_ratio": 0.056217828611940454
+        },
+        "proposed_projected_separation_ratio": null,
+        "variant": "blackbody"
+      }
+    ],
+    "mesh": 1000,
+    "mode": "detached",
+    "neighborhood_id": "detached/-4/0/61",
+    "partition": "train",
+    "proposed_radii_over_a": [
+      0.19531169606121768,
+      0.3144164065354587
+    ],
+    "regime": "hot",
+    "region": "broad-hot",
+    "sampling_details": {
+      "proposed_logg_cgs": [
+        5.077163896374054,
+        4.712514277349567
+      ]
+    },
+    "sequence": 8,
+    "sobol_index": 21,
+    "stratum": "train/broad-hot"
+  },
+  "broad-contact/ordinary": {
+    "free_lobe_fraction": null,
+    "group_id": "mb10k-train_broad-contact-00000",
+    "group_size": 1,
+    "members": [
+      {
+        "id": "mb10k-train_broad-contact-00000",
+        "parameters": {
+          "contact": true,
+          "distortion": true,
+          "donor": "primary",
+          "eccentricity": 0.0,
+          "epoch": 0.0,
+          "fillout_factor": 0.5887672697007656,
+          "inclination": 62.56536581273265,
+          "irradiation": true,
+          "mass_ratio": 0.2653770657413028,
+          "native_physical_inputs": {
+            "blackbody_linear_ld": null,
+            "metallicity_dex": -0.09712156839668751,
+            "primary": {
+              "gravity_darkening": 0.5786708672530949,
+              "reflection_fraction": 0.32309646969661115,
+              "spin_ratio": 1.0
+            },
+            "secondary": {
+              "gravity_darkening": 0.7962566197384149,
+              "reflection_fraction": 0.7398154878988862,
+              "spin_ratio": 1.0
+            }
+          },
+          "omega": 0.0,
+          "period": 0.34051163508783305,
+          "primary_mass": 2.7621979461219364,
+          "primary_teff": 10926.29220421802,
+          "radius_primary": 0.5299761994761586,
+          "radius_secondary": 0.30643415099629256,
+          "semidetached": false,
+          "temperature_ratio": 1.2321594512090086
+        },
+        "proposed_projected_separation_ratio": null,
+        "variant": "single"
+      }
+    ],
+    "mesh": 1500,
+    "mode": "contact",
+    "neighborhood_id": "contact/-3/-5/48",
+    "partition": "train",
+    "proposed_radii_over_a": [
+      0.5299761994761586,
+      0.30643415099629256
+    ],
+    "regime": "ordinary",
+    "region": "broad-contact",
+    "sampling_details": {
+      "proposed_logg_cgs": [
+        4.444031949063357,
+        4.343733741314223
+      ]
+    },
+    "sequence": 0,
+    "sobol_index": 0,
+    "stratum": "train/broad-contact"
+  },
+  "broad-detached/ordinary": {
+    "free_lobe_fraction": null,
+    "group_id": "mb10k-train_broad-detached-00002",
+    "group_size": 1,
+    "members": [
+      {
+        "id": "mb10k-train_broad-detached-00002",
+        "parameters": {
+          "contact": false,
+          "distortion": false,
+          "donor": "primary",
+          "eccentricity": 0.0,
+          "epoch": 0.0,
+          "fillout_factor": 0.25,
+          "inclination": 65.26851281252695,
+          "irradiation": false,
+          "mass_ratio": 0.3573743221460824,
+          "native_physical_inputs": {
+            "blackbody_linear_ld": null,
+            "metallicity_dex": 0.4167490182444453,
+            "primary": {
+              "gravity_darkening": 0.5507543960120529,
+              "reflection_fraction": 0.7017205126583577,
+              "spin_ratio": 0.9703695440294106
+            },
+            "secondary": {
+              "gravity_darkening": 0.3371038108598441,
+              "reflection_fraction": 0.8067537904717028,
+              "spin_ratio": 0.7989547495945165
+            }
+          },
+          "omega": 90.0,
+          "period": 4.267109084187096,
+          "primary_mass": 9.913130510819496,
+          "primary_teff": 29219.97196367984,
+          "radius_primary": 0.17983355710282922,
+          "radius_secondary": 0.11401975740951273,
+          "semidetached": false,
+          "temperature_ratio": 0.7733984662183205
+        },
+        "proposed_projected_separation_ratio": null,
+        "variant": "single"
+      }
+    ],
+    "mesh": 1000,
+    "mode": "detached",
+    "neighborhood_id": "detached/3/-4/54",
+    "partition": "train",
+    "proposed_radii_over_a": [
+      0.17983355710282922,
+      0.11401975740951273
+    ],
+    "regime": "ordinary",
+    "region": "broad-detached",
+    "sampling_details": {
+      "ck_temperature_bridge": true,
+      "proposed_logg_cgs": [
+        4.083466388679303,
+        4.03237097737733
+      ]
+    },
+    "sequence": 2,
+    "sobol_index": 5,
+    "stratum": "train/broad-detached"
+  },
+  "broad-semi-primary/ordinary": {
+    "free_lobe_fraction": 0.20855586086958647,
+    "group_id": "mb10k-train_broad-semi-primary-00000",
+    "group_size": 1,
+    "members": [
+      {
+        "id": "mb10k-train_broad-semi-primary-00000",
+        "parameters": {
+          "contact": false,
+          "distortion": true,
+          "donor": "primary",
+          "eccentricity": 0.0,
+          "epoch": 0.0,
+          "fillout_factor": 0.25,
+          "inclination": 19.58990992003299,
+          "irradiation": true,
+          "mass_ratio": 1.3211828411151807,
+          "native_physical_inputs": {
+            "blackbody_linear_ld": null,
+            "metallicity_dex": -0.7847618740051985,
+            "primary": {
+              "gravity_darkening": 0.373576320707798,
+              "reflection_fraction": 0.3152239271439612,
+              "spin_ratio": 1.0
+            },
+            "secondary": {
+              "gravity_darkening": 0.4575500851497054,
+              "reflection_fraction": 0.32400819249451157,
+              "spin_ratio": 0.8185852198801101
+            }
+          },
+          "omega": 0.0,
+          "period": 4.425684050117118,
+          "primary_mass": 1.174525360336694,
+          "primary_teff": 8473.888790292245,
+          "radius_primary": 0.3555685760246795,
+          "radius_secondary": 0.08618114627778842,
+          "semidetached": true,
+          "temperature_ratio": 0.5175931511482073
+        },
+        "proposed_projected_separation_ratio": null,
+        "variant": "single"
+      }
+    ],
+    "mesh": 1500,
+    "mode": "semi_primary",
+    "neighborhood_id": "semi_primary/3/0/47",
+    "partition": "train",
+    "proposed_radii_over_a": [
+      0.3555685760246795,
+      0.08618114627778842
+    ],
+    "regime": "ordinary",
+    "region": "broad-semi-primary",
+    "sampling_details": {
+      "proposed_logg_cgs": [
+        3.006109608367297,
+        4.358094745477615
+      ]
+    },
+    "sequence": 0,
+    "sobol_index": 2,
+    "stratum": "train/broad-semi-primary"
+  },
+  "broad-semi-secondary/ordinary": {
+    "free_lobe_fraction": 0.8509341404214501,
+    "group_id": "mb10k-train_broad-semi-secondary-00000",
+    "group_size": 1,
+    "members": [
+      {
+        "id": "mb10k-train_broad-semi-secondary-00000",
+        "parameters": {
+          "contact": false,
+          "distortion": true,
+          "donor": "secondary",
+          "eccentricity": 0.0,
+          "epoch": 0.0,
+          "fillout_factor": 0.25,
+          "inclination": 60.05300415841501,
+          "irradiation": true,
+          "mass_ratio": 0.15293747892828732,
+          "native_physical_inputs": {
+            "blackbody_linear_ld": null,
+            "metallicity_dex": -1.98400020878762,
+            "primary": {
+              "gravity_darkening": 0.6226683207787573,
+              "reflection_fraction": 0.4796883485279977,
+              "spin_ratio": 1.0991266085498506
+            },
+            "secondary": {
+              "gravity_darkening": 0.9242798495106399,
+              "reflection_fraction": 0.8850825784727931,
+              "spin_ratio": 1.0
+            }
+          },
+          "omega": 0.0,
+          "period": 13.070674958642938,
+          "primary_mass": 0.4896574730828776,
+          "primary_teff": 9558.75729131381,
+          "radius_primary": 0.45626947368440696,
+          "radius_secondary": 0.23231249188569736,
+          "semidetached": true,
+          "temperature_ratio": 0.9152936475351453
+        },
+        "proposed_projected_separation_ratio": null,
+        "variant": "single"
+      }
+    ],
+    "mesh": 1500,
+    "mode": "semi_secondary",
+    "neighborhood_id": "semi_secondary/6/-7/48",
+    "partition": "train",
+    "proposed_radii_over_a": [
+      0.45626947368440696,
+      0.23231249188569736
+    ],
+    "regime": "ordinary",
+    "region": "broad-semi-secondary",
+    "sampling_details": {
+      "proposed_logg_cgs": [
+        2.2383691072509166,
+        2.0091807348623094
+      ]
+    },
+    "sequence": 0,
+    "sobol_index": 1,
+    "stratum": "train/broad-semi-secondary"
+  },
+  "eccentric-grazing/ordinary": {
+    "free_lobe_fraction": null,
+    "group_id": "mb10k-train_eccentric-grazing-00002",
+    "group_size": 1,
+    "members": [
+      {
+        "id": "mb10k-train_eccentric-grazing-00002",
+        "parameters": {
+          "contact": false,
+          "distortion": true,
+          "donor": "primary",
+          "eccentricity": 0.3380051943659782,
+          "epoch": 0.0,
+          "fillout_factor": 0.25,
+          "inclination": 79.56066125401863,
+          "irradiation": true,
+          "mass_ratio": 0.15667447588085262,
+          "native_physical_inputs": {
+            "blackbody_linear_ld": null,
+            "metallicity_dex": -1.4720434872433543,
+            "primary": {
+              "gravity_darkening": 0.7174058619420975,
+              "reflection_fraction": 0.7019582452252506,
+              "spin_ratio": 1.2390872744717434
+            },
+            "secondary": {
+              "gravity_darkening": 0.2668282163795084,
+              "reflection_fraction": 0.3316297807730734,
+              "spin_ratio": 1.1520659548146464
+            }
+          },
+          "omega": 318.4160215035081,
+          "period": 1.4983071073182794,
+          "primary_mass": 3.5763034336889437,
+          "primary_teff": 16090.886292181747,
+          "radius_primary": 0.11693546661270794,
+          "radius_secondary": 0.070968863767553,
+          "semidetached": false,
+          "temperature_ratio": 0.9569898548815399
+        },
+        "proposed_projected_separation_ratio": 1.0991562888585031,
+        "variant": "outside"
+      }
+    ],
+    "mesh": 1000,
+    "mode": "detached",
+    "neighborhood_id": "detached/0/-7/50",
+    "partition": "train",
+    "proposed_radii_over_a": [
+      0.11693546661270794,
+      0.070968863767553
+    ],
+    "regime": "ordinary",
+    "region": "eccentric-grazing",
+    "sampling_details": {
+      "limiting_event": "primary",
+      "proposed_logg_cgs": [
+        4.9620927229684115,
+        4.59084777525729
+      ]
+    },
+    "sequence": 2,
+    "sobol_index": 7,
+    "stratum": "train/eccentric-grazing"
+  },
+  "m31-overlap/tmap_sdO": {
+    "free_lobe_fraction": null,
+    "group_id": "mb10k-train_m31-overlap-00000",
+    "group_size": 1,
+    "members": [
+      {
+        "id": "mb10k-train_m31-overlap-00000",
+        "parameters": {
+          "contact": false,
+          "distortion": true,
+          "donor": "primary",
+          "eccentricity": 0.0,
+          "epoch": 0.0,
+          "fillout_factor": 0.25,
+          "hot_atmosphere": "tmap_sdO",
+          "hot_efficiency": 0.8882602189678984,
+          "hot_loghefrac": -1.4652038996480405,
+          "inclination": 62.57367206380346,
+          "irradiation": true,
+          "mass_ratio": 0.17268112651723197,
+          "native_physical_inputs": {
+            "blackbody_linear_ld": 0.019966045040637252,
+            "metallicity_dex": -2.0409313132986426,
+            "primary": {
+              "gravity_darkening": 0.5282720634713769,
+              "reflection_fraction": 0.32085363240912557,
+              "spin_ratio": 0.9899225206983346
+            },
+            "secondary": {
+              "gravity_darkening": 0.28887010854668915,
+              "reflection_fraction": 0.8882602189678984,
+              "spin_ratio": 0.9802075949229129
+            }
+          },
+          "omega": 90.0,
+          "period": 0.1727637526283162,
+          "primary_mass": 0.6198955169277206,
+          "primary_teff": 60439.916795686295,
+          "radius_primary": 0.3687662520114868,
+          "radius_secondary": 0.20188532395281272,
+          "semidetached": false,
+          "temperature_ratio": 0.09930686661710143
+        },
+        "proposed_projected_separation_ratio": null,
+        "variant": "tmap_sdO"
+      }
+    ],
+    "mesh": 1000,
+    "mode": "detached",
+    "neighborhood_id": "detached/-5/-6/57",
+    "partition": "train",
+    "proposed_radii_over_a": [
+      0.3687662520114868,
+      0.20188532395281272
+    ],
+    "regime": "hot",
+    "region": "m31-overlap",
+    "sampling_details": {
+      "overlap_weights": [
+        0.4020191069828265,
+        0.2641187698844267,
+        0.04640496219913067,
+        0.2874571609336161
+      ],
+      "path_fraction": 0.22338407021015882,
+      "proposed_logg_cgs": [
+        4.95766269434186,
+        4.718200408069136
+      ]
+    },
+    "sequence": 0,
+    "sobol_index": 3,
+    "stratum": "train/m31-overlap"
+  },
+  "m31-overlap/blackbody": {
+    "free_lobe_fraction": null,
+    "group_id": "mb10k-train_m31-overlap-00001",
+    "group_size": 1,
+    "members": [
+      {
+        "id": "mb10k-train_m31-overlap-00001",
+        "parameters": {
+          "contact": false,
+          "distortion": true,
+          "donor": "primary",
+          "eccentricity": 0.0,
+          "epoch": 0.0,
+          "fillout_factor": 0.25,
+          "hot_atmosphere": "blackbody",
+          "hot_efficiency": 0.7768789559233222,
+          "hot_loghefrac": -0.457829299364239,
+          "inclination": 70.72074438767204,
+          "irradiation": true,
+          "mass_ratio": 0.3798143944522395,
+          "native_physical_inputs": {
+            "blackbody_linear_ld": 0.11147413964383304,
+            "metallicity_dex": -0.9214768223464489,
+            "primary": {
+              "gravity_darkening": 0.2589418401475996,
+              "reflection_fraction": 0.8686259652487933,
+              "spin_ratio": 1.083049588386727
+            },
+            "secondary": {
+              "gravity_darkening": 0.44481922732666135,
+              "reflection_fraction": 0.7768789559233222,
+              "spin_ratio": 0.9131486428535583
+            }
+          },
+          "omega": 90.0,
+          "period": 0.20499611599824,
+          "primary_mass": 0.6270226870411537,
+          "primary_teff": 57590.480005718855,
+          "radius_primary": 0.20304773707930163,
+          "radius_secondary": 0.24305101109807142,
+          "semidetached": false,
+          "temperature_ratio": 0.08791671272688871
+        },
+        "proposed_projected_separation_ratio": null,
+        "variant": "blackbody"
+      }
+    ],
+    "mesh": 1000,
+    "mode": "detached",
+    "neighborhood_id": "detached/-4/-4/57",
+    "partition": "train",
+    "proposed_radii_over_a": [
+      0.20304773707930163,
+      0.24305101109807142
+    ],
+    "regime": "hot",
+    "region": "m31-overlap",
+    "sampling_details": {
+      "overlap_weights": [
+        0.6188091082717603,
+        0.09466573378108872,
+        0.04440794467483072,
+        0.24211721327232025
+      ],
+      "path_fraction": 0.9221776947379112,
+      "proposed_logg_cgs": [
+        5.331472483038013,
+        4.754845346225394
+      ]
+    },
+    "sequence": 1,
+    "sobol_index": 5,
+    "stratum": "train/m31-overlap"
+  }
+}

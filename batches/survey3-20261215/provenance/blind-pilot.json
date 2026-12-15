@@ -1,0 +1,113 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "group": "mb10k-r01-train_broad-hot-00002",
+      "stratum": "broad-hot/tmap_sdO",
+      "host": "cabbage",
+      "passbands": [
+        "Johnson:V",
+        "OGLE-IV:I",
+        "GaiaDR3:G",
+        "Kepler:mean"
+      ],
+      "exact_flux_parity": true
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00008",
+      "stratum": "broad-hot/blackbody",
+      "host": "ada",
+      "passbands": [
+        "Johnson:V",
+        "OGLE-IV:I",
+        "GaiaDR3:G",
+        "Kepler:mean"
+      ],
+      "exact_flux_parity": true
+    },
+    {
+      "group": "mb10k-train_broad-contact-00000",
+      "stratum": "broad-contact/ordinary",
+      "host": "boole",
+      "passbands": [
+        "Johnson:V",
+        "OGLE-IV:I",
+        "GaiaDR3:G",
+        "Kepler:mean"
+      ],
+      "exact_flux_parity": true
+    },
+    {
+      "group": "mb10k-train_broad-detached-00002",
+      "stratum": "broad-detached/ordinary",
+      "host": "somerville",
+      "passbands": [
+        "Johnson:V",
+        "OGLE-IV:I",
+        "GaiaDR3:G",
+        "Kepler:mean"
+      ],
+      "exact_flux_parity": true
+    },
+    {
+      "group": "mb10k-train_broad-semi-primary-00000",
+      "stratum": "broad-semi-primary/ordinary",
+      "host": "cabbage",
+      "passbands": [
+        "Johnson:V",
+        "OGLE-IV:I",
+        "GaiaDR3:G",
+        "Kepler:mean"
+      ],
+      "exact_flux_parity": true
+    },
+    {
+      "group": "mb10k-train_broad-semi-secondary-00000",
+      "stratum": "broad-semi-secondary/ordinary",
+      "host": "ada",
+      "passbands": [
+        "Johnson:V",
+        "OGLE-IV:I",
+        "GaiaDR3:G",
+        "Kepler:mean"
+      ],
+      "exact_flux_parity": true
+    },
+    {
+      "group": "mb10k-train_eccentric-grazing-00002",
+      "stratum": "eccentric-grazing/ordinary",
+      "host": "boole",
+      "passbands": [
+        "Johnson:V",
+        "OGLE-IV:I",
+        "GaiaDR3:G",
+        "Kepler:mean"
+      ],
+      "exact_flux_parity": true
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00000",
+      "stratum": "m31-overlap/tmap_sdO",
+      "host": "somerville",
+      "passbands": [
+        "Johnson:V",
+        "OGLE-IV:I",
+        "GaiaDR3:G",
+        "Kepler:mean"
+      ],
+      "exact_flux_parity": true
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00001",
+      "stratum": "m31-overlap/blackbody",
+      "host": "cabbage",
+      "passbands": [
+        "Johnson:V",
+        "OGLE-IV:I",
+        "GaiaDR3:G",
+        "Kepler:mean"
+      ],
+      "exact_flux_parity": true
+    }
+  ]
+}
