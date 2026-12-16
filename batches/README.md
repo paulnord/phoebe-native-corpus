@@ -12,6 +12,24 @@ Each batch has its own parameter manifest, native curves, protected groups, seal
 
 For coverage plots, download the compressed parameter CSV and select `membership == "quota"`. The file also includes 48 supplementary blackbody curves whose TMAP partners were refused. [Parameter CSV](https://github.com/paulnord/phoebe-native-corpus/releases/download/v1.2.0-batch/parameters.csv.gz) · [Field definitions](v1.2.0-batch/PARAMETERS.md) · [Inventory](v1.2.0-batch/INVENTORY.md) · [Release and downloads](https://github.com/paulnord/phoebe-native-corpus/releases/tag/v1.2.0-batch)
 
+## Read the complete 21-band panel
+
+[read_21.py](read_21.py) streams the ten-band design with the survey, optical and 2MASS plus INT/WFC i extensions. The panel contains 210,000 distinct native curves for 10,000 binaries, with 8,000 training and 2,000 development settings. The three Ou 5 presets and the independent evaluation panels are outside this sample. The development notebook does not need this download.
+
+Check out the four batch directories listed in the reader and run `python3 read_21.py` from `batches/` with NumPy installed. The check covers all four phase grids, applied driver inputs, group and neighborhood roles, positive flux, median normalization, unique curve IDs and V references. Each batch also provides `SHA256SUMS` for file integrity.
+
+```python
+from read_21 import panels
+
+row = next(panels("development"))
+j = row["passbands"].index("INTWFC:i")
+phase = row["phase"]
+native_flux = row["flux_native_W_m2"][j]
+relative_flux = native_flux / row["normalization_native_W_m2"][j]
+```
+
+Keep every filter and related binary in a neighborhood on the same side of a split. The metadata for each contributing batch records its response, detector weighting and native settings. See the atmosphere notes below when interpreting coverage near grid boundaries.
+
 ## Separate local experiments
 
 [Ou 5 neighborhood](ou5-local-20261216/) adds 5,103 synthetic curves for native slider samples and local interpolation checks. Exclude this neighborhood from the 10,000-system benchmark.
