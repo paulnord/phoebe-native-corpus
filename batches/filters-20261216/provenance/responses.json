@@ -1,0 +1,118 @@
+{
+  "Cousins:R": {
+    "file": "cousins_r.fits",
+    "bytes": 6508800,
+    "sha256": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+    "content": [
+      "blackbody:Inorm",
+      "ck2004:Imu",
+      "ck2004:Inorm",
+      "ck2004:ld",
+      "ck2004:ldint",
+      "tmap_sdO:Imu",
+      "tmap_sdO:Inorm",
+      "tmap_sdO:ld",
+      "tmap_sdO:ldint"
+    ],
+    "url": "https://tables.phoebe-project.org/pbs/Cousins:R/blackbody:Inorm,ck2004:Imu,ck2004:Inorm,ck2004:ld,ck2004:ldint,tmap_sdO:Imu,tmap_sdO:Inorm,tmap_sdO:ld,tmap_sdO:ldint?phoebe_version=2.5.4&gzipped=false",
+    "catalog_timestamp": "Tue Nov 24 09:47:55 2026",
+    "attribution": "Cousins, A. W. J. (1976), MNRAS 81, 25",
+    "interpolation_order": 3,
+    "response_file": "cousins_r.csv",
+    "response_sha256": "bb338cfa182202b429f65c9ffdea104b99f182aee61b7d1794888ef41f8be1e1",
+    "samples": 16001,
+    "wavelength_nm": [
+      550.0000000000001,
+      870.0000000000001
+    ],
+    "weighting": "energy",
+    "convention": "PHOEBE 2.5.4 tabulated passband, energy-weighted intensity as in the original paired corpus. No added wavelength factor."
+  },
+  "SDSS:u": {
+    "file": "sdss_u.fits",
+    "bytes": 6255360,
+    "sha256": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+    "content": [
+      "blackbody:Inorm",
+      "ck2004:Imu",
+      "ck2004:Inorm",
+      "ck2004:ld",
+      "ck2004:ldint",
+      "tmap_sdO:Imu",
+      "tmap_sdO:Inorm",
+      "tmap_sdO:ld",
+      "tmap_sdO:ldint"
+    ],
+    "url": "https://tables.phoebe-project.org/pbs/SDSS:u/blackbody:Inorm,ck2004:Imu,ck2004:Inorm,ck2004:ld,ck2004:ldint,tmap_sdO:Imu,tmap_sdO:Inorm,tmap_sdO:ld,tmap_sdO:ldint?phoebe_version=2.5.4&gzipped=false",
+    "catalog_timestamp": "Tue Nov 24 09:47:55 2026",
+    "attribution": "http://svo2.cab.inta-csic.es/theory/fps/index.php?id=SLOAN, 2024-10-25",
+    "interpolation_order": 3,
+    "response_file": "sdss_u.csv",
+    "response_sha256": "84fcb759a125a228671221156f7db8c2fcda930305c7fc46dab88197d9f76b9a",
+    "samples": 47,
+    "wavelength_nm": [
+      298.00000000000006,
+      413.00000000000006
+    ],
+    "weighting": "energy",
+    "convention": "PHOEBE 2.5.4 tabulated passband, energy-weighted intensity as in the original paired corpus. No added wavelength factor."
+  },
+  "SDSS:i": {
+    "file": "sdss_i.fits",
+    "bytes": 6255360,
+    "sha256": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+    "content": [
+      "blackbody:Inorm",
+      "ck2004:Imu",
+      "ck2004:Inorm",
+      "ck2004:ld",
+      "ck2004:ldint",
+      "tmap_sdO:Imu",
+      "tmap_sdO:Inorm",
+      "tmap_sdO:ld",
+      "tmap_sdO:ldint"
+    ],
+    "url": "https://tables.phoebe-project.org/pbs/SDSS:i/blackbody:Inorm,ck2004:Imu,ck2004:Inorm,ck2004:ld,ck2004:ldint,tmap_sdO:Imu,tmap_sdO:Inorm,tmap_sdO:ld,tmap_sdO:ldint?phoebe_version=2.5.4&gzipped=false",
+    "catalog_timestamp": "Tue Nov 24 09:47:55 2026",
+    "attribution": "http://svo2.cab.inta-csic.es/theory/fps/index.php?id=SLOAN, 2024-10-25",
+    "interpolation_order": 3,
+    "response_file": "sdss_i.csv",
+    "response_sha256": "ad10d2a3bfc0f15937b098cec54912fdc5fe2eabf5c5c4a4db72799148c41341",
+    "samples": 89,
+    "wavelength_nm": [
+      643.0000000000001,
+      863.0000000000001
+    ],
+    "weighting": "energy",
+    "convention": "PHOEBE 2.5.4 tabulated passband, energy-weighted intensity as in the original paired corpus. No added wavelength factor."
+  },
+  "SDSS:z": {
+    "file": "sdss_z.fits",
+    "bytes": 6255360,
+    "sha256": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe",
+    "content": [
+      "blackbody:Inorm",
+      "ck2004:Imu",
+      "ck2004:Inorm",
+      "ck2004:ld",
+      "ck2004:ldint",
+      "tmap_sdO:Imu",
+      "tmap_sdO:Inorm",
+      "tmap_sdO:ld",
+      "tmap_sdO:ldint"
+    ],
+    "url": "https://tables.phoebe-project.org/pbs/SDSS:z/blackbody:Inorm,ck2004:Imu,ck2004:Inorm,ck2004:ld,ck2004:ldint,tmap_sdO:Imu,tmap_sdO:Inorm,tmap_sdO:ld,tmap_sdO:ldint?phoebe_version=2.5.4&gzipped=false",
+    "catalog_timestamp": "Tue Nov 24 09:47:55 2026",
+    "attribution": "http://svo2.cab.inta-csic.es/theory/fps/index.php?id=SLOAN, 2024-10-25",
+    "interpolation_order": 3,
+    "response_file": "sdss_z.csv",
+    "response_sha256": "9069ec693c791ced3c67d6bde6ee3a66eba981d86cb45e2c278118c9f4b5be27",
+    "samples": 141,
+    "wavelength_nm": [
+      773.0000000000001,
+      1123.0
+    ],
+    "weighting": "energy",
+    "convention": "PHOEBE 2.5.4 tabulated passband, energy-weighted intensity as in the original paired corpus. No added wavelength factor."
+  }
+}

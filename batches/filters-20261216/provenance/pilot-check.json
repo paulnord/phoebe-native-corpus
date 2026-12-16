@@ -1,0 +1,1311 @@
+{
+  "passed": true,
+  "settings_per_host": 9,
+  "passbands": [
+    "Cousins:R",
+    "SDSS:u",
+    "SDSS:i",
+    "SDSS:z"
+  ],
+  "phases": 512,
+  "checks": [
+    {
+      "group": "mb10k-r01-train_broad-hot-00002",
+      "stratum": "broad-hot/tmap_sdO",
+      "host": "cabbage",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "02001970d00fd054323c1b223662db7bd03379d05fff5bf7f6dcf7f154358653",
+        "SDSS:u": "6a455df104b0742b414861ce8cc2fd56c4b8fed316951e3ac5227292ee7178a1",
+        "SDSS:i": "1f57e88541d05ca41a2957b60b68218131568ac8dc0914c82bc918325915ed1a",
+        "SDSS:z": "d5140176e575bf706f9ae8f4c3916902c632a66f8d5c6686f37e2cc9294bb29a"
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00002",
+      "stratum": "broad-hot/tmap_sdO",
+      "host": "ada",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "02001970d00fd054323c1b223662db7bd03379d05fff5bf7f6dcf7f154358653",
+        "SDSS:u": "6a455df104b0742b414861ce8cc2fd56c4b8fed316951e3ac5227292ee7178a1",
+        "SDSS:i": "1f57e88541d05ca41a2957b60b68218131568ac8dc0914c82bc918325915ed1a",
+        "SDSS:z": "d5140176e575bf706f9ae8f4c3916902c632a66f8d5c6686f37e2cc9294bb29a"
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00002",
+      "stratum": "broad-hot/tmap_sdO",
+      "host": "boole",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "02001970d00fd054323c1b223662db7bd03379d05fff5bf7f6dcf7f154358653",
+        "SDSS:u": "6a455df104b0742b414861ce8cc2fd56c4b8fed316951e3ac5227292ee7178a1",
+        "SDSS:i": "1f57e88541d05ca41a2957b60b68218131568ac8dc0914c82bc918325915ed1a",
+        "SDSS:z": "d5140176e575bf706f9ae8f4c3916902c632a66f8d5c6686f37e2cc9294bb29a"
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00002",
+      "stratum": "broad-hot/tmap_sdO",
+      "host": "somerville",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "02001970d00fd054323c1b223662db7bd03379d05fff5bf7f6dcf7f154358653",
+        "SDSS:u": "6a455df104b0742b414861ce8cc2fd56c4b8fed316951e3ac5227292ee7178a1",
+        "SDSS:i": "1f57e88541d05ca41a2957b60b68218131568ac8dc0914c82bc918325915ed1a",
+        "SDSS:z": "d5140176e575bf706f9ae8f4c3916902c632a66f8d5c6686f37e2cc9294bb29a"
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00008",
+      "stratum": "broad-hot/blackbody",
+      "host": "cabbage",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "0bf6758fb076101a3bfc0f191d8a6954e7ba99ed1bd108582654d1d9ddfc00ea",
+        "SDSS:u": "c187a87832885fa835412dcd56844c26b0b55f1fbe1c11bd3e391201fc4204ff",
+        "SDSS:i": "5a035d052947819f4b81c8a64ba9c1d89ce8dd3fd206b12780f5dd5d40876c06",
+        "SDSS:z": "a7b0bdd11fb90decb33eb4b853547144e8758316f92fed723c935d70118bf32e"
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00008",
+      "stratum": "broad-hot/blackbody",
+      "host": "ada",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "0bf6758fb076101a3bfc0f191d8a6954e7ba99ed1bd108582654d1d9ddfc00ea",
+        "SDSS:u": "c187a87832885fa835412dcd56844c26b0b55f1fbe1c11bd3e391201fc4204ff",
+        "SDSS:i": "5a035d052947819f4b81c8a64ba9c1d89ce8dd3fd206b12780f5dd5d40876c06",
+        "SDSS:z": "a7b0bdd11fb90decb33eb4b853547144e8758316f92fed723c935d70118bf32e"
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00008",
+      "stratum": "broad-hot/blackbody",
+      "host": "boole",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "0bf6758fb076101a3bfc0f191d8a6954e7ba99ed1bd108582654d1d9ddfc00ea",
+        "SDSS:u": "c187a87832885fa835412dcd56844c26b0b55f1fbe1c11bd3e391201fc4204ff",
+        "SDSS:i": "5a035d052947819f4b81c8a64ba9c1d89ce8dd3fd206b12780f5dd5d40876c06",
+        "SDSS:z": "a7b0bdd11fb90decb33eb4b853547144e8758316f92fed723c935d70118bf32e"
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00008",
+      "stratum": "broad-hot/blackbody",
+      "host": "somerville",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "0bf6758fb076101a3bfc0f191d8a6954e7ba99ed1bd108582654d1d9ddfc00ea",
+        "SDSS:u": "c187a87832885fa835412dcd56844c26b0b55f1fbe1c11bd3e391201fc4204ff",
+        "SDSS:i": "5a035d052947819f4b81c8a64ba9c1d89ce8dd3fd206b12780f5dd5d40876c06",
+        "SDSS:z": "a7b0bdd11fb90decb33eb4b853547144e8758316f92fed723c935d70118bf32e"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-contact-00000",
+      "stratum": "broad-contact/ordinary",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "98902952bd95d96ab2068e82eed5ad747e3643a0d39ecf9d44e74f9d3497322f",
+        "SDSS:u": "450d750a5345fe2265de3397e2e891c7cc7a7729221af3fef639098046e8cd47",
+        "SDSS:i": "acac42be404e1286582568a07925afc14d22e28dae8231956d088ac14f89923c",
+        "SDSS:z": "0061dd0e252fcbb693b8ae90eacb8b0851149e987d41458519c01a6b495dbec1"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-contact-00000",
+      "stratum": "broad-contact/ordinary",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "98902952bd95d96ab2068e82eed5ad747e3643a0d39ecf9d44e74f9d3497322f",
+        "SDSS:u": "450d750a5345fe2265de3397e2e891c7cc7a7729221af3fef639098046e8cd47",
+        "SDSS:i": "acac42be404e1286582568a07925afc14d22e28dae8231956d088ac14f89923c",
+        "SDSS:z": "0061dd0e252fcbb693b8ae90eacb8b0851149e987d41458519c01a6b495dbec1"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-contact-00000",
+      "stratum": "broad-contact/ordinary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "98902952bd95d96ab2068e82eed5ad747e3643a0d39ecf9d44e74f9d3497322f",
+        "SDSS:u": "450d750a5345fe2265de3397e2e891c7cc7a7729221af3fef639098046e8cd47",
+        "SDSS:i": "acac42be404e1286582568a07925afc14d22e28dae8231956d088ac14f89923c",
+        "SDSS:z": "0061dd0e252fcbb693b8ae90eacb8b0851149e987d41458519c01a6b495dbec1"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-contact-00000",
+      "stratum": "broad-contact/ordinary",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "98902952bd95d96ab2068e82eed5ad747e3643a0d39ecf9d44e74f9d3497322f",
+        "SDSS:u": "450d750a5345fe2265de3397e2e891c7cc7a7729221af3fef639098046e8cd47",
+        "SDSS:i": "acac42be404e1286582568a07925afc14d22e28dae8231956d088ac14f89923c",
+        "SDSS:z": "0061dd0e252fcbb693b8ae90eacb8b0851149e987d41458519c01a6b495dbec1"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-detached-00002",
+      "stratum": "broad-detached/ordinary",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "e1086e361c72ac6429850a88727f25dac305d523bb13454a59bf10d45b7a3df0",
+        "SDSS:u": "3964135d12d6699f272e460fd58fd9d786036376d91e151031b8749ee8ce77b3",
+        "SDSS:i": "9280db930f90ebdb8912f5afeab7d4b80ac40762a9dfe6cd77ae945e69938da9",
+        "SDSS:z": "d699efe0b6170cfa9f7240bd732da2dcdc14d437e73f31afb9a4ec06ef6102d0"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-detached-00002",
+      "stratum": "broad-detached/ordinary",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "e1086e361c72ac6429850a88727f25dac305d523bb13454a59bf10d45b7a3df0",
+        "SDSS:u": "3964135d12d6699f272e460fd58fd9d786036376d91e151031b8749ee8ce77b3",
+        "SDSS:i": "9280db930f90ebdb8912f5afeab7d4b80ac40762a9dfe6cd77ae945e69938da9",
+        "SDSS:z": "d699efe0b6170cfa9f7240bd732da2dcdc14d437e73f31afb9a4ec06ef6102d0"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-detached-00002",
+      "stratum": "broad-detached/ordinary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "e1086e361c72ac6429850a88727f25dac305d523bb13454a59bf10d45b7a3df0",
+        "SDSS:u": "3964135d12d6699f272e460fd58fd9d786036376d91e151031b8749ee8ce77b3",
+        "SDSS:i": "9280db930f90ebdb8912f5afeab7d4b80ac40762a9dfe6cd77ae945e69938da9",
+        "SDSS:z": "d699efe0b6170cfa9f7240bd732da2dcdc14d437e73f31afb9a4ec06ef6102d0"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-detached-00002",
+      "stratum": "broad-detached/ordinary",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "e1086e361c72ac6429850a88727f25dac305d523bb13454a59bf10d45b7a3df0",
+        "SDSS:u": "3964135d12d6699f272e460fd58fd9d786036376d91e151031b8749ee8ce77b3",
+        "SDSS:i": "9280db930f90ebdb8912f5afeab7d4b80ac40762a9dfe6cd77ae945e69938da9",
+        "SDSS:z": "d699efe0b6170cfa9f7240bd732da2dcdc14d437e73f31afb9a4ec06ef6102d0"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-primary-00000",
+      "stratum": "broad-semi-primary/ordinary",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "77c5dbd4cbeac80e70c16fc1a2b08e6cef7815a6c4f15d624c99bd21a7e4aa2f",
+        "SDSS:u": "575fc3c33d925357855af91c61a16dbe1b0503de11a243b762805bff4979e2fb",
+        "SDSS:i": "2171488e1e3f12e8ac27e39168e4ea0afb2de0ceb108c99376b6cdf5e789026f",
+        "SDSS:z": "507a7ec5d1bde516dff69b7110ca362ac1965f1c7d138d3ec6f05917484b7ded"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-primary-00000",
+      "stratum": "broad-semi-primary/ordinary",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "77c5dbd4cbeac80e70c16fc1a2b08e6cef7815a6c4f15d624c99bd21a7e4aa2f",
+        "SDSS:u": "575fc3c33d925357855af91c61a16dbe1b0503de11a243b762805bff4979e2fb",
+        "SDSS:i": "2171488e1e3f12e8ac27e39168e4ea0afb2de0ceb108c99376b6cdf5e789026f",
+        "SDSS:z": "507a7ec5d1bde516dff69b7110ca362ac1965f1c7d138d3ec6f05917484b7ded"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-primary-00000",
+      "stratum": "broad-semi-primary/ordinary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "77c5dbd4cbeac80e70c16fc1a2b08e6cef7815a6c4f15d624c99bd21a7e4aa2f",
+        "SDSS:u": "575fc3c33d925357855af91c61a16dbe1b0503de11a243b762805bff4979e2fb",
+        "SDSS:i": "2171488e1e3f12e8ac27e39168e4ea0afb2de0ceb108c99376b6cdf5e789026f",
+        "SDSS:z": "507a7ec5d1bde516dff69b7110ca362ac1965f1c7d138d3ec6f05917484b7ded"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-primary-00000",
+      "stratum": "broad-semi-primary/ordinary",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "77c5dbd4cbeac80e70c16fc1a2b08e6cef7815a6c4f15d624c99bd21a7e4aa2f",
+        "SDSS:u": "575fc3c33d925357855af91c61a16dbe1b0503de11a243b762805bff4979e2fb",
+        "SDSS:i": "2171488e1e3f12e8ac27e39168e4ea0afb2de0ceb108c99376b6cdf5e789026f",
+        "SDSS:z": "507a7ec5d1bde516dff69b7110ca362ac1965f1c7d138d3ec6f05917484b7ded"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-secondary-00000",
+      "stratum": "broad-semi-secondary/ordinary",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "a7d210a2165b5e5961c86407b8c7324b50e8d9f2717e39323ff4311242d26d60",
+        "SDSS:u": "2782ee2404f4f4206a915c55345292dbe332b76c58e5903b4a55ba1eedc3041d",
+        "SDSS:i": "b079ac9c4c5acbcaae64e097cff54711b72398e2914413af2c54d78af227938f",
+        "SDSS:z": "d8ebbe3912ac2e88092769936b020355b87edfbffeae33c72e5be6f0a3e886b9"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-secondary-00000",
+      "stratum": "broad-semi-secondary/ordinary",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "a7d210a2165b5e5961c86407b8c7324b50e8d9f2717e39323ff4311242d26d60",
+        "SDSS:u": "2782ee2404f4f4206a915c55345292dbe332b76c58e5903b4a55ba1eedc3041d",
+        "SDSS:i": "b079ac9c4c5acbcaae64e097cff54711b72398e2914413af2c54d78af227938f",
+        "SDSS:z": "d8ebbe3912ac2e88092769936b020355b87edfbffeae33c72e5be6f0a3e886b9"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-secondary-00000",
+      "stratum": "broad-semi-secondary/ordinary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "a7d210a2165b5e5961c86407b8c7324b50e8d9f2717e39323ff4311242d26d60",
+        "SDSS:u": "2782ee2404f4f4206a915c55345292dbe332b76c58e5903b4a55ba1eedc3041d",
+        "SDSS:i": "b079ac9c4c5acbcaae64e097cff54711b72398e2914413af2c54d78af227938f",
+        "SDSS:z": "d8ebbe3912ac2e88092769936b020355b87edfbffeae33c72e5be6f0a3e886b9"
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-secondary-00000",
+      "stratum": "broad-semi-secondary/ordinary",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "a7d210a2165b5e5961c86407b8c7324b50e8d9f2717e39323ff4311242d26d60",
+        "SDSS:u": "2782ee2404f4f4206a915c55345292dbe332b76c58e5903b4a55ba1eedc3041d",
+        "SDSS:i": "b079ac9c4c5acbcaae64e097cff54711b72398e2914413af2c54d78af227938f",
+        "SDSS:z": "d8ebbe3912ac2e88092769936b020355b87edfbffeae33c72e5be6f0a3e886b9"
+      }
+    },
+    {
+      "group": "mb10k-train_eccentric-grazing-00002",
+      "stratum": "eccentric-grazing/ordinary",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "66df983837505c7ba2dfa9e490f9f02a466748e5a5512f5893c635090fedebb8",
+        "SDSS:u": "1c198e69d360e487086b7c83f9b426d7412a64a03d06862759d8b1808ee42a3e",
+        "SDSS:i": "5e1971ded92485b81c221fbc7698d4a7049c85218dfda0c125c4e28e45d585c0",
+        "SDSS:z": "1d4eabbe27f0ba4a89eb962eca97841630e0952331863d35b604501f0015359f"
+      }
+    },
+    {
+      "group": "mb10k-train_eccentric-grazing-00002",
+      "stratum": "eccentric-grazing/ordinary",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "66df983837505c7ba2dfa9e490f9f02a466748e5a5512f5893c635090fedebb8",
+        "SDSS:u": "1c198e69d360e487086b7c83f9b426d7412a64a03d06862759d8b1808ee42a3e",
+        "SDSS:i": "5e1971ded92485b81c221fbc7698d4a7049c85218dfda0c125c4e28e45d585c0",
+        "SDSS:z": "1d4eabbe27f0ba4a89eb962eca97841630e0952331863d35b604501f0015359f"
+      }
+    },
+    {
+      "group": "mb10k-train_eccentric-grazing-00002",
+      "stratum": "eccentric-grazing/ordinary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "66df983837505c7ba2dfa9e490f9f02a466748e5a5512f5893c635090fedebb8",
+        "SDSS:u": "1c198e69d360e487086b7c83f9b426d7412a64a03d06862759d8b1808ee42a3e",
+        "SDSS:i": "5e1971ded92485b81c221fbc7698d4a7049c85218dfda0c125c4e28e45d585c0",
+        "SDSS:z": "1d4eabbe27f0ba4a89eb962eca97841630e0952331863d35b604501f0015359f"
+      }
+    },
+    {
+      "group": "mb10k-train_eccentric-grazing-00002",
+      "stratum": "eccentric-grazing/ordinary",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "66df983837505c7ba2dfa9e490f9f02a466748e5a5512f5893c635090fedebb8",
+        "SDSS:u": "1c198e69d360e487086b7c83f9b426d7412a64a03d06862759d8b1808ee42a3e",
+        "SDSS:i": "5e1971ded92485b81c221fbc7698d4a7049c85218dfda0c125c4e28e45d585c0",
+        "SDSS:z": "1d4eabbe27f0ba4a89eb962eca97841630e0952331863d35b604501f0015359f"
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00000",
+      "stratum": "m31-overlap/tmap_sdO",
+      "host": "cabbage",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "a191f201aa4b75b79a27d76c230085b5735b24f04c4ad938cb67ce3c0951075b",
+        "SDSS:u": "f39e6b9508f63ed7efaaa3cda5e0395fb218b920ee88db0c5b63e6904cfead58",
+        "SDSS:i": "4a0c09aa995e87cda4bc9712ee63ec4e79d7b501383dee8a0495de99d3d28670",
+        "SDSS:z": "126c34ec79967735da24bf642de94c0611c6e03387394e01dd534a350121fdf0"
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00000",
+      "stratum": "m31-overlap/tmap_sdO",
+      "host": "ada",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "a191f201aa4b75b79a27d76c230085b5735b24f04c4ad938cb67ce3c0951075b",
+        "SDSS:u": "f39e6b9508f63ed7efaaa3cda5e0395fb218b920ee88db0c5b63e6904cfead58",
+        "SDSS:i": "4a0c09aa995e87cda4bc9712ee63ec4e79d7b501383dee8a0495de99d3d28670",
+        "SDSS:z": "126c34ec79967735da24bf642de94c0611c6e03387394e01dd534a350121fdf0"
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00000",
+      "stratum": "m31-overlap/tmap_sdO",
+      "host": "boole",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "a191f201aa4b75b79a27d76c230085b5735b24f04c4ad938cb67ce3c0951075b",
+        "SDSS:u": "f39e6b9508f63ed7efaaa3cda5e0395fb218b920ee88db0c5b63e6904cfead58",
+        "SDSS:i": "4a0c09aa995e87cda4bc9712ee63ec4e79d7b501383dee8a0495de99d3d28670",
+        "SDSS:z": "126c34ec79967735da24bf642de94c0611c6e03387394e01dd534a350121fdf0"
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00000",
+      "stratum": "m31-overlap/tmap_sdO",
+      "host": "somerville",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "a191f201aa4b75b79a27d76c230085b5735b24f04c4ad938cb67ce3c0951075b",
+        "SDSS:u": "f39e6b9508f63ed7efaaa3cda5e0395fb218b920ee88db0c5b63e6904cfead58",
+        "SDSS:i": "4a0c09aa995e87cda4bc9712ee63ec4e79d7b501383dee8a0495de99d3d28670",
+        "SDSS:z": "126c34ec79967735da24bf642de94c0611c6e03387394e01dd534a350121fdf0"
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00001",
+      "stratum": "m31-overlap/blackbody",
+      "host": "cabbage",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "7e0ea6a5392be861e0d056e8adb8b4a683d3c8623d0a642bd9f1bd2e8a9f4d8f",
+        "SDSS:u": "be0cf9c2e12d48179655434fe6028e1e07b4a9ec445ca23a1478a38458594259",
+        "SDSS:i": "08a868b1da9ce6e5e97eaaef7de79dd69bb741e09df6449689cd393f98a35226",
+        "SDSS:z": "d753008a3e6b620f5a03964d3d11c4b0eb36a9ccf4d7b6b7bcbc99d3fbd33a2d"
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00001",
+      "stratum": "m31-overlap/blackbody",
+      "host": "ada",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "7e0ea6a5392be861e0d056e8adb8b4a683d3c8623d0a642bd9f1bd2e8a9f4d8f",
+        "SDSS:u": "be0cf9c2e12d48179655434fe6028e1e07b4a9ec445ca23a1478a38458594259",
+        "SDSS:i": "08a868b1da9ce6e5e97eaaef7de79dd69bb741e09df6449689cd393f98a35226",
+        "SDSS:z": "d753008a3e6b620f5a03964d3d11c4b0eb36a9ccf4d7b6b7bcbc99d3fbd33a2d"
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00001",
+      "stratum": "m31-overlap/blackbody",
+      "host": "boole",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "7e0ea6a5392be861e0d056e8adb8b4a683d3c8623d0a642bd9f1bd2e8a9f4d8f",
+        "SDSS:u": "be0cf9c2e12d48179655434fe6028e1e07b4a9ec445ca23a1478a38458594259",
+        "SDSS:i": "08a868b1da9ce6e5e97eaaef7de79dd69bb741e09df6449689cd393f98a35226",
+        "SDSS:z": "d753008a3e6b620f5a03964d3d11c4b0eb36a9ccf4d7b6b7bcbc99d3fbd33a2d"
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00001",
+      "stratum": "m31-overlap/blackbody",
+      "host": "somerville",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "max_relative_error_vs_cabbage": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "max_relative_error_joint_vs_separate": {
+        "Cousins:R": 0.0,
+        "SDSS:u": 0.0,
+        "SDSS:i": 0.0,
+        "SDSS:z": 0.0
+      },
+      "sha256_native_extension": "f849bbc94ec0d6570882ecafd25472616b71d57f2cffab8b1f4de879adc9e0fb",
+      "sha256_table": {
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "Cousins:R": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+        "SDSS:i": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+        "SDSS:u": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+        "SDSS:z": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe"
+      },
+      "sha256_flux_by_band": {
+        "Cousins:R": "7e0ea6a5392be861e0d056e8adb8b4a683d3c8623d0a642bd9f1bd2e8a9f4d8f",
+        "SDSS:u": "be0cf9c2e12d48179655434fe6028e1e07b4a9ec445ca23a1478a38458594259",
+        "SDSS:i": "08a868b1da9ce6e5e97eaaef7de79dd69bb741e09df6449689cd393f98a35226",
+        "SDSS:z": "d753008a3e6b620f5a03964d3d11c4b0eb36a9ccf4d7b6b7bcbc99d3fbd33a2d"
+      }
+    }
+  ],
+  "unsupported": [],
+  "native_failures": []
+}
