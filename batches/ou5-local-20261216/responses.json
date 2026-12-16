@@ -1,0 +1,166 @@
+{
+  "Johnson:V": {
+    "sha256": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469",
+    "file": "johnson_v.fits",
+    "weighting": "photon",
+    "url": "https://tables.phoebe-project.org/",
+    "source": "PHOEBE 2.5.4 passband table, identified by FITS SHA-256"
+  },
+  "2MASS:H": {
+    "sha256": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+    "file": "2mass_h.fits",
+    "weighting": "energy",
+    "url": "https://www.ipac.caltech.edu/2mass/releases/allsky/doc/sec6_4a.tbl2.html",
+    "response_source_sha256": "8debc4694fb15785dc8bd8780c37ebc1e1d350dd5c85cf1384ea0d84320fe668",
+    "convention": "IPAC RSR incorporates wavelength for photon counting. Integrate directly against F_lambda."
+  },
+  "2MASS:J": {
+    "sha256": "8ac6426c133e384bcdd83c14fd86365a0d338f73cf39bc0dac019f31574f4d46",
+    "file": "2mass_j.fits",
+    "weighting": "energy",
+    "url": "https://www.ipac.caltech.edu/2mass/releases/allsky/doc/sec6_4a.tbl1.html",
+    "response_source_sha256": "7a9762db125bc6c5e5988cbdaa4392abffbc576cc5cd93333de4f6d279e78d8c",
+    "convention": "IPAC RSR incorporates wavelength for photon counting. Integrate directly against F_lambda."
+  },
+  "2MASS:Ks": {
+    "sha256": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+    "file": "2mass_ks.fits",
+    "weighting": "energy",
+    "url": "https://www.ipac.caltech.edu/2mass/releases/allsky/doc/sec6_4a.tbl3.html",
+    "response_source_sha256": "50e2d32c4ce4b9458863c9b055751a15c22d85e8986fb0c5de4f62b4353c8a07",
+    "convention": "IPAC RSR incorporates wavelength for photon counting. Integrate directly against F_lambda."
+  },
+  "Cousins:I": {
+    "sha256": "f4f7106558750995df3d68323995b15cb10e8ef3cdf3c1fe0f2f92c57fb6da2f",
+    "file": "cousins_i.fits",
+    "weighting": "photon",
+    "url": "https://tables.phoebe-project.org/",
+    "source": "PHOEBE 2.5.4 passband table, identified by FITS SHA-256"
+  },
+  "Cousins:R": {
+    "sha256": "1212814bbce2dfa1d558c113dcef8bb4a722f23035da156e4b8e43fbc18c04b5",
+    "file": "cousins_r.fits",
+    "weighting": "photon",
+    "url": "https://tables.phoebe-project.org/",
+    "source": "PHOEBE 2.5.4 passband table, identified by FITS SHA-256"
+  },
+  "GaiaDR3:BP": {
+    "sha256": "0459bd37b30d59b63c81ea2ed65d39f01ef45eeee0109b19bb6dc0c40ed2cf64",
+    "file": "gaiadr3_bp.fits",
+    "weighting": "photon",
+    "url": "https://tables.phoebe-project.org/",
+    "source": "PHOEBE 2.5.4 passband table, identified by FITS SHA-256"
+  },
+  "GaiaDR3:G": {
+    "sha256": "f3dec62a7072670cbaef4d6c8db93bff771f60c93c207844453e9c1c8618a950",
+    "file": "gaiadr3_g.fits",
+    "weighting": "photon",
+    "url": "https://tables.phoebe-project.org/",
+    "source": "PHOEBE 2.5.4 passband table, identified by FITS SHA-256"
+  },
+  "GaiaDR3:RP": {
+    "sha256": "9d4f96486c8ff3c197155fd9188b168680aff3effa73d250eb4bf25f8ec9bd12",
+    "file": "gaiadr3_rp.fits",
+    "weighting": "photon",
+    "url": "https://tables.phoebe-project.org/",
+    "source": "PHOEBE 2.5.4 passband table, identified by FITS SHA-256"
+  },
+  "INTWFC:g": {
+    "sha256": "59e422fdbaec6d8b63a43ad484d831cf78edbdc42b44713660487b084b010779",
+    "file": "int_wfc_g.fits",
+    "weighting": "photon",
+    "url": "https://www.ing.iac.es/astronomy/instruments/wfc/int_wfc_g.txt",
+    "response_sha256": "e42c1c4cd24aa1a9edeb7a777f14b47211343000cfb677a02166819381e18448"
+  },
+  "INTWFC:i": {
+    "sha256": "44ad5bdac14828cff0e61e0c0ca29df01c5f1342286b932441e1abf74d14b750",
+    "file": "int_wfc_i.fits",
+    "weighting": "photon",
+    "url": "https://www.ing.iac.es/astronomy/instruments/wfc/int_wfc_i.txt",
+    "response_sha256": "22b0667837f61426984a742ac486bfb53a3a4d045bee174cedd184a21b0ad1ca"
+  },
+  "INTWFC:r": {
+    "sha256": "f31d774a2f78148a35b2b14364514b1b4916f52771846d2dd5f2c0b704ce002a",
+    "file": "int_wfc_r.fits",
+    "weighting": "photon",
+    "url": "https://www.ing.iac.es/astronomy/instruments/wfc/int_wfc_r.txt",
+    "response_sha256": "8f5b2460a96a8486269c64ad4a708dcf4d385769ad087ea611c37510a97ed0f8"
+  },
+  "Johnson:B": {
+    "sha256": "03920c7e945959ab5015721ec03bde4f82d7e0dae10aa65937a061bd7910c5c8",
+    "file": "johnson_b.fits",
+    "weighting": "photon",
+    "url": "https://tables.phoebe-project.org/",
+    "source": "PHOEBE 2.5.4 passband table, identified by FITS SHA-256"
+  },
+  "Johnson:J": {
+    "sha256": "16f1a92664d34eb03e76a60b015e1ff97db2556074b94e4c559b75a925b469a5",
+    "file": "johnson_j.fits",
+    "weighting": "photon",
+    "url": "https://tables.phoebe-project.org/",
+    "source": "PHOEBE 2.5.4 passband table, identified by FITS SHA-256"
+  },
+  "Johnson:U": {
+    "sha256": "0f01b13b48f60925c30e4eae3263e09900cec3340d9cdbaa77671f194b2d2812",
+    "file": "johnson_u.fits",
+    "weighting": "photon",
+    "url": "https://tables.phoebe-project.org/",
+    "source": "PHOEBE 2.5.4 passband table, identified by FITS SHA-256"
+  },
+  "Kepler:mean": {
+    "sha256": "c9a4226f11527f3a85f3444fb0935de82a03545f31d7f747dff200cf6ec59dfd",
+    "file": "kepler_mean.fits",
+    "weighting": "photon",
+    "url": "https://tables.phoebe-project.org/",
+    "source": "PHOEBE 2.5.4 passband table, identified by FITS SHA-256"
+  },
+  "OGLE-IV:I": {
+    "sha256": "c73ec3ded39ce295beabe7eca5d2013d58236c4ef3c131e5707189219d2c5448",
+    "file": "ogle-iv_i.fits",
+    "weighting": "photon",
+    "url": "https://tables.phoebe-project.org/",
+    "source": "PHOEBE 2.5.4 passband table, identified by FITS SHA-256"
+  },
+  "SDSS:g": {
+    "sha256": "18ca6981e74d44e373da9d4f31b61ca58f7bd6742bb0e56bf2f8335a60ad6a16",
+    "file": "sdss_g.fits",
+    "weighting": "photon",
+    "url": "https://tables.phoebe-project.org/",
+    "source": "PHOEBE 2.5.4 passband table, identified by FITS SHA-256"
+  },
+  "SDSS:i": {
+    "sha256": "362b1a0f0740afcd9171e5c25c4a43ca279ea676d00a14c79d37b240fbcd2f09",
+    "file": "sdss_i.fits",
+    "weighting": "photon",
+    "url": "https://tables.phoebe-project.org/",
+    "source": "PHOEBE 2.5.4 passband table, identified by FITS SHA-256"
+  },
+  "SDSS:r": {
+    "sha256": "54f40e30bd846367b0388eb57feb9d75956b8e33e45fb643ae8586ea6338c7da",
+    "file": "sdss_r.fits",
+    "weighting": "photon",
+    "url": "https://tables.phoebe-project.org/",
+    "source": "PHOEBE 2.5.4 passband table, identified by FITS SHA-256"
+  },
+  "SDSS:u": {
+    "sha256": "9e32f996e0cd41a87c012440d9bd225cc7b98c9ead199ff23a1ac3253c2d5774",
+    "file": "sdss_u.fits",
+    "weighting": "photon",
+    "url": "https://tables.phoebe-project.org/",
+    "source": "PHOEBE 2.5.4 passband table, identified by FITS SHA-256"
+  },
+  "SDSS:z": {
+    "sha256": "c544cc4265d5d6d79ed85fd3b7100e6ab9e63c118776455d2495523719caabfe",
+    "file": "sdss_z.fits",
+    "weighting": "photon",
+    "url": "https://tables.phoebe-project.org/",
+    "source": "PHOEBE 2.5.4 passband table, identified by FITS SHA-256"
+  },
+  "TESS:T": {
+    "sha256": "5c2955ea016b2bfb02483e262211ee02a25b0563e24a85ba3453dad3c883a4fa",
+    "file": "tess_t.fits",
+    "weighting": "photon",
+    "url": "https://tables.phoebe-project.org/",
+    "source": "PHOEBE 2.5.4 passband table, identified by FITS SHA-256"
+  }
+}

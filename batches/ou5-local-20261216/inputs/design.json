@@ -1,0 +1,2942 @@
+[
+  {
+    "id": "train-000",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-001",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 79.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-002",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 80.5,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-003",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 83.5,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-004",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 85.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-005",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.036,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-006",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.044,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-007",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.282,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-008",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.296,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-009",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.46,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-010",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.54,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-011",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.43,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-012",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.49,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-013",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.355,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-014",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.373,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-015",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 65000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-016",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 69000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-017",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.065,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-018",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.073,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-019",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -1.08,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-020",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.86,
+      "hot_efficiency": 0.6
+    }
+  },
+  {
+    "id": "train-021",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-022",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 79.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-023",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 80.5,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-024",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 83.5,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-025",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 85.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-026",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.036,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-027",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.044,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-028",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.282,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-029",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.296,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-030",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.46,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-031",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.54,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-032",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.43,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-033",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.49,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-034",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.355,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-035",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.373,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-036",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 65000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-037",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 69000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-038",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.065,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-039",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.073,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-040",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -1.08,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-041",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.86,
+      "hot_efficiency": 0.8
+    }
+  },
+  {
+    "id": "train-042",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-043",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 79.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-044",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 80.5,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-045",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 83.5,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-046",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 85.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-047",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.036,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-048",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.044,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-049",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.282,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-050",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.296,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-051",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.46,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-052",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.54,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-053",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.43,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-054",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.49,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-055",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.355,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-056",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.373,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-057",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 65000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-058",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 69000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-059",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.065,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-060",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.073,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-061",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -1.08,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "train-062",
+    "partition": "train",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.86,
+      "hot_efficiency": 1.0
+    }
+  },
+  {
+    "id": "development-063",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 84.54534137843845,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.9106068454630114
+    }
+  },
+  {
+    "id": "development-064",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.33270302013021,
+      "radius_primary": 0.036724963178881506,
+      "radius_secondary": 0.28203216739444725,
+      "primary_mass": 0.5362924025429922,
+      "mass_ratio": 0.4818757585791325,
+      "period": 0.37186217663788185,
+      "primary_teff": 67791.40546113561,
+      "temperature_ratio": 0.07240297964112152,
+      "hot_loghefrac": -1.0269807929587134,
+      "hot_efficiency": 0.6881423935299662
+    }
+  },
+  {
+    "id": "development-065",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.76817471268694,
+      "radius_primary": 0.03997915388062686,
+      "radius_secondary": 0.2925191990709019,
+      "primary_mass": 0.47111384974285564,
+      "mass_ratio": 0.45267511220950557,
+      "period": 0.35990049494673526,
+      "primary_teff": 68385.96223176256,
+      "temperature_ratio": 0.071517837266604,
+      "hot_loghefrac": -0.9571778666299935,
+      "hot_efficiency": 0.614229305355215
+    }
+  },
+  {
+    "id": "development-066",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.042577122648346476,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.7708818652290149
+    }
+  },
+  {
+    "id": "development-067",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 81.83170113116884,
+      "radius_primary": 0.04322597408564473,
+      "radius_secondary": 0.28214021667485756,
+      "primary_mass": 0.46495871366144886,
+      "mass_ratio": 0.4795933311482042,
+      "period": 0.36477437839945287,
+      "primary_teff": 67943.26116680203,
+      "temperature_ratio": 0.07112698654438236,
+      "hot_loghefrac": -1.0587166804723103,
+      "hot_efficiency": 0.7046331826982566
+    }
+  },
+  {
+    "id": "development-068",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.07611387907002,
+      "radius_primary": 0.03866488040508968,
+      "radius_secondary": 0.29326036687866364,
+      "primary_mass": 0.4935888717250385,
+      "mass_ratio": 0.4318585365951526,
+      "period": 0.3578147228098361,
+      "primary_teff": 67761.59096463074,
+      "temperature_ratio": 0.06992291760808676,
+      "hot_loghefrac": -0.983842834808444,
+      "hot_efficiency": 0.643665551274096
+    }
+  },
+  {
+    "id": "development-069",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.28372942274454876,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8120057577017377
+    }
+  },
+  {
+    "id": "development-070",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 79.4663392838898,
+      "radius_primary": 0.042761699154273046,
+      "radius_secondary": 0.2834754866642503,
+      "primary_mass": 0.48212177557743546,
+      "mass_ratio": 0.43188700686243264,
+      "period": 0.3554573548705129,
+      "primary_teff": 66734.91889354795,
+      "temperature_ratio": 0.07138523015054565,
+      "hot_loghefrac": -0.9545527043638267,
+      "hot_efficiency": 0.6841261188662603
+    }
+  },
+  {
+    "id": "development-071",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 81.37652074012883,
+      "radius_primary": 0.04058400761171501,
+      "radius_secondary": 0.2900352835957083,
+      "primary_mass": 0.50061744590355,
+      "mass_ratio": 0.45237402144282424,
+      "period": 0.3637134049666118,
+      "primary_teff": 68673.60846804449,
+      "temperature_ratio": 0.07256582824148138,
+      "hot_loghefrac": -0.9000211358776127,
+      "hot_efficiency": 0.9812290104052452
+    }
+  },
+  {
+    "id": "development-072",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.48830983807517375,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6939021117417891
+    }
+  },
+  {
+    "id": "development-073",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 83.60104489895645,
+      "radius_primary": 0.037637317844817775,
+      "radius_secondary": 0.2828819946868817,
+      "primary_mass": 0.4937156486479741,
+      "mass_ratio": 0.46952748292609797,
+      "period": 0.3673363923002935,
+      "primary_teff": 65938.58530062526,
+      "temperature_ratio": 0.06966602014767379,
+      "hot_loghefrac": -1.0565796356914556,
+      "hot_efficiency": 0.6445188328293725
+    }
+  },
+  {
+    "id": "development-074",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.29099278881277,
+      "radius_primary": 0.03929982984953237,
+      "radius_secondary": 0.29285147334694545,
+      "primary_mass": 0.48315345816883315,
+      "mass_ratio": 0.4862210234587163,
+      "period": 0.36505956821883756,
+      "primary_teff": 68940.93513746727,
+      "temperature_ratio": 0.06503598945351036,
+      "hot_loghefrac": -1.0177903534773114,
+      "hot_efficiency": 0.8461916862582092
+    }
+  },
+  {
+    "id": "development-075",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.45965260781127,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.621035238244502
+    }
+  },
+  {
+    "id": "development-076",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 83.60700982204958,
+      "radius_primary": 0.042082768614111955,
+      "radius_secondary": 0.2926300444844258,
+      "primary_mass": 0.5167660415752158,
+      "mass_ratio": 0.4732296629595797,
+      "period": 0.3582584189835882,
+      "primary_teff": 65771.94942957327,
+      "temperature_ratio": 0.06953848388443243,
+      "hot_loghefrac": -1.0152409209854627,
+      "hot_efficiency": 0.8864148721183298
+    }
+  },
+  {
+    "id": "development-077",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.18545501412825,
+      "radius_primary": 0.04388923315451988,
+      "radius_secondary": 0.28666372909240867,
+      "primary_mass": 0.5044656252340682,
+      "mass_ratio": 0.4898435801970299,
+      "period": 0.35528688309461126,
+      "primary_teff": 67879.3117958411,
+      "temperature_ratio": 0.06797829971783804,
+      "hot_loghefrac": -1.079763188003569,
+      "hot_efficiency": 0.6665739055398425
+    }
+  },
+  {
+    "id": "development-078",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.3655123775182578,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.7665793983391651
+    }
+  },
+  {
+    "id": "development-079",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 79.79035034387941,
+      "radius_primary": 0.03713402412563095,
+      "radius_secondary": 0.29029996679614667,
+      "primary_mass": 0.48374840905737765,
+      "mass_ratio": 0.4354140031592327,
+      "period": 0.37277226695688437,
+      "primary_teff": 66459.36485813583,
+      "temperature_ratio": 0.0727206721669575,
+      "hot_loghefrac": -0.9306169103353322,
+      "hot_efficiency": 0.8799850646289502
+    }
+  },
+  {
+    "id": "development-080",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 79.01256619468236,
+      "radius_primary": 0.0371280988240498,
+      "radius_secondary": 0.2861475467023385,
+      "primary_mass": 0.530672431773594,
+      "mass_ratio": 0.4758726079126493,
+      "period": 0.36027174779549154,
+      "primary_teff": 66829.02235314589,
+      "temperature_ratio": 0.06582463595348974,
+      "hot_loghefrac": -0.9921434803429923,
+      "hot_efficiency": 0.8047242220506635
+    }
+  },
+  {
+    "id": "development-081",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 65530.1885004815,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6679971050543964
+    }
+  },
+  {
+    "id": "development-082",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 80.70184563709009,
+      "radius_primary": 0.040242628328982864,
+      "radius_secondary": 0.29536017827778777,
+      "primary_mass": 0.5351159814626538,
+      "mass_ratio": 0.46509220932682793,
+      "period": 0.357405269246279,
+      "primary_teff": 67869.22586152096,
+      "temperature_ratio": 0.06888355235357851,
+      "hot_loghefrac": -0.9825891754421976,
+      "hot_efficiency": 0.6114698797655103
+    }
+  },
+  {
+    "id": "development-083",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 79.24844519725238,
+      "radius_primary": 0.04365583566029781,
+      "radius_secondary": 0.2910718835662912,
+      "primary_mass": 0.5025419942249808,
+      "mass_ratio": 0.45323135962076266,
+      "period": 0.36769601670161595,
+      "primary_teff": 68700.49800550123,
+      "temperature_ratio": 0.0714746563273145,
+      "hot_loghefrac": -0.9609301429616912,
+      "hot_efficiency": 0.6234005427139159
+    }
+  },
+  {
+    "id": "development-084",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.06617861371530012,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.7051305210010219
+    }
+  },
+  {
+    "id": "development-085",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 84.27746122934917,
+      "radius_primary": 0.03669731706825772,
+      "radius_secondary": 0.293095137552746,
+      "primary_mass": 0.5000252301726349,
+      "mass_ratio": 0.4751812276324831,
+      "period": 0.3710009171653111,
+      "primary_teff": 67571.02835144114,
+      "temperature_ratio": 0.07232351867514625,
+      "hot_loghefrac": -0.9545574370210809,
+      "hot_efficiency": 0.6310478439291436
+    }
+  },
+  {
+    "id": "development-086",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.98918789194143,
+      "radius_primary": 0.04011613218369084,
+      "radius_secondary": 0.2879759846211039,
+      "primary_mass": 0.5356573725799195,
+      "mass_ratio": 0.48308007618807514,
+      "period": 0.36913882038128687,
+      "primary_teff": 65774.02504840672,
+      "temperature_ratio": 0.0665571365644755,
+      "hot_loghefrac": -1.015099827330054,
+      "hot_efficiency": 0.7883553381498019
+    }
+  },
+  {
+    "id": "development-087",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.9383894282348834,
+      "hot_efficiency": 0.7119894518157119
+    }
+  },
+  {
+    "id": "development-088",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 83.89797940186709,
+      "radius_primary": 0.04353359240861644,
+      "radius_secondary": 0.2835327515298328,
+      "primary_mass": 0.5049335749119935,
+      "mass_ratio": 0.4391470529696301,
+      "period": 0.36913622631147835,
+      "primary_teff": 67259.74690026397,
+      "temperature_ratio": 0.06548294163080326,
+      "hot_loghefrac": -0.9350356693430828,
+      "hot_efficiency": 0.6499663545730189
+    }
+  },
+  {
+    "id": "development-089",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 79.58678383878501,
+      "radius_primary": 0.03763755089607923,
+      "radius_secondary": 0.28563798222825454,
+      "primary_mass": 0.5212460647595981,
+      "mass_ratio": 0.47104371055447924,
+      "period": 0.3690096083418864,
+      "primary_teff": 65528.85501480217,
+      "temperature_ratio": 0.06861540255927046,
+      "hot_loghefrac": -0.933027179381763,
+      "hot_efficiency": 0.7790208225314442
+    }
+  },
+  {
+    "id": "development-090",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.3044442891084,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.9385137820801543
+    }
+  },
+  {
+    "id": "development-091",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 83.30917340204623,
+      "radius_primary": 0.04383613922776192,
+      "radius_secondary": 0.2826795447580443,
+      "primary_mass": 0.46171727416832625,
+      "mass_ratio": 0.4328361633217237,
+      "period": 0.3641662787774259,
+      "primary_teff": 66592.39931071879,
+      "temperature_ratio": 0.06508171683755659,
+      "hot_loghefrac": -1.0308647467399643,
+      "hot_efficiency": 0.6455184669165285
+    }
+  },
+  {
+    "id": "development-092",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 84.96252918008277,
+      "radius_primary": 0.04187040221322978,
+      "radius_secondary": 0.2907923969044493,
+      "primary_mass": 0.5185361790294569,
+      "mass_ratio": 0.44660154639283717,
+      "period": 0.36293887541154846,
+      "primary_teff": 65799.21478983514,
+      "temperature_ratio": 0.06939296383757111,
+      "hot_loghefrac": -0.9699877321897673,
+      "hot_efficiency": 0.9375369796034325
+    }
+  },
+  {
+    "id": "development-093",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.03930456514756252,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8394057596828309
+    }
+  },
+  {
+    "id": "development-094",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 83.84633929202462,
+      "radius_primary": 0.043304831863885805,
+      "radius_secondary": 0.291777124217363,
+      "primary_mass": 0.5109746010248897,
+      "mass_ratio": 0.4370747946588695,
+      "period": 0.35742784750555273,
+      "primary_teff": 66550.73106203186,
+      "temperature_ratio": 0.0663971723669263,
+      "hot_loghefrac": -0.8945462218566144,
+      "hot_efficiency": 0.8269744596821554
+    }
+  },
+  {
+    "id": "development-095",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 83.75742777237451,
+      "radius_primary": 0.03941534550240649,
+      "radius_secondary": 0.28835016573173455,
+      "primary_mass": 0.47152431407956297,
+      "mass_ratio": 0.4676998414750507,
+      "period": 0.3620985490887781,
+      "primary_teff": 65543.26161616044,
+      "temperature_ratio": 0.0676754006225266,
+      "hot_loghefrac": -0.9333553714189634,
+      "hot_efficiency": 0.9194251966671875
+    }
+  },
+  {
+    "id": "development-096",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.2834911501166355,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.7703369060545535
+    }
+  },
+  {
+    "id": "development-097",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 80.24778111407336,
+      "radius_primary": 0.04125930645766483,
+      "radius_secondary": 0.2820995980941738,
+      "primary_mass": 0.4838532746526096,
+      "mass_ratio": 0.43237793756477605,
+      "period": 0.35989704672710354,
+      "primary_teff": 66697.63636873181,
+      "temperature_ratio": 0.07299278949620407,
+      "hot_loghefrac": -1.0359593640858418,
+      "hot_efficiency": 0.6876545583590932
+    }
+  },
+  {
+    "id": "development-098",
+    "partition": "development",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 84.71865279740611,
+      "radius_primary": 0.038808795549718465,
+      "radius_secondary": 0.29077732109093674,
+      "primary_mass": 0.5052419377964169,
+      "mass_ratio": 0.4593042925532368,
+      "period": 0.37166868266761505,
+      "primary_teff": 68930.51949109609,
+      "temperature_ratio": 0.06596898056175172,
+      "hot_loghefrac": -1.0576168620650945,
+      "hot_efficiency": 0.6948936657377855
+    }
+  },
+  {
+    "id": "test-099",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 79.28253059160382,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8149327707966117
+    }
+  },
+  {
+    "id": "test-100",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.40526558045832,
+      "radius_primary": 0.03766168513767552,
+      "radius_secondary": 0.29100543839021675,
+      "primary_mass": 0.4942852474542642,
+      "mass_ratio": 0.4891840988969677,
+      "period": 0.357169760401246,
+      "primary_teff": 66165.35648095919,
+      "temperature_ratio": 0.07223401649695026,
+      "hot_loghefrac": -1.0733935101912733,
+      "hot_efficiency": 0.994816797964799
+    }
+  },
+  {
+    "id": "test-101",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 80.07609669995664,
+      "radius_primary": 0.036342590213526246,
+      "radius_secondary": 0.2935298038449091,
+      "primary_mass": 0.5059048020031622,
+      "mass_ratio": 0.48817483256945043,
+      "period": 0.3593469191255181,
+      "primary_teff": 67256.69197262677,
+      "temperature_ratio": 0.07289553405669019,
+      "hot_loghefrac": -1.057289323315593,
+      "hot_efficiency": 0.6154794197622014
+    }
+  },
+  {
+    "id": "test-102",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.042724061400728694,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6418576629656537
+    }
+  },
+  {
+    "id": "test-103",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 81.3348363951962,
+      "radius_primary": 0.04390634632260826,
+      "radius_secondary": 0.285062969386481,
+      "primary_mass": 0.5131938933122803,
+      "mass_ratio": 0.43190128586389803,
+      "period": 0.3640415508979803,
+      "primary_teff": 66680.7893765802,
+      "temperature_ratio": 0.07028206080900395,
+      "hot_loghefrac": -0.9329188108354474,
+      "hot_efficiency": 0.7854156413046225
+    }
+  },
+  {
+    "id": "test-104",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.24654672553262,
+      "radius_primary": 0.042542468381682776,
+      "radius_secondary": 0.29292847899351265,
+      "primary_mass": 0.5017649204944501,
+      "mass_ratio": 0.46477326218406867,
+      "period": 0.3567134950952369,
+      "primary_teff": 65348.819100746594,
+      "temperature_ratio": 0.06649036483668451,
+      "hot_loghefrac": -1.0265262327415374,
+      "hot_efficiency": 0.9447419677393984
+    }
+  },
+  {
+    "id": "test-105",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.2872463398931264,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8523607068645291
+    }
+  },
+  {
+    "id": "test-106",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 83.30262364022651,
+      "radius_primary": 0.03728544924664915,
+      "radius_secondary": 0.28692623567266595,
+      "primary_mass": 0.46914610548537145,
+      "mass_ratio": 0.44359919861237906,
+      "period": 0.3699420450449207,
+      "primary_teff": 66090.5389458575,
+      "temperature_ratio": 0.07105660823657291,
+      "hot_loghefrac": -0.9874214236874088,
+      "hot_efficiency": 0.7472872532139937
+    }
+  },
+  {
+    "id": "test-107",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 84.62537450409675,
+      "radius_primary": 0.043422263291096094,
+      "radius_secondary": 0.28787389699473076,
+      "primary_mass": 0.5148055003111863,
+      "mass_ratio": 0.4897516604317625,
+      "period": 0.3725945009892016,
+      "primary_teff": 68101.33469577145,
+      "temperature_ratio": 0.06846250864596208,
+      "hot_loghefrac": -0.9152308991312481,
+      "hot_efficiency": 0.6717193953416479
+    }
+  },
+  {
+    "id": "test-108",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.4651183746620939,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8868332829840708
+    }
+  },
+  {
+    "id": "test-109",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 79.79692163373996,
+      "radius_primary": 0.03668082355980527,
+      "radius_secondary": 0.28874875266044076,
+      "primary_mass": 0.5166314990850074,
+      "mass_ratio": 0.45856772176121297,
+      "period": 0.3631877410644445,
+      "primary_teff": 66102.49259783301,
+      "temperature_ratio": 0.06987874519424979,
+      "hot_loghefrac": -1.0323558998607332,
+      "hot_efficiency": 0.8783841377817279
+    }
+  },
+  {
+    "id": "test-110",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 84.58030327166087,
+      "radius_primary": 0.04055632616608377,
+      "radius_secondary": 0.2860201565160316,
+      "primary_mass": 0.46740297850647566,
+      "mass_ratio": 0.47940664517662124,
+      "period": 0.363126607871721,
+      "primary_teff": 66661.49587083663,
+      "temperature_ratio": 0.07001222163911622,
+      "hot_loghefrac": -1.0177979133819877,
+      "hot_efficiency": 0.9886849154135785
+    }
+  },
+  {
+    "id": "test-111",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.47089565123873856,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8254821676105352
+    }
+  },
+  {
+    "id": "test-112",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.1404527617367,
+      "radius_primary": 0.03859212601467439,
+      "radius_secondary": 0.29258111651882585,
+      "primary_mass": 0.4841949155004409,
+      "mass_ratio": 0.45232845243895337,
+      "period": 0.37019970869125624,
+      "primary_teff": 68524.9542528457,
+      "temperature_ratio": 0.06538990756891491,
+      "hot_loghefrac": -1.0251298436646203,
+      "hot_efficiency": 0.6026962090763521
+    }
+  },
+  {
+    "id": "test-113",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.14424154966567,
+      "radius_primary": 0.04090459656190021,
+      "radius_secondary": 0.29228936012751927,
+      "primary_mass": 0.47239251705366697,
+      "mass_ratio": 0.4466159141336277,
+      "period": 0.3725293206711196,
+      "primary_teff": 67016.96015116005,
+      "temperature_ratio": 0.06542237748887299,
+      "hot_loghefrac": -0.9130043317083265,
+      "hot_efficiency": 0.7469693599117456
+    }
+  },
+  {
+    "id": "test-114",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.37136230190459607,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.9525040468652727
+    }
+  },
+  {
+    "id": "test-115",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 79.65640341986551,
+      "radius_primary": 0.042070044742835364,
+      "radius_secondary": 0.2824322239581742,
+      "primary_mass": 0.46428457392663697,
+      "mass_ratio": 0.46981044899554736,
+      "period": 0.36008993655509053,
+      "primary_teff": 68088.5818520939,
+      "temperature_ratio": 0.07012675280418543,
+      "hot_loghefrac": -0.9423140532723813,
+      "hot_efficiency": 0.8565477983384298
+    }
+  },
+  {
+    "id": "test-116",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 83.12061460517668,
+      "radius_primary": 0.038869297131070485,
+      "radius_secondary": 0.29467546623462515,
+      "primary_mass": 0.4821983135491714,
+      "mass_ratio": 0.44265206251358974,
+      "period": 0.37010217074531887,
+      "primary_teff": 68491.13144325545,
+      "temperature_ratio": 0.06888727813596378,
+      "hot_loghefrac": -1.0786324833135046,
+      "hot_efficiency": 0.7629510930640907
+    }
+  },
+  {
+    "id": "test-117",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 68273.51541813908,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6278274181224074
+    }
+  },
+  {
+    "id": "test-118",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 83.38785252171994,
+      "radius_primary": 0.042843325699871,
+      "radius_secondary": 0.28301482030274444,
+      "primary_mass": 0.510382562637491,
+      "mass_ratio": 0.4469022562497349,
+      "period": 0.36234428223909776,
+      "primary_teff": 67013.61347837637,
+      "temperature_ratio": 0.0721545990511965,
+      "hot_loghefrac": -0.8690798383064569,
+      "hot_efficiency": 0.6538979069608931
+    }
+  },
+  {
+    "id": "test-119",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.86725338846844,
+      "radius_primary": 0.03674520153315856,
+      "radius_secondary": 0.2842111417676906,
+      "primary_mass": 0.4694720970470775,
+      "mass_ratio": 0.48860571077773507,
+      "period": 0.357790734975285,
+      "primary_teff": 68680.68395095211,
+      "temperature_ratio": 0.07055687521944766,
+      "hot_loghefrac": -0.8650831995118388,
+      "hot_efficiency": 0.9519874707929012
+    }
+  },
+  {
+    "id": "test-120",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.06607978341256668,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.7018951953913466
+    }
+  },
+  {
+    "id": "test-121",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 80.2853189680508,
+      "radius_primary": 0.043347898092676126,
+      "radius_secondary": 0.29016105553147115,
+      "primary_mass": 0.5239440650603976,
+      "mass_ratio": 0.43738862232631454,
+      "period": 0.36642738579760875,
+      "primary_teff": 65169.75423930773,
+      "temperature_ratio": 0.07109047898794266,
+      "hot_loghefrac": -0.9514052937291407,
+      "hot_efficiency": 0.7950575560853558
+    }
+  },
+  {
+    "id": "test-122",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.29174543625685,
+      "radius_primary": 0.042010636377510895,
+      "radius_secondary": 0.2869680918663778,
+      "primary_mass": 0.49035652687181774,
+      "mass_ratio": 0.4339856514925552,
+      "period": 0.35708496624472863,
+      "primary_teff": 67574.40780602605,
+      "temperature_ratio": 0.06961513084393366,
+      "hot_loghefrac": -0.9579802222463513,
+      "hot_efficiency": 0.7995515361008224
+    }
+  },
+  {
+    "id": "test-123",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -1.0107536648885043,
+      "hot_efficiency": 0.8886907616664872
+    }
+  },
+  {
+    "id": "test-124",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 80.17829539059677,
+      "radius_primary": 0.03785905865576563,
+      "radius_secondary": 0.2875009869154249,
+      "primary_mass": 0.5092691099654575,
+      "mass_ratio": 0.48541112828861044,
+      "period": 0.3597918609502587,
+      "primary_teff": 68971.90495079597,
+      "temperature_ratio": 0.07116811308514887,
+      "hot_loghefrac": -1.0668578691037105,
+      "hot_efficiency": 0.7139274351168448
+    }
+  },
+  {
+    "id": "test-125",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 83.36022585498891,
+      "radius_primary": 0.03887549874392969,
+      "radius_secondary": 0.28878447837916554,
+      "primary_mass": 0.47516492100303637,
+      "mass_ratio": 0.4787518205124377,
+      "period": 0.3634853481091778,
+      "primary_teff": 65899.1587417485,
+      "temperature_ratio": 0.07186602480416752,
+      "hot_loghefrac": -0.8909156184695787,
+      "hot_efficiency": 0.9169832876168793
+    }
+  },
+  {
+    "id": "test-126",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.51657127522593,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.7014336715638401
+    }
+  },
+  {
+    "id": "test-127",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 83.59263969239646,
+      "radius_primary": 0.0380632025675191,
+      "radius_secondary": 0.28459454980749055,
+      "primary_mass": 0.4958536125765898,
+      "mass_ratio": 0.4538547927721198,
+      "period": 0.356237429169171,
+      "primary_teff": 65140.526148021396,
+      "temperature_ratio": 0.06922417143726564,
+      "hot_loghefrac": -0.9141624307088037,
+      "hot_efficiency": 0.7265358027115174
+    }
+  },
+  {
+    "id": "test-128",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 83.07420450562464,
+      "radius_primary": 0.041774183565778396,
+      "radius_secondary": 0.28667386777481224,
+      "primary_mass": 0.49353306182996304,
+      "mass_ratio": 0.466344253367063,
+      "period": 0.35528685612598915,
+      "primary_teff": 68601.92939398752,
+      "temperature_ratio": 0.06580484672025552,
+      "hot_loghefrac": -0.90416404320381,
+      "hot_efficiency": 0.6428104821098836
+    }
+  },
+  {
+    "id": "test-129",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04386169919482416,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6457439335848364
+    }
+  },
+  {
+    "id": "test-130",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 81.89892753466644,
+      "radius_primary": 0.03602961284643446,
+      "radius_secondary": 0.2913175955435861,
+      "primary_mass": 0.5132968012723625,
+      "mass_ratio": 0.46595531118234135,
+      "period": 0.35672222895937095,
+      "primary_teff": 65518.205934120764,
+      "temperature_ratio": 0.06793416491411353,
+      "hot_loghefrac": -1.0063324959974163,
+      "hot_efficiency": 0.715540073658557
+    }
+  },
+  {
+    "id": "test-131",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.12893228489747,
+      "radius_primary": 0.038334625870902486,
+      "radius_secondary": 0.2912057815675974,
+      "primary_mass": 0.46576208297245714,
+      "mass_ratio": 0.4837477100845153,
+      "period": 0.3708701670765747,
+      "primary_teff": 65147.31944035213,
+      "temperature_ratio": 0.07071229920497771,
+      "hot_loghefrac": -0.8860866772577417,
+      "hot_efficiency": 0.9196653355536769
+    }
+  },
+  {
+    "id": "test-132",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.2920300204050287,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6356087954972643
+    }
+  },
+  {
+    "id": "test-133",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 83.69460693218736,
+      "radius_primary": 0.043599346689154224,
+      "radius_secondary": 0.29265568090656785,
+      "primary_mass": 0.5240951505177516,
+      "mass_ratio": 0.4560095297733591,
+      "period": 0.3706469946696162,
+      "primary_teff": 67552.40018671098,
+      "temperature_ratio": 0.06852519128111491,
+      "hot_loghefrac": -1.0094597501653724,
+      "hot_efficiency": 0.8609284880655558
+    }
+  },
+  {
+    "id": "test-134",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.81600136432331,
+      "radius_primary": 0.038434289704449065,
+      "radius_secondary": 0.29204863683997917,
+      "primary_mass": 0.5314850907744685,
+      "mass_ratio": 0.4581150362107477,
+      "period": 0.36089166838069126,
+      "primary_teff": 68840.10399218107,
+      "temperature_ratio": 0.06611790436364079,
+      "hot_loghefrac": -1.0043706105990338,
+      "hot_efficiency": 0.6492883514200541
+    }
+  },
+  {
+    "id": "test-135",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.4999232813833809,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.8737632441490015
+    }
+  },
+  {
+    "id": "test-136",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 80.04347451570517,
+      "radius_primary": 0.04186206068036471,
+      "radius_secondary": 0.2828259307517476,
+      "primary_mass": 0.5055024658486608,
+      "mass_ratio": 0.4558249878822426,
+      "period": 0.3593305382725089,
+      "primary_teff": 68316.25090445972,
+      "temperature_ratio": 0.06523116762600983,
+      "hot_loghefrac": -0.9078087245312774,
+      "hot_efficiency": 0.8335911442783522
+    }
+  },
+  {
+    "id": "test-137",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.64679850308411,
+      "radius_primary": 0.03998626654049608,
+      "radius_secondary": 0.295898566168478,
+      "primary_mass": 0.485454175391735,
+      "mass_ratio": 0.4651856593804221,
+      "period": 0.37031917222818117,
+      "primary_teff": 68536.53794625588,
+      "temperature_ratio": 0.0722136448065798,
+      "hot_loghefrac": -1.056667144474018,
+      "hot_efficiency": 0.9388411175830661
+    }
+  },
+  {
+    "id": "test-138",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.4519206936174344,
+      "period": 0.364,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.611782292415511
+    }
+  },
+  {
+    "id": "test-139",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 81.20769339299345,
+      "radius_primary": 0.038508336183557396,
+      "radius_secondary": 0.28709446899170493,
+      "primary_mass": 0.5021506402432647,
+      "mass_ratio": 0.48596179655272337,
+      "period": 0.36426374539890305,
+      "primary_teff": 66934.52227973627,
+      "temperature_ratio": 0.07197180062123312,
+      "hot_loghefrac": -0.9494452341949126,
+      "hot_efficiency": 0.6765583079090688
+    }
+  },
+  {
+    "id": "test-140",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.7789562554663,
+      "radius_primary": 0.03675160116350485,
+      "radius_secondary": 0.28556562270092367,
+      "primary_mass": 0.4721367016732196,
+      "mass_ratio": 0.4716009694374781,
+      "period": 0.3556296957407799,
+      "primary_teff": 65278.5634251749,
+      "temperature_ratio": 0.07244360032100151,
+      "hot_loghefrac": -1.0472076090881726,
+      "hot_efficiency": 0.9548460823945639
+    }
+  },
+  {
+    "id": "test-141",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.3598913753533379,
+      "primary_teff": 67000.0,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.6645217514342362
+    }
+  },
+  {
+    "id": "test-142",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.12113872976806,
+      "radius_primary": 0.03991641792194336,
+      "radius_secondary": 0.29313985458038927,
+      "primary_mass": 0.469505266682062,
+      "mass_ratio": 0.45514544171414173,
+      "period": 0.36485694862749135,
+      "primary_teff": 68051.63222377356,
+      "temperature_ratio": 0.06837715625064575,
+      "hot_loghefrac": -1.0370102383136415,
+      "hot_efficiency": 0.6315015700471938
+    }
+  },
+  {
+    "id": "test-143",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 79.44876153733554,
+      "radius_primary": 0.03968228545302019,
+      "radius_secondary": 0.28970162912691855,
+      "primary_mass": 0.46385575631337284,
+      "mass_ratio": 0.47428004587579536,
+      "period": 0.35670907289333825,
+      "primary_teff": 66534.33253375902,
+      "temperature_ratio": 0.06584165538696674,
+      "hot_loghefrac": -1.0328347920596104,
+      "hot_efficiency": 0.9020317709047635
+    }
+  },
+  {
+    "id": "test-144",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 82.0,
+      "radius_primary": 0.04,
+      "radius_secondary": 0.29,
+      "primary_mass": 0.5,
+      "mass_ratio": 0.46,
+      "period": 0.364,
+      "primary_teff": 68455.15810306945,
+      "temperature_ratio": 0.069,
+      "hot_loghefrac": -0.97,
+      "hot_efficiency": 0.7806862335640015
+    }
+  },
+  {
+    "id": "test-145",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 81.13190845871515,
+      "radius_primary": 0.04076118528618035,
+      "radius_secondary": 0.28928214691906656,
+      "primary_mass": 0.47947612354090374,
+      "mass_ratio": 0.48055655192786845,
+      "period": 0.36309421055435914,
+      "primary_teff": 68019.56476848971,
+      "temperature_ratio": 0.06989364079662287,
+      "hot_loghefrac": -0.9875253381444512,
+      "hot_efficiency": 0.9949264369665058
+    }
+  },
+  {
+    "id": "test-146",
+    "partition": "test",
+    "parameters": {
+      "irradiation": true,
+      "distortion": true,
+      "hot_atmosphere": "tmap_sdO",
+      "companion_atmosphere": "ck2004",
+      "inclination": 81.85321150943585,
+      "radius_primary": 0.03851481704347319,
+      "radius_secondary": 0.2915137805323307,
+      "primary_mass": 0.49800320155824934,
+      "mass_ratio": 0.44828509108071457,
+      "period": 0.35901739074238376,
+      "primary_teff": 66955.32587619573,
+      "temperature_ratio": 0.06983975250548069,
+      "hot_loghefrac": -0.872378740483736,
+      "hot_efficiency": 0.705547951626443
+    }
+  }
+]

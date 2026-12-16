@@ -10,3 +10,7 @@ Each batch has its own parameter manifest, native curves, protected groups, seal
 | [Cousins R and SDSS u, i and z](filters-20261216/) | 40,000 | 32,000 | 8,000 | — | Same 10,000 settings and protected groups |
 
 For coverage plots, download the compressed parameter CSV and select `membership == "quota"`. The file also includes 48 supplementary blackbody curves whose TMAP partners were refused. [Parameter CSV](https://github.com/paulnord/phoebe-native-corpus/releases/download/v1.2.0-batch/parameters.csv.gz) · [Field definitions](v1.2.0-batch/PARAMETERS.md) · [Inventory](v1.2.0-batch/INVENTORY.md) · [Release and downloads](https://github.com/paulnord/phoebe-native-corpus/releases/tag/v1.2.0-batch)
+
+## Separate local experiments
+
+[Ou 5 neighborhood](ou5-local-20261216/) adds 5,103 synthetic curves for native slider samples and local interpolation checks. Exclude this neighborhood from the 10,000-system benchmark.

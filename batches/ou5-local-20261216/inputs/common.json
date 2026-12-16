@@ -1,0 +1,20 @@
+{
+  "id": "train-021",
+  "partition": "train",
+  "parameters": {
+    "irradiation": true,
+    "distortion": true,
+    "hot_atmosphere": "tmap_sdO",
+    "companion_atmosphere": "ck2004",
+    "inclination": 82.0,
+    "radius_primary": 0.04,
+    "radius_secondary": 0.29,
+    "primary_mass": 0.5,
+    "mass_ratio": 0.46,
+    "period": 0.364,
+    "primary_teff": 67000.0,
+    "temperature_ratio": 0.069,
+    "hot_loghefrac": -0.97,
+    "hot_efficiency": 0.8
+  }
+}

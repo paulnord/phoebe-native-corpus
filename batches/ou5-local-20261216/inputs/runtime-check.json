@@ -1,0 +1,129 @@
+{
+  "engine_sha256": "af9d477aa408b34d41ff16c0031ced8c09de28d373a596849c1f2b8fe347a664",
+  "indices": [
+    0,
+    1,
+    15,
+    16,
+    17,
+    25,
+    32,
+    64,
+    96,
+    128,
+    160,
+    192,
+    224,
+    233,
+    239,
+    241,
+    254,
+    256,
+    257,
+    273,
+    281,
+    288,
+    320,
+    352,
+    384,
+    416,
+    448,
+    480,
+    495,
+    511
+  ],
+  "checks": {
+    "Johnson:V": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "2MASS:H": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "2MASS:J": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "2MASS:Ks": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "Cousins:I": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "Cousins:R": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "GaiaDR3:BP": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "GaiaDR3:G": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "GaiaDR3:RP": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "INTWFC:g": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "INTWFC:i": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "INTWFC:r": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "Johnson:B": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "Johnson:J": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "Johnson:U": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "Kepler:mean": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "OGLE-IV:I": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "SDSS:g": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "SDSS:i": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "SDSS:r": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "SDSS:u": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "SDSS:z": {
+      "max_relative_error": 0.0,
+      "passed": true
+    },
+    "TESS:T": {
+      "max_relative_error": 0.0,
+      "passed": true
+    }
+  }
+}
