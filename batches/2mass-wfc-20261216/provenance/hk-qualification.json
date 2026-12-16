@@ -1,0 +1,2128 @@
+{
+  "passed": true,
+  "bands": [
+    "2MASS:H",
+    "2MASS:Ks",
+    "INTWFC:i"
+  ],
+  "checks": [
+    {
+      "group": "mb10k-r01-train_broad-hot-00002",
+      "stratum": "broad-hot/tmap_sdO",
+      "host": "cabbage",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "3e2eb8179a9588461ee5c7072ff3eeecc1d441105ad603732f37da93c5eaf6a4",
+        "2MASS:Ks": "7103bf26a5de79f0121cf4e1a541cd33e059740eda328ddf2e8100c20af9f647",
+        "INTWFC:i": "9297108ea4ac9a9cf09648c6d2590c79625afbc86c63db9a4cc8a2dd678978e0"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00002",
+      "stratum": "broad-hot/tmap_sdO",
+      "host": "ada",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "3e2eb8179a9588461ee5c7072ff3eeecc1d441105ad603732f37da93c5eaf6a4",
+        "2MASS:Ks": "7103bf26a5de79f0121cf4e1a541cd33e059740eda328ddf2e8100c20af9f647",
+        "INTWFC:i": "9297108ea4ac9a9cf09648c6d2590c79625afbc86c63db9a4cc8a2dd678978e0"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00002",
+      "stratum": "broad-hot/tmap_sdO",
+      "host": "boole",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "3e2eb8179a9588461ee5c7072ff3eeecc1d441105ad603732f37da93c5eaf6a4",
+        "2MASS:Ks": "7103bf26a5de79f0121cf4e1a541cd33e059740eda328ddf2e8100c20af9f647",
+        "INTWFC:i": "9297108ea4ac9a9cf09648c6d2590c79625afbc86c63db9a4cc8a2dd678978e0"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00002",
+      "stratum": "broad-hot/tmap_sdO",
+      "host": "somerville",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "3e2eb8179a9588461ee5c7072ff3eeecc1d441105ad603732f37da93c5eaf6a4",
+        "2MASS:Ks": "7103bf26a5de79f0121cf4e1a541cd33e059740eda328ddf2e8100c20af9f647",
+        "INTWFC:i": "9297108ea4ac9a9cf09648c6d2590c79625afbc86c63db9a4cc8a2dd678978e0"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00008",
+      "stratum": "broad-hot/blackbody",
+      "host": "cabbage",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "270ff903ee00f9a9fdf801a124826d772391ff563e7da566756501ecbfeddaaa",
+        "2MASS:Ks": "93e926eea8505fbd1b123b27fa782ef797fd8381096416cf50bf7927026f179f",
+        "INTWFC:i": "5031d3f020519dc3cbbd27133d35e8f44a23fa80682de2854294afa7c14d8b64"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00008",
+      "stratum": "broad-hot/blackbody",
+      "host": "ada",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "270ff903ee00f9a9fdf801a124826d772391ff563e7da566756501ecbfeddaaa",
+        "2MASS:Ks": "93e926eea8505fbd1b123b27fa782ef797fd8381096416cf50bf7927026f179f",
+        "INTWFC:i": "5031d3f020519dc3cbbd27133d35e8f44a23fa80682de2854294afa7c14d8b64"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00008",
+      "stratum": "broad-hot/blackbody",
+      "host": "boole",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "270ff903ee00f9a9fdf801a124826d772391ff563e7da566756501ecbfeddaaa",
+        "2MASS:Ks": "93e926eea8505fbd1b123b27fa782ef797fd8381096416cf50bf7927026f179f",
+        "INTWFC:i": "5031d3f020519dc3cbbd27133d35e8f44a23fa80682de2854294afa7c14d8b64"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00008",
+      "stratum": "broad-hot/blackbody",
+      "host": "somerville",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "270ff903ee00f9a9fdf801a124826d772391ff563e7da566756501ecbfeddaaa",
+        "2MASS:Ks": "93e926eea8505fbd1b123b27fa782ef797fd8381096416cf50bf7927026f179f",
+        "INTWFC:i": "5031d3f020519dc3cbbd27133d35e8f44a23fa80682de2854294afa7c14d8b64"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_broad-contact-00000",
+      "stratum": "broad-contact/ordinary",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "92ae68e50945ebd3eb3d196d822a34b54d1bd77f3d03c3ee976902f850af14c0",
+        "2MASS:Ks": "326e780df12efe7094969baa49ef08f51ee7ccd7407d4e9defadf84418564bb3",
+        "INTWFC:i": "1a6c2dc86161b656569e8cf1de3b7215d9b33e41773da30f87ad44236d644566"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_broad-contact-00000",
+      "stratum": "broad-contact/ordinary",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "92ae68e50945ebd3eb3d196d822a34b54d1bd77f3d03c3ee976902f850af14c0",
+        "2MASS:Ks": "326e780df12efe7094969baa49ef08f51ee7ccd7407d4e9defadf84418564bb3",
+        "INTWFC:i": "1a6c2dc86161b656569e8cf1de3b7215d9b33e41773da30f87ad44236d644566"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_broad-contact-00000",
+      "stratum": "broad-contact/ordinary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "92ae68e50945ebd3eb3d196d822a34b54d1bd77f3d03c3ee976902f850af14c0",
+        "2MASS:Ks": "326e780df12efe7094969baa49ef08f51ee7ccd7407d4e9defadf84418564bb3",
+        "INTWFC:i": "1a6c2dc86161b656569e8cf1de3b7215d9b33e41773da30f87ad44236d644566"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_broad-contact-00000",
+      "stratum": "broad-contact/ordinary",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "92ae68e50945ebd3eb3d196d822a34b54d1bd77f3d03c3ee976902f850af14c0",
+        "2MASS:Ks": "326e780df12efe7094969baa49ef08f51ee7ccd7407d4e9defadf84418564bb3",
+        "INTWFC:i": "1a6c2dc86161b656569e8cf1de3b7215d9b33e41773da30f87ad44236d644566"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_broad-detached-00002",
+      "stratum": "broad-detached/ordinary",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "96d1bf2a845218631679f214641fdfdffa30ca61d8ded5e6586bb06ed131b8f7",
+        "2MASS:Ks": "b1d7d5c9083b1b881afc4e8c02e5076afa362e33026e8956fd6444bc4ad55d4f",
+        "INTWFC:i": "6116b7432e32d3f03e3e6cf3d36fe6d134deb66bfa4cf4dec8b688d3c4871614"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_broad-detached-00002",
+      "stratum": "broad-detached/ordinary",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "96d1bf2a845218631679f214641fdfdffa30ca61d8ded5e6586bb06ed131b8f7",
+        "2MASS:Ks": "b1d7d5c9083b1b881afc4e8c02e5076afa362e33026e8956fd6444bc4ad55d4f",
+        "INTWFC:i": "6116b7432e32d3f03e3e6cf3d36fe6d134deb66bfa4cf4dec8b688d3c4871614"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_broad-detached-00002",
+      "stratum": "broad-detached/ordinary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "96d1bf2a845218631679f214641fdfdffa30ca61d8ded5e6586bb06ed131b8f7",
+        "2MASS:Ks": "b1d7d5c9083b1b881afc4e8c02e5076afa362e33026e8956fd6444bc4ad55d4f",
+        "INTWFC:i": "6116b7432e32d3f03e3e6cf3d36fe6d134deb66bfa4cf4dec8b688d3c4871614"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_broad-detached-00002",
+      "stratum": "broad-detached/ordinary",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "96d1bf2a845218631679f214641fdfdffa30ca61d8ded5e6586bb06ed131b8f7",
+        "2MASS:Ks": "b1d7d5c9083b1b881afc4e8c02e5076afa362e33026e8956fd6444bc4ad55d4f",
+        "INTWFC:i": "6116b7432e32d3f03e3e6cf3d36fe6d134deb66bfa4cf4dec8b688d3c4871614"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-primary-00000",
+      "stratum": "broad-semi-primary/ordinary",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "0d28e78836557b0e6eb119e987fe09ba6638276e9cc1b85400d7753326051888",
+        "2MASS:Ks": "d1a2d88e512109e02540be645c2a271df9633095edb62e6fcc168912cde6e14e",
+        "INTWFC:i": "ea61aa7122d35e98c056c95d54d9afe050b4cdf6b52b2bb0f1bc1a7f1946b5f1"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-primary-00000",
+      "stratum": "broad-semi-primary/ordinary",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "0d28e78836557b0e6eb119e987fe09ba6638276e9cc1b85400d7753326051888",
+        "2MASS:Ks": "d1a2d88e512109e02540be645c2a271df9633095edb62e6fcc168912cde6e14e",
+        "INTWFC:i": "ea61aa7122d35e98c056c95d54d9afe050b4cdf6b52b2bb0f1bc1a7f1946b5f1"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-primary-00000",
+      "stratum": "broad-semi-primary/ordinary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "0d28e78836557b0e6eb119e987fe09ba6638276e9cc1b85400d7753326051888",
+        "2MASS:Ks": "d1a2d88e512109e02540be645c2a271df9633095edb62e6fcc168912cde6e14e",
+        "INTWFC:i": "ea61aa7122d35e98c056c95d54d9afe050b4cdf6b52b2bb0f1bc1a7f1946b5f1"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-primary-00000",
+      "stratum": "broad-semi-primary/ordinary",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "0d28e78836557b0e6eb119e987fe09ba6638276e9cc1b85400d7753326051888",
+        "2MASS:Ks": "d1a2d88e512109e02540be645c2a271df9633095edb62e6fcc168912cde6e14e",
+        "INTWFC:i": "ea61aa7122d35e98c056c95d54d9afe050b4cdf6b52b2bb0f1bc1a7f1946b5f1"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-secondary-00000",
+      "stratum": "broad-semi-secondary/ordinary",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "28a69e5c7eafbdeb0ebe8ff05200e2be1e78aff40a543ccbc2fd4446dd123c45",
+        "2MASS:Ks": "33a034c3e28c9e7ecfc5b378ba0aefaa1613b5ae16ed2ecf64fd4d8c5ac9fada",
+        "INTWFC:i": "9b0ce2abe5176eda1c0a39c14df864fdcda5cb8b03ea6fdd9d1fefc34031d7a2"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-secondary-00000",
+      "stratum": "broad-semi-secondary/ordinary",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "28a69e5c7eafbdeb0ebe8ff05200e2be1e78aff40a543ccbc2fd4446dd123c45",
+        "2MASS:Ks": "33a034c3e28c9e7ecfc5b378ba0aefaa1613b5ae16ed2ecf64fd4d8c5ac9fada",
+        "INTWFC:i": "9b0ce2abe5176eda1c0a39c14df864fdcda5cb8b03ea6fdd9d1fefc34031d7a2"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-secondary-00000",
+      "stratum": "broad-semi-secondary/ordinary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "28a69e5c7eafbdeb0ebe8ff05200e2be1e78aff40a543ccbc2fd4446dd123c45",
+        "2MASS:Ks": "33a034c3e28c9e7ecfc5b378ba0aefaa1613b5ae16ed2ecf64fd4d8c5ac9fada",
+        "INTWFC:i": "9b0ce2abe5176eda1c0a39c14df864fdcda5cb8b03ea6fdd9d1fefc34031d7a2"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_broad-semi-secondary-00000",
+      "stratum": "broad-semi-secondary/ordinary",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "28a69e5c7eafbdeb0ebe8ff05200e2be1e78aff40a543ccbc2fd4446dd123c45",
+        "2MASS:Ks": "33a034c3e28c9e7ecfc5b378ba0aefaa1613b5ae16ed2ecf64fd4d8c5ac9fada",
+        "INTWFC:i": "9b0ce2abe5176eda1c0a39c14df864fdcda5cb8b03ea6fdd9d1fefc34031d7a2"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_eccentric-grazing-00002",
+      "stratum": "eccentric-grazing/ordinary",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "1691b3f8fc60e7d9cf27db255d8b8fd4dd2f3d2c973ae0d48e9082b46eda65b4",
+        "2MASS:Ks": "5ba4877833ae2717cc4b1211110fe9dd8eb1cfd6164434ec95c78e44b74f4acc",
+        "INTWFC:i": "b7a474288dff2a273d212a517aa10a717add7ac8bc67f8b4cdaf2042db0615c5"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_eccentric-grazing-00002",
+      "stratum": "eccentric-grazing/ordinary",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "1691b3f8fc60e7d9cf27db255d8b8fd4dd2f3d2c973ae0d48e9082b46eda65b4",
+        "2MASS:Ks": "5ba4877833ae2717cc4b1211110fe9dd8eb1cfd6164434ec95c78e44b74f4acc",
+        "INTWFC:i": "b7a474288dff2a273d212a517aa10a717add7ac8bc67f8b4cdaf2042db0615c5"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_eccentric-grazing-00002",
+      "stratum": "eccentric-grazing/ordinary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "1691b3f8fc60e7d9cf27db255d8b8fd4dd2f3d2c973ae0d48e9082b46eda65b4",
+        "2MASS:Ks": "5ba4877833ae2717cc4b1211110fe9dd8eb1cfd6164434ec95c78e44b74f4acc",
+        "INTWFC:i": "b7a474288dff2a273d212a517aa10a717add7ac8bc67f8b4cdaf2042db0615c5"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_eccentric-grazing-00002",
+      "stratum": "eccentric-grazing/ordinary",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "1691b3f8fc60e7d9cf27db255d8b8fd4dd2f3d2c973ae0d48e9082b46eda65b4",
+        "2MASS:Ks": "5ba4877833ae2717cc4b1211110fe9dd8eb1cfd6164434ec95c78e44b74f4acc",
+        "INTWFC:i": "b7a474288dff2a273d212a517aa10a717add7ac8bc67f8b4cdaf2042db0615c5"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00000",
+      "stratum": "m31-overlap/tmap_sdO",
+      "host": "cabbage",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "718cd29497567cb1cb95b5a49b11b117ea9366dc85be37739fae91d5b7c83421",
+        "2MASS:Ks": "934846397f8401ea5c624ec9d68f3d7140589f658030f8aba142bbf2f531f5b7",
+        "INTWFC:i": "0af5018cacc76a687805952f5d365c5075bc2de8552dde77cd24c05e2b5d9651"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00000",
+      "stratum": "m31-overlap/tmap_sdO",
+      "host": "ada",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "718cd29497567cb1cb95b5a49b11b117ea9366dc85be37739fae91d5b7c83421",
+        "2MASS:Ks": "934846397f8401ea5c624ec9d68f3d7140589f658030f8aba142bbf2f531f5b7",
+        "INTWFC:i": "0af5018cacc76a687805952f5d365c5075bc2de8552dde77cd24c05e2b5d9651"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00000",
+      "stratum": "m31-overlap/tmap_sdO",
+      "host": "boole",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "718cd29497567cb1cb95b5a49b11b117ea9366dc85be37739fae91d5b7c83421",
+        "2MASS:Ks": "934846397f8401ea5c624ec9d68f3d7140589f658030f8aba142bbf2f531f5b7",
+        "INTWFC:i": "0af5018cacc76a687805952f5d365c5075bc2de8552dde77cd24c05e2b5d9651"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00000",
+      "stratum": "m31-overlap/tmap_sdO",
+      "host": "somerville",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "718cd29497567cb1cb95b5a49b11b117ea9366dc85be37739fae91d5b7c83421",
+        "2MASS:Ks": "934846397f8401ea5c624ec9d68f3d7140589f658030f8aba142bbf2f531f5b7",
+        "INTWFC:i": "0af5018cacc76a687805952f5d365c5075bc2de8552dde77cd24c05e2b5d9651"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00001",
+      "stratum": "m31-overlap/blackbody",
+      "host": "cabbage",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "cdcc7bee44c865adf255b9eba4172b0917802c4d416381b26eadded6526960ea",
+        "2MASS:Ks": "37b62c4eb3f2e1ce336113605346f541deb10e13e48304f949d8d678b2ba4832",
+        "INTWFC:i": "609ae485c4b2c28cd502e54c29ae0cd631b5f5d50f7317b196cd35ceccea1aa8"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00001",
+      "stratum": "m31-overlap/blackbody",
+      "host": "ada",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "cdcc7bee44c865adf255b9eba4172b0917802c4d416381b26eadded6526960ea",
+        "2MASS:Ks": "37b62c4eb3f2e1ce336113605346f541deb10e13e48304f949d8d678b2ba4832",
+        "INTWFC:i": "609ae485c4b2c28cd502e54c29ae0cd631b5f5d50f7317b196cd35ceccea1aa8"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00001",
+      "stratum": "m31-overlap/blackbody",
+      "host": "boole",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "cdcc7bee44c865adf255b9eba4172b0917802c4d416381b26eadded6526960ea",
+        "2MASS:Ks": "37b62c4eb3f2e1ce336113605346f541deb10e13e48304f949d8d678b2ba4832",
+        "INTWFC:i": "609ae485c4b2c28cd502e54c29ae0cd631b5f5d50f7317b196cd35ceccea1aa8"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00001",
+      "stratum": "m31-overlap/blackbody",
+      "host": "somerville",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "cdcc7bee44c865adf255b9eba4172b0917802c4d416381b26eadded6526960ea",
+        "2MASS:Ks": "37b62c4eb3f2e1ce336113605346f541deb10e13e48304f949d8d678b2ba4832",
+        "INTWFC:i": "609ae485c4b2c28cd502e54c29ae0cd631b5f5d50f7317b196cd35ceccea1aa8"
+      },
+      "ok": true,
+      "max_relative_error_vs_cabbage": {
+        "2MASS:H": 0.0,
+        "2MASS:Ks": 0.0,
+        "INTWFC:i": 0.0
+      }
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-00358",
+      "stratum": "broad-hot/tmap_sdO/cool-companion",
+      "host": "cabbage",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "3254ec0a15b18d43be77c0bb5d7a5d28a3dc26107bc412256e3ed66cefb3abb1",
+        "2MASS:Ks": "431142b5076140220aab0ce42e404635e588f449571d1a3610d8f365b80317b6",
+        "INTWFC:i": "bce202ff688ad3aa79360fd63d8ebf4bc8eb814acc28ef85ce6ee5e2d8c9967d"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-hot-01283",
+      "stratum": "broad-hot/tmap_sdO/cool-primary",
+      "host": "ada",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "726b7f112589aa0f23e2c682078b5310fcbea28ee6f3761c9cdc58b5ebaf9b44",
+        "2MASS:Ks": "31eb623a9f77ed43f773ddb1a82e01f214a07d2982aed05404969dfe977abd6f",
+        "INTWFC:i": "655863455153b286f3d43a854cd32f80602e4bb0f35ad3357be13b73d345dd8a"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-hot-02241",
+      "stratum": "broad-hot/tmap_sdO/hot-primary",
+      "host": "boole",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "3c6cd7ca706b62a20ff5866d65f24aacec4deaea4ac5752bf2b0e2f6418b1298",
+        "2MASS:Ks": "e69e6802f5cb01f53269ba233a79c6d1258cb56b76a51875f56f6f029b37355b",
+        "INTWFC:i": "0f5b6d0a45d3442a53528a83358ac7be7efc5f246f876bc0d0b507ff5482a60e"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-hot-01123",
+      "stratum": "broad-hot/tmap_sdO/high-eccentricity",
+      "host": "somerville",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "451a2a389d0c1df7dfc7db11a569677697264e670ae6a3ff0ae45e1af774296c",
+        "2MASS:Ks": "155505ee8e7d834e627ea8b1b25cb4b31114737aee7b0d201b2fbb5286106bfc",
+        "INTWFC:i": "7a47c2436dc336b8db3849c6eefbeb25d3f22021d651298fb49e4681eb97842a"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-hot-01664",
+      "stratum": "broad-hot/tmap_sdO/hot-companion",
+      "host": "cabbage",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "44a38ce1d3bb116084ecbb2c9ef7d5aa6b8c64d79b6b12ad6c1a4d0400b03331",
+        "2MASS:Ks": "b2c1279b71f0d067a1e2d4e305b109415ac08c7232af34e40ec24160586a889f",
+        "INTWFC:i": "3832bea9b66c70a40440800f30edf68e390a0eb7c04fc7e61fe9bc8cd8e09dd0"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-hot-01859",
+      "stratum": "broad-hot/tmap_sdO/heated",
+      "host": "ada",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "1b0c6b47986720bb32d118618cefab83015b1e46a49abbec99fcf6c4c6329b40",
+        "2MASS:Ks": "793b678179bd0b58f2fa2a91b2f170f8bdcc12bc97cd3800cb0a8f766d52b664",
+        "INTWFC:i": "8957c42dcd1851caf294d00e72d3b497aa451ff7ea8050fb4ca95313ef8af83c"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-hot-01498",
+      "stratum": "broad-hot/tmap_sdO/min-logHe",
+      "host": "boole",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "29e7a8a81aca4ac161a3cfc9c65130ff7b82425522fe66fca3df6b1608d00ba3",
+        "2MASS:Ks": "07c12f6b6c5f4d8ccb2800e147f14888fd48192f781e238b22b1abc346c39466",
+        "INTWFC:i": "f6c446822a4cf1b5d2bf86b3405e48a23df2fa41b5cac1bda58a8c505c4f762f"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-hot-01241",
+      "stratum": "broad-hot/tmap_sdO/max-logHe",
+      "host": "somerville",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "e8e203370f5d0e1c9adf8b7fc338357385ca29efd0a3fea722ff6a6e1967a3c7",
+        "2MASS:Ks": "03c5fe78516336ec8f2c9d6e3f043030f67931e1cd723f3bbe8c694ccbf06095",
+        "INTWFC:i": "29834840da73d39227b57fe160fedb482491c109032abe7409786193bf769c41"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-hot-01782",
+      "stratum": "broad-hot/blackbody/cool-companion",
+      "host": "cabbage",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "3aafe02e0369badf64e3c4223ac10811cd4af070e3e5d559b83cc3f007660f52",
+        "2MASS:Ks": "7b663f35a28a2da8ead1ff2a615ec90312743da71d992c21b3c8e61c93e8b5c3",
+        "INTWFC:i": "9442ffe002cbfd7732316a328da1320e55d71c2f69c96cfaa10d62edd1552955"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-hot-01838",
+      "stratum": "broad-hot/blackbody/cool-primary",
+      "host": "ada",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "8608e3b8a753ddc67a7f5924eb1be95564ee1125d28653f77b86f4a2ce59bed3",
+        "2MASS:Ks": "ed519cadbe335880ec9ffa1b7fa68057b4792e1bee41cbdf8ce0ca209f1c33b9",
+        "INTWFC:i": "3f74ad1fa3b3f57625ddd87108a048c2fcf0f8337ca9c6072b68e6ed7f415f5b"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-r01-train_broad-hot-01286",
+      "stratum": "broad-hot/blackbody/hot-primary",
+      "host": "boole",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "39f1086ecfa7df2ff61edc078092c16acf9eb70bfe1b72c63fa97aa91fb5932b",
+        "2MASS:Ks": "987accf604849eaf039be6ac6157a070d02fbcd65301207eac1235530201b13e",
+        "INTWFC:i": "57a94319f74a2dbac6d1b2d49be94028b0c42b8b2664ac3b14b6bd5b10f9052d"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-hot-01492",
+      "stratum": "broad-hot/blackbody/high-eccentricity",
+      "host": "somerville",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "5e19d6d1139058b6ff3ff6ddd6505d48981069670852948ad95b2d53665988d2",
+        "2MASS:Ks": "e296ac97a4aa859b7b8cd0d9139f3203e7b065a671dc0df9d3cee7cf0483fa29",
+        "INTWFC:i": "04bc74c41af01e5a27b3154ad2945d5ac8aea400e73a62ada421b2ec4eb60b73"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-hot-01983",
+      "stratum": "broad-hot/blackbody/hot-companion",
+      "host": "cabbage",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "db141c9326b1b775d6916e3aa00c6902e5e3a7a2fa773f12804dc3448024ee9b",
+        "2MASS:Ks": "62b770a5022ab63d0ad90be87d530ffab0977e80fbce742cf9cd4c9fe4b0e6d2",
+        "INTWFC:i": "362b0e1dc356958aafd3bf1481a87401c5311387fcdf7c77ee2cc2eea3997b52"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-hot-02243",
+      "stratum": "broad-hot/blackbody/heated",
+      "host": "ada",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "d1a415929a17f85161a904eaa79a16ed4ab290e8fea1235e0192a166181cc5b5",
+        "2MASS:Ks": "3a4f803430fdf3ce5d7e62e5d89489f078fa7382c59cc334853f03f78e32cc97",
+        "INTWFC:i": "9a2cd918e2615091360b2ac49bdfd00fc4d0cc632781a9b63d6ed9977dfec793"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-hot-00427",
+      "stratum": "broad-hot/blackbody/min-logHe",
+      "host": "boole",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "2c8d4bfb26e4801b99e06e691218a93837018bde2f429ceb769b023f3644b680",
+        "2MASS:Ks": "dc17b362a07e152e3e5d7e26ae3186d5578b401c0733109b9a4b734bcb6f2f98",
+        "INTWFC:i": "c1b811df2c67e789ce5e1383ce3916de885180b2b204d2e18be41b780562ee29"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-hot-00838",
+      "stratum": "broad-hot/blackbody/max-logHe",
+      "host": "somerville",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "a2ba0449d196fc0ef2ef2e5bd65601488c5cdde115b25a4a8e340098478ef542",
+        "2MASS:Ks": "6b789d284e19ee2b7027148dd7a729e1a7678568073e98706ec9d50c06f9585d",
+        "INTWFC:i": "f49d38fead3f97ef9bf89af3b1ea5e51eaf76aee976aaa6d71421d9e3997da24"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-contact-00066",
+      "stratum": "broad-contact/ordinary/cool-companion",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "789bad5e096bd5c34957f67e7d0782604273831f62435165565c8ce1d48c0811",
+        "2MASS:Ks": "6d7990b80916bbf0a61f48fa9d0ae6c41c4c5fa11bf2b3806825f77d23f01e0c",
+        "INTWFC:i": "c8c15488e66520df56458c5791f19bfb9d527b4b694588b87e5b7f235304e4a7"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-contact-00722",
+      "stratum": "broad-contact/ordinary/cool-primary",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "618c1b064b0e56bc309b920de7997767faa19089875389121c696a91ff96fa23",
+        "2MASS:Ks": "3a228c41f896192dea31d795980898c129aaf87d194df61f0cf66536f36b221d",
+        "INTWFC:i": "d5ad4850d5d9a0cd6e1f3eb9b9e9203957595d907ac9bc954f468b43e71b69d1"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-contact-00317",
+      "stratum": "broad-contact/ordinary/hot-primary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "ba8546880875dd8e58b5aa4fdad8c3fa9b46824f487038d03587f993a29bcd94",
+        "2MASS:Ks": "1648a43f44b77394246ded17be3acd53f6340b37181f909c9a6cdfbcc0159867",
+        "INTWFC:i": "9cd5126d1f940f9ce4e96e5e9dfe72d5ccd1ebf42ac64e448ff839fbf9ef41f9"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-contact-01397",
+      "stratum": "broad-contact/ordinary/hot-companion",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "df3e05438fb4bcb58c2a00dfa5f0b6d75f99f3426b6a254b08a36e0f10c1a289",
+        "2MASS:Ks": "f3a23a273b1a7d3f7cd292d55e866b7b7130f4d43033d0563055abad56a8f72e",
+        "INTWFC:i": "df0980920397de628b7c7ebd5b433c4ea9d78fcd0d1df3856c1b74b06f0eb175"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-detached-00033",
+      "stratum": "broad-detached/ordinary/cool-companion",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "1f75a340d36de26f6af1668fc8181dbd98dbb31e38c5979369d4dd684757ebce",
+        "2MASS:Ks": "3a5e093c232f36096cb9fff57ef643dc54072bdae65ed55cdbcf28708689f7eb",
+        "INTWFC:i": "d075992da20ec42247c98e777fc90f8cae8cac051ff58f160e3925c61e8ee65a"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-detached-01876",
+      "stratum": "broad-detached/ordinary/cool-primary",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "6f00862e4f4a778ed5dde351ec254566af73a71d9aca55afbbde87b1018cb293",
+        "2MASS:Ks": "1bd1794e66cc9d1c85ff19fb7bc8e35c69578e7d1aed5aca498b496806a9b5a3",
+        "INTWFC:i": "acad83be89fed15c5a0f0dfa4c681dc3b23e80e722470d8020a5d685403f57fc"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-detached-00131",
+      "stratum": "broad-detached/ordinary/hot-primary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "5e1154bf8a68749db99321c067d2ec175e533f56d60fba99269e7f4d75c0ddfc",
+        "2MASS:Ks": "347944d85714dd870453360d657858ee6d31b365c38f2c4734c4b47da20fb90c",
+        "INTWFC:i": "7f5811e47d3e7bd50a90e134759420f79d9ebef3d6f9f10c99e7e37f1c8897c9"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-detached-01883",
+      "stratum": "broad-detached/ordinary/high-eccentricity",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "fcfea8a8a130efde34f30c2d75958c6ec223be371c45f46f7fa4b5162c3ce3b6",
+        "2MASS:Ks": "65e64782de7d50ad9fc1d7b04e6139a511351466b7b68251eee0d31003042005",
+        "INTWFC:i": "c2a1a973f62a2c3fad5a167e6b9d81b0d5a1c3fa5bc45dbc8623835f53faf85d"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-detached-00810",
+      "stratum": "broad-detached/ordinary/hot-companion",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "5c7e360e0ea186f84e1bf5e4796131ffed31f0fdd5f14bb5f6fad659a0a6298b",
+        "2MASS:Ks": "31d3b473e96c67f8c1470e1b97e9c6363b135f8295e199c620bb928b2f0c116c",
+        "INTWFC:i": "7c644599846ad7ed45686d68c5dc43f4f462bed9c0ff578525862436ccfb624a"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-semi-primary-00152",
+      "stratum": "broad-semi-primary/ordinary/cool-companion",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "d5eafa9f0dfb931d4bd02d54e1617c67516dc9817b7fa155a84f164a1b844e64",
+        "2MASS:Ks": "8e82502ff68c39ac2663af43b33959ba6e1922aeac739c43ce2b4677124ad004",
+        "INTWFC:i": "0799882bdb33c6a5d54791d08e89c9a2f1bf8c2d78427e549329a7548b36a0c5"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-semi-primary-00735",
+      "stratum": "broad-semi-primary/ordinary/cool-primary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "d26f779b6201ee4a98c30173f347f4240e195ce77d7308188ecdf65a7b01c11f",
+        "2MASS:Ks": "1350cd595700306149984f3dc24ae8ff6919ef7c653d2719689aca66e0cd69d6",
+        "INTWFC:i": "acca3fbefcaa6a169dc8df6b32890dc69116e37ff71f6c00cc9e1548d8fe752e"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-semi-primary-01193",
+      "stratum": "broad-semi-primary/ordinary/hot-primary",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "1115a8038182ed25217e621c2bd930329dd05261dfc706dc308d05da539a0208",
+        "2MASS:Ks": "5a1441f030e196c59065af9fa21b0143c1e79cf91a2d4c3589eead80713ad00c",
+        "INTWFC:i": "811e21b0742eb5e0ea2744b3fc98d0a90d0cac182fab6d79a009fafeb1b8c69a"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-semi-primary-01395",
+      "stratum": "broad-semi-primary/ordinary/hot-companion",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "82e10c792fef82dd419cd96be07187015acc96224876454f35e8d5227ccb3f2b",
+        "2MASS:Ks": "10993c522dea02a254406e2637b754fbe17f282388578382a320a997a65fa6d7",
+        "INTWFC:i": "599cace85c0da5114a4b944fe32980f1df3f3dbd46ae92ff8c551fdab41a7a49"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-semi-secondary-00100",
+      "stratum": "broad-semi-secondary/ordinary/cool-companion",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "65a641fc34652961fd64c853324f6489847ae4b02cb79192fc60c6bba216296f",
+        "2MASS:Ks": "ec987d7a82a2778f5e90a55b3711bbf0930636819516aedcb1f2d07cb6f5f476",
+        "INTWFC:i": "667d4f0b1c3dc67cc6bdd71ebd541d836345097774b95ff3192492c62d94071c"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-semi-secondary-00173",
+      "stratum": "broad-semi-secondary/ordinary/cool-primary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "39e991e67b7da6afff0890d32bd3910773e656a08bbe34c9ac608a6a7766db67",
+        "2MASS:Ks": "3d430473526520fbc5eade148f25e10664c7fc96a2b378ad56a87089dd84cdc0",
+        "INTWFC:i": "dc26456068f2ffd38e7fc1ecb4fa8170eaf60b0fad8ca8a207b9bfc380ebb73d"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-semi-secondary-00787",
+      "stratum": "broad-semi-secondary/ordinary/hot-primary",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "88bcf040f2939f73fe75cac5983ce0f5674b11cbdd224b6551ab5f9094e5c448",
+        "2MASS:Ks": "0be08acba3d6fb0f83d3155184a846b40176cad98a0a8526c9c11050b787f004",
+        "INTWFC:i": "72d7902f4623cf89e701048547785fde47a494304e14141a5c79cbae09cc0215"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_broad-semi-secondary-00960",
+      "stratum": "broad-semi-secondary/ordinary/hot-companion",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "9bf7f71ae01bb2d0f4f1f0bef2670089abb9561b4c64d6d95d6168bc8fb5a2ed",
+        "2MASS:Ks": "4817408cb82bd7b9cf85c8b30f706e7bbe35ff6ca7c1f6d2cc55dd73b9a0eba3",
+        "INTWFC:i": "1113eae68db101e0bc13155fac56cb0b9a744a544078870135615012b819528d"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_eccentric-grazing-00513",
+      "stratum": "eccentric-grazing/ordinary/cool-companion",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "eaca0374bdaad3c85931c357d77dbd51a0263abff84de503d232a256ed6997db",
+        "2MASS:Ks": "181bd56c7b61ca64300e5d449715efa4b6460a1e1c8cf0947e0ab7907c2a37ef",
+        "INTWFC:i": "ea388555ae88af0b2b34669f0cbfa91dfeeb6af25b19054923aae3ea1dea44a7"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_eccentric-grazing-00936",
+      "stratum": "eccentric-grazing/ordinary/cool-primary",
+      "host": "boole",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "91e8627fee895f54fd03e52e1a48476859ea07233a7c409a955842fe2c7ff7e0",
+        "2MASS:Ks": "a4f95e1e5e780545af3145b1703d4f38c1753a4446711f686797befe6e5c7f88",
+        "INTWFC:i": "81b876ffdca95e0bf02df4b21a838a0d32a8ada8bdcce38f2e4f728703ef8181"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_eccentric-grazing-00030",
+      "stratum": "eccentric-grazing/ordinary/hot-primary",
+      "host": "somerville",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "594b265187c54d52badbcbf46211b4ac8f61037d3183d9a2ddd3141f43927176",
+        "2MASS:Ks": "14b7cbd586d0166be5c74fac1545bbe119622095b38902b8166e0c5d4b0e65c7",
+        "INTWFC:i": "4aedcda39d1e820b1f28a05265af933ae6987abff5432e1fad84aed829483d1e"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_eccentric-grazing-00450",
+      "stratum": "eccentric-grazing/ordinary/high-eccentricity",
+      "host": "cabbage",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "83f98a16773d691b2a9629375094ba5e69bbc0eb65c42d3c1359d4eb3a0c8067",
+        "2MASS:Ks": "11cf229f290832cfb8e0ca5cb6e12345dbe81f331d66b0fea85f933b22f3c794",
+        "INTWFC:i": "6af9a52ef330868be24dd1dc296a85355a354612dd7c9703c1c88055af4695ee"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_eccentric-grazing-01404",
+      "stratum": "eccentric-grazing/ordinary/hot-companion",
+      "host": "ada",
+      "atmospheres": [
+        "ck2004",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "fa931d53c5184ed92a7118d7fc1bdf147d9a0f03bd851ee59968fe550fd7c9c1",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "bd8fd19ad8cf1ec4d3f0125e4b35941af2b4f077f88e810c4824dffcf35d3cc4"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "455d70deda88cec0916ca6ca3433af1ee36c621a4a1d3b1370f50475a3f8c186",
+        "2MASS:Ks": "ef988f1506523b43b634bb99a023571e9abf2cbcd58baf15e9e3a3dfeb39d33d",
+        "INTWFC:i": "facddb6eede05f7d7005da7d374bb4dbff34b1b51458f9c82b0e59f6569c10e5"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_m31-overlap-01049",
+      "stratum": "m31-overlap/tmap_sdO/cool-companion",
+      "host": "boole",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "a17508eaf94f41ceab2a9534cce2c0d5e18a5db56bb133edbb8526ffd9511d3a",
+        "2MASS:Ks": "a6760907593905ba3e4dbac38c780bd10fea8785bdc0daa4e0369cca4f96cba3",
+        "INTWFC:i": "30d69201b895f8d541659decf75172275c9127b3c3d994503b358e761db44ab9"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00542",
+      "stratum": "m31-overlap/tmap_sdO/cool-primary",
+      "host": "somerville",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "c8180e2ab15a75f306615c5bed80eabdcc2783a171dd1eb256c785d6f842df43",
+        "2MASS:Ks": "c85b1f421e86dd50b39db663853b61b94da8f98e702c2e5456681a4a07ae5675",
+        "INTWFC:i": "643bacabcdc4ac98eaee62cc0a3c059e59726b681b89dbcabca7d4aff976002b"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00146",
+      "stratum": "m31-overlap/tmap_sdO/hot-primary",
+      "host": "cabbage",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "ada845c974509deff56308d97377922ed22372847a5b4e092c713294bd6cf27f",
+        "2MASS:Ks": "5d064a320512732eb49a5e531c9f957339995e0d539115536406150781694694",
+        "INTWFC:i": "2b97f81dab2c7855d847880ac19bba4be9a2c6067e782e4cb6b6ba29cc05ea89"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00187",
+      "stratum": "m31-overlap/tmap_sdO/hot-companion",
+      "host": "ada",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "e8504e2ff44f49fc7ca877c3b043f6751791bd4f018cef209a9957f451ba459a",
+        "2MASS:Ks": "10a8ccf2b006a2e0c18a653b8a6e6e0ef18843db4c0bb12ef2e7049f36a63867",
+        "INTWFC:i": "939136067e6b26062f169e374331c14ce9a77332cf83ac564525de2cb6cdb81b"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_m31-overlap-01220",
+      "stratum": "m31-overlap/tmap_sdO/heated",
+      "host": "boole",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "1c9b2a0a40338ff1fc7594565cc33dbdce92292a8bb427aba8cfd169b2da926f",
+        "2MASS:Ks": "b4b173c21620b3aa8fb745be01fb76c7a91e25dadc72cdb6aab25521a7e7ef96",
+        "INTWFC:i": "38ffe369741830cf729aee95d57642db1b61605d5023fe60bbb9dc7ccf7c2b7d"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00209",
+      "stratum": "m31-overlap/tmap_sdO/min-logHe",
+      "host": "somerville",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "dadb10d653c4cf66d0fc69ac2149b3632aa8bcbeed5d8f01d8e0d145b2d650e0",
+        "2MASS:Ks": "9d5fe6065fba3b071cdaf8c12692985663d1a9ddbd45e69a1c8cb7dd1edb4b93",
+        "INTWFC:i": "7e391a268df3e52cdb63d85738756e7fc796fb88f025ee03fd8ecaf544496e4e"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_m31-overlap-01124",
+      "stratum": "m31-overlap/tmap_sdO/max-logHe",
+      "host": "cabbage",
+      "atmospheres": [
+        "tmap_sdO",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "6db6f1671fe28e4000c1b126f4e1edaa49dde89d6ae475e708a463bfe4673cf2",
+        "2MASS:Ks": "4f59e25b10f3f45e79a3d83d427b534c9d42bc55ad8d9d075777936b46e4b451",
+        "INTWFC:i": "98bade33381f8b9892069d083ef5260fcb36c884d205a284be0a16909ad8bb63"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00207",
+      "stratum": "m31-overlap/blackbody/cool-companion",
+      "host": "ada",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "3c27a580b5e71f0ceae3f221cacad30a48cb94fb69e868b6794a89e17cbf95c3",
+        "2MASS:Ks": "7bd5c3602b5a190846cf1e98e52f501ef67ac3517b0c691b75db40f98578bcfa",
+        "INTWFC:i": "bc38def2794ae3a2634a04b3fd3a4725f5e0d105b4d054216a5565c64e86e806"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_m31-overlap-01092",
+      "stratum": "m31-overlap/blackbody/cool-primary",
+      "host": "boole",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "43c809b7744c0006d3f12a40263f42b02603d10682a3a3b5c50802dc31e8b2ed",
+        "2MASS:Ks": "4bc4d2ff16a73ad4cac4daf2534b7fbe6d4cd1f99f2f1271cfbd031b776fa1df",
+        "INTWFC:i": "11d540b60932c3f3c55c5062ea3a9106581cdd44e02018772ce1c602bd3229be"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_m31-overlap-01031",
+      "stratum": "m31-overlap/blackbody/hot-primary",
+      "host": "somerville",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "c3930462fd051a9693ce20628df1e31af629ab4110fdf7ae4ecbd954355b7a3e",
+        "2MASS:Ks": "9ff5caefd543c3b21b9808f6f24fa4133937e73658f8304a71c49c3391e360c1",
+        "INTWFC:i": "d16bed4047a12c27638c9e3bfd3ba4d3b594d58fad20d1b45de4ca7f2a53ec13"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00101",
+      "stratum": "m31-overlap/blackbody/hot-companion",
+      "host": "cabbage",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "70ccf3b2210e90343c99f258040cff77d9fb9e7be2653f24a88681c970a2b438",
+        "2MASS:Ks": "018697a74216c0a73db7caaef976693940855ddf8c47400d83620086b85751d7",
+        "INTWFC:i": "3f35c5c3c3849e9ae4f8842b71c60a52f56524bbaedbf55462a059c517f6c24c"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00907",
+      "stratum": "m31-overlap/blackbody/heated",
+      "host": "ada",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "44b29b47402fd22b3093f8a368b9f7ceeeac0e4775a6120c4479290a3230fa9b",
+        "2MASS:Ks": "207038e462fb751368ffb1da4096d6ec5a6afbc6d10aaabdc828020fe53bfa3b",
+        "INTWFC:i": "d851a2d0ad9ab0bc603611e61c3bbe15ae6765f3bd5cb06ca75dba729b85280e"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00689",
+      "stratum": "m31-overlap/blackbody/min-logHe",
+      "host": "boole",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "4e888a2da26a509a91fa3c6edc9ce7466894795074bba139708e0f4f6d19e451",
+        "2MASS:Ks": "4977f09f76d4fc40e21c9be1cf2bbabc8a2a2a5b9d5c0303821e8f8d7d389c55",
+        "INTWFC:i": "105133fedb219b9b111aecc659083e5741a615e4eaae07c2af03a9803160346b"
+      },
+      "ok": true
+    },
+    {
+      "group": "mb10k-train_m31-overlap-00473",
+      "stratum": "m31-overlap/blackbody/max-logHe",
+      "host": "somerville",
+      "atmospheres": [
+        "blackbody",
+        "ck2004"
+      ],
+      "sha256_table": {
+        "2MASS:H": "0eb67e7bf2645fd1046afadb8240ffaa323acc4c5e02199be790c182349e4fbc",
+        "2MASS:Ks": "10812ca42629369c8a8febf0bebe6179b695cac0db66d366946d01c99d696dcc",
+        "Bolometric:900-40000": "f26d83cffda340f3f3daeb482c0689cb4380b19abd94ac58bfda1ab1134e906e",
+        "INTWFC:i": "5ac94bd042647bdbe38cbf6ba21542de3b9224d8ce46422955795d3bd82e8540",
+        "Johnson:V": "90df54d131cd770628a6d06d7ec9c2c9206bd2b41449820f0d713610bdf0f469"
+      },
+      "sha256_flux_by_band": {
+        "2MASS:H": "df6c53778a83e5adaeef0a13fba97d126402623d9e1d0ccab24adfa70091dce6",
+        "2MASS:Ks": "aa3d2987f7294f8e4622f848b096e8956e4982341a8c05917c06a2abb8c23cb1",
+        "INTWFC:i": "4f76f9263374bc323154474d54ae4412ed31a49af547a225492eda29a72c5fad"
+      },
+      "ok": true
+    }
+  ],
+  "common": 9,
+  "stress": 52
+}

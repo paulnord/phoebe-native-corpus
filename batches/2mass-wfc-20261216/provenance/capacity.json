@@ -1,0 +1,30 @@
+{
+  "cabbage": {
+    "cpu": 32,
+    "available_gib": 116.26954650878906,
+    "load": 2.087890625,
+    "workers": 21,
+    "local_ou5_workers": 4
+  },
+  "ada": {
+    "cpu": 32,
+    "available_gib": 118.24158096313477,
+    "load": 2.19970703125,
+    "workers": 25,
+    "local_ou5_workers": 4
+  },
+  "boole": {
+    "cpu": 32,
+    "available_gib": 121.52376174926758,
+    "load": 2.39453125,
+    "workers": 25,
+    "local_ou5_workers": 4
+  },
+  "somerville": {
+    "cpu": 32,
+    "available_gib": 86.10330963134766,
+    "load": 1.60205078125,
+    "workers": 23,
+    "local_ou5_workers": 4
+  }
+}

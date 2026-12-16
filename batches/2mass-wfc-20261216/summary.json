@@ -1,0 +1,177 @@
+{
+  "coverage": [
+    {
+      "geometry": "contact",
+      "primary_atmosphere": "ck2004",
+      "region": "broad-contact",
+      "settings": 300,
+      "split": "development"
+    },
+    {
+      "geometry": "detached",
+      "primary_atmosphere": "ck2004",
+      "region": "broad-detached",
+      "settings": 300,
+      "split": "development"
+    },
+    {
+      "geometry": "detached",
+      "primary_atmosphere": "blackbody",
+      "region": "broad-hot",
+      "settings": 159,
+      "split": "development"
+    },
+    {
+      "geometry": "detached",
+      "primary_atmosphere": "tmap_sdO",
+      "region": "broad-hot",
+      "settings": 141,
+      "split": "development"
+    },
+    {
+      "geometry": "semi_primary",
+      "primary_atmosphere": "ck2004",
+      "region": "broad-semi-primary",
+      "settings": 300,
+      "split": "development"
+    },
+    {
+      "geometry": "semi_secondary",
+      "primary_atmosphere": "ck2004",
+      "region": "broad-semi-secondary",
+      "settings": 300,
+      "split": "development"
+    },
+    {
+      "geometry": "detached",
+      "primary_atmosphere": "ck2004",
+      "region": "eccentric-grazing",
+      "settings": 250,
+      "split": "development"
+    },
+    {
+      "geometry": "detached",
+      "primary_atmosphere": "blackbody",
+      "region": "m31-overlap",
+      "settings": 127,
+      "split": "development"
+    },
+    {
+      "geometry": "detached",
+      "primary_atmosphere": "tmap_sdO",
+      "region": "m31-overlap",
+      "settings": 123,
+      "split": "development"
+    },
+    {
+      "geometry": "contact",
+      "primary_atmosphere": "ck2004",
+      "region": "broad-contact",
+      "settings": 1200,
+      "split": "train"
+    },
+    {
+      "geometry": "detached",
+      "primary_atmosphere": "ck2004",
+      "region": "broad-detached",
+      "settings": 1200,
+      "split": "train"
+    },
+    {
+      "geometry": "detached",
+      "primary_atmosphere": "blackbody",
+      "region": "broad-hot",
+      "settings": 667,
+      "split": "train"
+    },
+    {
+      "geometry": "detached",
+      "primary_atmosphere": "tmap_sdO",
+      "region": "broad-hot",
+      "settings": 533,
+      "split": "train"
+    },
+    {
+      "geometry": "semi_primary",
+      "primary_atmosphere": "ck2004",
+      "region": "broad-semi-primary",
+      "settings": 1200,
+      "split": "train"
+    },
+    {
+      "geometry": "semi_secondary",
+      "primary_atmosphere": "ck2004",
+      "region": "broad-semi-secondary",
+      "settings": 1200,
+      "split": "train"
+    },
+    {
+      "geometry": "detached",
+      "primary_atmosphere": "ck2004",
+      "region": "eccentric-grazing",
+      "settings": 1000,
+      "split": "train"
+    },
+    {
+      "geometry": "detached",
+      "primary_atmosphere": "blackbody",
+      "region": "m31-overlap",
+      "settings": 505,
+      "split": "train"
+    },
+    {
+      "geometry": "detached",
+      "primary_atmosphere": "tmap_sdO",
+      "region": "m31-overlap",
+      "settings": 495,
+      "split": "train"
+    }
+  ],
+  "cross_role_neighborhoods": 0,
+  "curves": 40000,
+  "hosts": {
+    "ada": 2242,
+    "boole": 2202,
+    "cabbage": 2005,
+    "somerville": 3551
+  },
+  "native_failures": 0,
+  "normalized_rms_vs_parent_V": {
+    "2MASS:H": {
+      "max": 0.4119840599476404,
+      "median": 0.005659635964480693,
+      "min": 4.419351447085823e-07
+    },
+    "2MASS:J": {
+      "max": 0.2969362827331193,
+      "median": 0.004096213019810483,
+      "min": 2.5344413445279463e-07
+    },
+    "2MASS:Ks": {
+      "max": 0.42589376974939264,
+      "median": 0.006363639629245748,
+      "min": 5.121133926775239e-07
+    },
+    "INTWFC:i": {
+      "max": 0.14231157456231347,
+      "median": 0.001885768860275441,
+      "min": 5.72404984129317e-08
+    }
+  },
+  "parent": "c55e3b5ace11ee742a67e9beff1b92c3b239541e",
+  "parent_batch": "multiband-10k-20261211",
+  "passbands": [
+    "2MASS:J",
+    "2MASS:H",
+    "2MASS:Ks",
+    "INTWFC:i"
+  ],
+  "phase_sha256": "a7fbbe9c7c45dc0a11533999cd871d7777da6d23fc23347009e8d8596b04d3e0",
+  "profiles": {
+    "development": 2000,
+    "train": 8000
+  },
+  "settings": 10000,
+  "unique_neighborhoods": 3315,
+  "unsupported_combinations": []
+}

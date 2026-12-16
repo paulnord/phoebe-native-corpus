@@ -1,0 +1,31 @@
+{
+  "state": "complete",
+  "utc": "2026-12-16T19:39:26+00:00",
+  "elapsed_seconds": 2828,
+  "complete": 10000,
+  "total": 10000,
+  "hosts": {
+    "ada": 2242,
+    "somerville": 3551,
+    "boole": 2202,
+    "cabbage": 2005
+  },
+  "regimes": {
+    "broad-hot/blackbody": 826,
+    "broad-hot/tmap_sdO": 674,
+    "eccentric-grazing/ordinary": 1250,
+    "broad-detached/ordinary": 1500,
+    "m31-overlap/blackbody": 632,
+    "broad-semi-secondary/ordinary": 1500,
+    "m31-overlap/tmap_sdO": 618,
+    "broad-semi-primary/ordinary": 1500,
+    "broad-contact/ordinary": 1500
+  },
+  "failures": {},
+  "infrastructure_retries": 0,
+  "running": {
+    "hot": 0,
+    "ordinary": 0
+  },
+  "per_minute": 210.7
+}
